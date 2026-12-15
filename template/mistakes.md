@@ -19,7 +19,7 @@
 > **Plafond : 24 Ko, et rotation.** Ce fichier se lit **en entier** à chaque session : c'est ce qui
 > lui donne son effet, et c'est ce qui le condamne s'il grossit sans fin (NOYAU §5, « La lecture de
 > run et son budget »). Une erreur a deux parts. Sa **fiche** : le titre, `Cause racine`, `Règle
-> générée`, `Sévérité`, `Catégorie`, `Statut`, `Récidive` et `Date`, ce qui freine et ce qui
+> générée`, `Sévérité`, `Catégorie`, `Famille`, `Statut`, `Récidive` et `Date`, ce qui freine et ce qui
 > rapproche une récidive. Son **dossier** : `Fait`, `Pourquoi faux` et `Ce que je n'ai PAS fait`,
 > le récit. Une fiche tient en 1 Ko environ. À la rotation, le dossier d'une erreur `corrigée` sort
 > dans le fichier de rotation, tel quel et sans nouvel accord, et sa fiche reste ici, recopiée à l'identique, avec une seule ligne nouvelle à la place du
@@ -33,6 +33,21 @@
 > chaque lecture.
 >
 > Rien ne s'efface (compagnon P5) : déposer dans l'archive n'est pas supprimer.
+>
+> **Trois familles** (NOYAU §1, d'après Cemri et al., 2025). Le champ `Famille` dit d'où vient
+> l'erreur, pour voir où le système casse :
+> - `conception` : la consigne, la règle, la procédure ou l'organisation des agents ne prévoyait pas
+>   le cas, ou le prévoyait mal. Le geste était conforme, le cadre était faux ;
+> - `vérification` : un travail a été déclaré fait, juste, complet ou absent sans contrôle
+>   suffisant. Cas type : « c'est fait » annoncé sur un accusé ;
+> - `désalignement` : ce qui a été fait s'écarte de ce que voulait l'opérateur ou un autre agent.
+>   Consigne mal comprise ou ignorée, collègue contredit, décision prise à sa place.
+>
+> En cas d'hésitation, retiens la famille de la cause racine, pas celle du symptôme. Une récidive
+> garde la famille de l'entrée qu'elle rouvre ; si elle montre que la famille était fausse,
+> corrige-la et dis-le. `Catégorie` reste un champ de mots-clés libres : ce n'est pas la famille.
+> Une entrée sans famille la reçoit à son prochain mouvement (statut, récidive, rotation) ;
+> d'ici là, elle porte `non classée`.
 
 ## Schéma d'une entrée
 
@@ -45,6 +60,7 @@ Ce que je n'ai PAS fait, et qui aurait suffi : les gestes concrets manquants.
 Règle générée : ce qui entre ou change dans learned-rules.md.
 Sévérité      : -1 correction mineure · -2 mauvaise décision · -3 violation d'un principe.
 Catégorie     : mots-clés.
+Famille       : conception | vérification | désalignement (bandeau). `non classée` en attendant.
 Statut        : ouverte | corrigée | résolue, suivi de « depuis le <jj/mm/aaaa> ». Voir le bandeau :
                 « corrigée » n'est pas « résolue ». La date est celle du **dernier changement de
                 statut**, pas celle de l'incident, qui vit à la ligne `Date`. **Une ligne** : le
@@ -88,6 +104,8 @@ Règle générée : **R001**, vérifier la disponibilité réelle avant d'annonc
 Sévérité      : **-2** (engagement pris auprès d'un tiers, rétractation nécessaire).
 
 Catégorie     : engagement ; vérification ; sources périmées.
+
+Famille       : vérification.
 
 Statut        : **corrigée** depuis le `<jj/mm/aaaa>` (← `journal/<fichier>`).
 

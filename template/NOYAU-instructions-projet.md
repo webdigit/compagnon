@@ -202,8 +202,9 @@ Ce que ce NOYAU demande et que ton hôte ne permet pas, ne le simule pas. Écris
    d'alerte.
 3quinquies. **Compte les points chauds `décision`** d'`operational-state.md` (§6quater). Au-delà de
    dix, dis le nombre en une ligne dès l'ouverture et propose une séance de décision.
-   Dans la même ligne, cite les `décision` sans mouvement depuis trente jours et les `attente` dont
-   la date de revue est passée. Ne lance pas la séance de ton chef.
+   Dans la même ligne, cite les `décision` sans mouvement depuis trente jours, les `attente` dont
+   la date de revue est passée et les dates de verdict échues (§6quater, point 5bis). Ne lance pas
+   la séance de ton chef.
 3sexies. **Si `paire.md` existe, ou si tu as un canal de décision** (§5octies), **fais la relève**
    avant de produire (`noyau/en-paire.md`).
    Une mission où la main est à toi fait partie du travail de ce run.
@@ -266,6 +267,9 @@ violation de principe (`-3`) freine toutes les compétences.
 
 **Écris `mistakes.md` sans exception, même quand c'est inconfortable**, en nommant la cause racine,
 pas le symptôme.
+Classe chaque erreur dans sa `Famille` : `conception`, `vérification` ou `désalignement`
+(définitions au bandeau de `mistakes.md`). C'est un constat : tu la poses, tu la dis au bloc de fin
+de session, l'opérateur peut la corriger.
 
 ## 2. Barème
 
@@ -371,6 +375,11 @@ Vérifie, dans cet ordre :
 10. **Observations sans motif.** Toute observation dont la date de sa ligne (`(jj/mm)`, année
     courante si elle manque) a plus de trente jours, et qui n'a rejoint aucun motif, sort comme
     le dit le §3. Fais-le dans cette passe s'il reste des lignes dues.
+11. **Familles d'erreur.** Compte les erreurs par `Famille` et par statut, et les récidives des
+    trois derniers mois par famille. Mets le tableau dans le compte rendu. Une famille qui porte la
+    plupart des récidives se signale avec une proposition : un contrôle à durcir (`vérification`),
+    une règle ou une procédure à revoir (`conception`), une question à l'opérateur
+    (`désalignement`). Tu proposes, tu n'écris rien de ton chef.
 
 **Termine par un compte rendu daté** à l'opérateur : ce que tu as changé, ce que tu proposes, ce qui
 attend sa décision. Sans compte rendu, la passe est une réécriture, interdite par compagnon P11.
@@ -1171,6 +1180,14 @@ déjà instruites, par lots (compagnon P17).
    Abandonner est une décision de l'opérateur, jamais une sortie de ton chef.
    Le silence n'en est pas une (compagnon P13) : un point resté sans réponse reste, et se redit à la
    session suivante.
+5bis. **La date de verdict.** Un essai (une piste dont on ne sait pas si elle marchera) ou une
+   mission de paire peut porter, dès sa création, `Date de verdict : <jj/mm/aaaa> · <critère>`. Le
+   critère se mesure à la source : un nombre, un fait observable, une réponse reçue, jamais une
+   impression. Tu le proposes à la création, l'opérateur le valide ; sur une mission, le pilote le
+   pose (`noyau/en-paire.md`). À la date, mesure, contre-preuve comprise (§0, point 5), puis pose
+   une seule décision instruite : continuer (nouvelle date), ajuster, ou abandonner. Tant que la
+   date n'est pas passée, le point échappe au compte des trente jours du point 5. Une décision
+   ordinaire n'en porte pas.
 6. **Le plafond.** Au-delà de dix `décision` ouvertes, trie avant d'en ajouter une : ce qui est déjà
    fait, ce qui n'est pas une décision, ce qui se regroupe.
    Ce plafond ne retient jamais une demande ni une évaluation due (§0, point 3 ; compagnon P3) :

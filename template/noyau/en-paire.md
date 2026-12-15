@@ -62,6 +62,11 @@ personne : c'est du processus, ne l'écris pas. Jamais dans ta mémoire : elle s
    d'acceptation, et une ligne **Preuve exigée**. Elle nomme le chemin réel où la preuve se fait
    (« dans le navigateur, sur staging, avec une vraie commande ») et ce qui ne vaut pas preuve
    (« un test sur des données fabriquées »).
+   Elle peut porter une ligne **Date de verdict** : `<jj/mm/aaaa> · <critère>` (NOYAU §6quater,
+   point 5bis). Le critère se mesure à la source. À la date, l'exécutant rend la mesure dans un
+   `complement`, et le pilote pose une seule décision : continuer (nouvelle date), ajuster ou
+   abandonner. Ce n'est pas le `Verdict` d'une revue, qui reste `accepté`, `corrections demandées`
+   ou `décision opérateur nécessaire`.
 3. **L'exécutant répond** : ce qui est fait, les fichiers touchés dans le chantier, les essais
    réellement exécutés et leur nature, la preuve à l'endroit exigé, les limites, et ce qui attend une
    décision.

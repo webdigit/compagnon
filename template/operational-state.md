@@ -73,6 +73,8 @@ _État arrêté au `<jj/mm/aaaa, hh:mm>`._
 > `attente`, NOYAU §6quater, points 1 et 3). `Depuis` : la date du dernier mouvement du point. Un fichier de mémoire resté au-dessus de
 > son plafond porte ici un point « Volume », dont `Depuis` est la date du dépassement (NOYAU
 > §6quater, point 9).
+> Un essai peut porter, à la fin de son `Sujet`, `Date de verdict : <jj/mm/aaaa> · <critère>`
+> (NOYAU §6quater, point 5bis). Pas de colonne nouvelle : le tableau garde ses colonnes.
 
 | # | Sujet | Attente | Type | Depuis | Recommandation |
 |---|---|---|---|---|---|

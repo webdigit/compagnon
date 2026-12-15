@@ -147,6 +147,56 @@ changé, il n'a pas migré, il a réécrit.
 
 ---
 
+## 0.44.0 → 0.45.0
+
+### Ce qui change
+
+Deux ajouts, aucun retrait.
+
+- **La famille d'une erreur** : champ `Famille` dans `mistakes.md` (bandeau et schéma), NOYAU §1
+  et §4bis point 11, `FORMAT.md`, écran.
+- **La date de verdict** : NOYAU §0 point 3quinquies et §6quater point 5bis,
+  `noyau/en-paire.md`, `noyau/rapport.md` (point 10bis), bandeau d'`operational-state.md`.
+- **`NOYAU-pourquoi.md`** : §1 et §6quater.
+
+### Ce que l'agent fait seul
+
+- **`noyau/en-paire.md`**, **`noyau/rapport.md`** et **`NOYAU-pourquoi.md`** : les remplacer en
+  entier par ceux de cette étiquette.
+- **`mistakes.md`** : remplacer le bandeau et le schéma d'une entrée par ceux du gabarit, sans
+  toucher aux entrées. Aucune famille n'est posée rétroactivement : une entrée la reçoit à son
+  prochain mouvement (statut, récidive, rotation) et porte `non classée` d'ici là.
+- **`operational-state.md`** : remplacer le bandeau des points chauds par celui du gabarit. Aucune
+  date de verdict n'est posée rétroactivement.
+- **Écran** (si l'instance en a un) : remplacer `compagnon.html` par celui de cette étiquette.
+- **NOYAU** : préparer la nouvelle copie (`noyau/migration.md`).
+- **`VERSION.md`** : version courante 0.45.0, **Alignée sur**, ligne d'historique.
+
+Si `noyau-local.md` porte déjà une classification des erreurs ou une échéance des essais, ne la
+retire pas : elle reste si elle durcit. Si elle se contente de doubler le gabarit, propose de la
+retirer.
+
+### Ce que l'opérateur doit faire lui-même
+
+- **Recoller le NOYAU** dans les Instructions de chaque projet, sauf si AIOS a posé la copie et
+  contrôlé ses marqueurs (`noyau/recollage.md`).
+
+### Comment vérifier
+
+**Le texte** : le NOYAU porte « Classe chaque erreur dans sa `Famille` » au §1, le point 11 du
+§4bis et le point 5bis du §6quater. `mistakes.md` porte « **Trois familles** » au bandeau et
+`Famille` dans le schéma. `VERSION.md` porte 0.45.0.
+
+**La suite** : la première erreur écrite ou mise à jour porte une famille, dite au bloc de fin de
+session. La première passe de contrôle porte le tableau par famille.
+
+### Ce que cette migration ne fait pas
+
+Elle ne classe aucune erreur existante, ne pose aucune date de verdict, n'ajoute aucune colonne
+aux tableaux et ne touche ni à `Catégorie`, ni au registre de `capabilities.md`.
+
+---
+
 ## 0.43.0 → 0.44.0
 
 ### Ce qui change

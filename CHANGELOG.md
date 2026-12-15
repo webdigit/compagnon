@@ -10,6 +10,28 @@ ne la change qu'en migrant explicitement.
 **Ce fichier et les étiquettes git sont la seule source du numéro de version.** Aucun autre document
 ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
+## [0.45.0] - 2026-12-15
+
+### Ajouté
+
+- **La famille d'une erreur** (`mistakes.md`, nouveau champ `Famille`) : `conception`,
+  `vérification` ou `désalignement`, d'après Cemri et al. (2025). L'agent la pose, l'opérateur
+  peut la corriger. Les définitions vivent au bandeau de `mistakes.md`, lu à chaque session. La
+  passe de contrôle compte les erreurs et les récidives par famille (NOYAU §4bis, point 11).
+  `Catégorie` reste un champ de mots-clés libres. L'écran lit le nouveau champ (`FORMAT.md`).
+- **La date de verdict** (NOYAU §6quater, point 5bis) : un essai ou une mission de paire peut
+  porter `Date de verdict : <date> · <critère>` dès sa création. À la date, une seule décision :
+  continuer, ajuster ou abandonner, sur la mesure du critère. Les dates échues entrent dans la
+  ligne d'ouverture du §0, point 3quinquies, sans rappel nouveau. `noyau/en-paire.md` (ligne de la
+  demande), `noyau/rapport.md` (point 10bis), bandeau d'`operational-state.md` (pas de colonne
+  nouvelle).
+
+### Pourquoi le NOYAU change
+
+R9 : la famille se pose à chaque erreur, et §1 est lu avant tout module ; la date de verdict se
+mesure en séance de décision (§6quater) et s'annonce à l'ouverture (§0). Les définitions et le
+détail vont dans `mistakes.md`, `operational-state.md` et les modules.
+
 ## [0.44.0] - 2026-11-02
 
 ### Ajouté
