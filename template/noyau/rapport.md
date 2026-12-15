@@ -49,6 +49,9 @@ Pas à chaque session : une séance de mise au point de règles ne produit pas d
    Écris le rapport dans les deux cas. Si tu n'as pu contrôler ni l'un ni l'autre, dis-le dans
    `non_couvert`.
 
+10bis. **Une date de verdict échue** (NOYAU §6quater, point 5bis) va dans « En attente d'une
+   décision », avec la mesure de son critère.
+
 11. **Ce qui n'a pas été recoupé avec la mémoire n'entre ni dans « Fait », ni dans « À faire », ni
    dans « En attente d'une décision ».**
    Si une lecture de la mémoire a été incomplète, un élément vu dans une source sans rapprochement

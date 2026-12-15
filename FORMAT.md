@@ -118,7 +118,7 @@ en un paragraphe, et plusieurs clés sur une même ligne séparées par `·`.
 ### Clés d'une erreur
 
 `Fait`, `Pourquoi faux`, `Cause racine`, `Ce que je n'ai PAS fait, et qui aurait suffi`,
-`Règle générée`, `Sévérité`, `Catégorie`, `Statut`, `Récidive`, `Date`. Le titre du bloc est
+`Règle générée`, `Sévérité`, `Catégorie`, `Famille`, `Statut`, `Récidive`, `Date`. Le titre du bloc est
 `## M### : <titre>`.
 
 Depuis la 0.27.0, une erreur `corrigée` peut n'avoir plus que sa **fiche** : `Pourquoi faux` et `Ce
@@ -133,6 +133,7 @@ Ce sont les seuls mots dont l'écran change le sens de ce qu'il affiche.
 |---|---|---|
 | Statut d'une règle | `hypothèse`, `provisoire`, `active`, `en-consolidation`, `archivé` | premier mot du champ, gras ou non ; ce qui suit entre parenthèses est libre |
 | Statut d'une erreur | `ouverte`, `corrigée`, `résolue` | idem |
+| Famille d'une erreur | `conception`, `vérification`, `désalignement`, `non classée` | premier mot du champ ; depuis la 0.45.0, absente des erreurs plus anciennes |
 | Date d'un statut | la mention `depuis le <jj/mm/aaaa>` accolée au statut | l'écran en tire l'ancienneté, mesurée par rapport à `arrete_le` et non par rapport à maintenant : il décrit un moment figé |
 | Statut d'une capacité | le mot `OUVERT`, `DEMANDÉ`, `VERROUILLÉ` ou `SUR ACCORD` | lu sur le mot, pas sur l'emoji. Depuis la 0.27.0, le gabarit n'en porte plus aucun (NOYAU §5, « Aucun emoji ») ; une instance plus ancienne qui en a encore s'affiche à l'identique |
 | Décision au registre | la mention `en attente` ; depuis le contrat 5, une cellule qui commence par `sans issue` | `sans issue` : l'évaluation est inscrite mais n'attend aucune décision ; elle ne compte pas dans « Évaluations dues » et n'est pas signalée comme non inscrite. Tout autre texte est affiché tel quel |

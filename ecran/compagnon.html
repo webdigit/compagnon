@@ -432,7 +432,7 @@ var PARSE = (function () {
 
   var CLES_ERREUR = ["Fait", "Pourquoi faux", "Cause racine",
                      "Ce que je n'ai PAS fait, et qui aurait suffi",
-                     "Règle générée", "Sévérité", "Catégorie", "Statut", "Récidive", "Date"];
+                     "Règle générée", "Sévérité", "Catégorie", "Famille", "Statut", "Récidive", "Date"];
 
   var STATUTS_ERREUR = ["ouverte", "corrigée", "résolue"];
 
@@ -462,6 +462,7 @@ var PARSE = (function () {
         regle: c["Règle générée"] || null,
         severite: sev ? -parseInt(sev[1], 10) : null,
         categorie: c["Catégorie"] || null,
+        famille: c["Famille"] ? sansGras(c["Famille"]).split(/[\s.(]/)[0].toLowerCase() : null,
         statut: lireStatutErreur(c["Statut"]),
         statutDepuis: depuis(c["Statut"]),
         statutBrut: c["Statut"] || null,

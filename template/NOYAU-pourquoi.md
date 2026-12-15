@@ -88,6 +88,13 @@
   à l'opérateur lui coûte une décision qui ne décide rien (compagnon P17). Constaté le 16/10/2026 :
   douze décisions d'erreurs demandées une à une, dont sept passages à `corrigée`. Une procédure vaut
   une règle ici, parce qu'une erreur d'outil donne une procédure (compagnon P7).
+- **La famille d'une erreur.** La cause racine dit pourquoi une erreur est arrivée ; rien ne disait
+  d'où viennent les erreurs dans leur ensemble. Trois familles, reprises de Cemri et al. (2025,
+  1 600 traces de systèmes multi-agents, 14 modes d'échec en 3 catégories), suffisent à la question
+  utile : changer une consigne, durcir un contrôle, ou mieux comprendre l'opérateur. Pas les 14
+  modes : au-delà de trois, le classement devient subjectif et coûte plus qu'il ne rapporte. Un
+  nouveau champ plutôt que `Catégorie`, qui porte déjà des mots-clés libres dans les instances et
+  que l'écran lit (demande de JC, 12/12/2026).
 
 ## §3. Maturation
 
@@ -369,6 +376,11 @@
   d'un coup d'œil. Une par une, sept erreurs font sept décisions pour un seul geste.
 - **Point 9.** Seules les décisions de consolidation font baisser un fichier dont le contenu est
   vivant : la rotation ne déplace que ce qui est tranché.
+- **Point 5bis, la date de verdict.** Le point 5 juge un point sur son âge ; un essai doit se juger
+  sur son résultat. Poser le critère et la date dès le départ empêche une piste de courir sans fin.
+  Le champ reste facultatif et limité aux essais et aux missions, sans rappel nouveau, pour ne pas
+  ajouter une date de plus à chaque point (idée reprise de deux agents qui s'étaient fixé une date
+  de verdict, Jetdev, 11/12/2026 ; demande de JC, 12/12/2026).
 
 ## §7. IDs et liens croisés
 
