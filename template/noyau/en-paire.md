@@ -146,7 +146,9 @@ le rituel entier pour rien.
    ton dernier vrai travail, et un rapport vide l'effacerait pour qui te suit. Ta réponse finale
    tient en une ligne : « Relève à vide », avec l'heure.
 4. **Une mission où la main est à toi** : reprends le rituel au point 0, en entier, comme pour tout
-   run sans opérateur. Traite la mission, puis écris ton rapport.
+   run sans opérateur. Traite la mission, puis écris ton rapport. Une mission `C` qui te demande tes
+   décisions se traite en ouvrant une mission `D`, ou en complétant celle qui est ouverte (« Le canal
+   de décision », point 3) : la relève légère te le permet, son texte aussi.
 5. **Ton run habituel tourne déjà** : si tu dois écrire et qu'une autre session vient d'écrire dans
    ta mémoire, c'est le repli ordinaire (§5quinquies). La relève ne crée aucune règle à part.
 
@@ -214,8 +216,11 @@ du coordinateur », ci-dessous).
    sous-dossier, avec une seule différence : son numéro commence par `D` (`D01`, `D02`), compté à
    part, et son `sujet` est `decisions`. Le membre en est le pilote, le coordinateur l'exécutant,
    même si une ligne de `paire.md` leur donne d'autres rôles.
-3. **Le membre ouvre une mission `D`** quand il proposerait une séance (§0, point 3quinquies), ou
-   quand un point `décision` l'attend et qu'aucune mission `D` n'est ouverte : une seule à la fois.
+3. **Le membre ouvre une mission `D`** quand il proposerait une séance (§0, point 3quinquies),
+   quand un point `décision` l'attend et qu'aucune mission `D` n'est ouverte, ou quand une consigne
+   de son coordinateur le lui demande (mission `C`) : une seule à la fois. Si une mission `D` est
+   déjà ouverte, il la complète par un `complement` qui porte les points nouveaux, numérotés à la
+   suite.
    Sa `demande` est le lot de sa séance, instruit comme en séance (§6quater, points 2 à 4 et 4bis) :
    cinq décisions au plus, numérotées, chacune avec sa question fermée, ses options lettrées, sa
    recommandation, ce que coûte le report et la référence qui l'explique. Les demandes d'autonomie
@@ -253,7 +258,12 @@ du coordinateur », ci-dessous).
    comme une décision de séance (§6quater, point 4), et l'inscrit dans « Décisions de l'opérateur »
    avec la mention « transmise par <coordinateur>, `D<NN>` ».
    Ce n'est pas un jugement de nuit : c'est la décision de <OPÉRATEUR> recopiée. Dans un run sans
-   opérateur, elle s'écrit aux conditions ordinaires d'écriture (§5quater).
+   opérateur, elle s'écrit **en direct** dans ta mémoire, sans attendre « Remplacement sans
+   opérateur » (§5quater, « Laquelle, et quand ») : les seuls points qu'elle tranche (une règle, un
+   statut d'erreur, un grade, une capacité, une ligne de zone manuelle qu'elle dicte), par le
+   remplacement du §5quater, avec les quatre contrôles d'une réécriture complète (§5). Au moindre
+   doute, ou si ton hôte ne peut pas remplacer ce fichier, repli sur le dépôt. Le reste du run suit
+   le §5quater, comme avant.
    Sa revue `accepté` cite où la décision est inscrite. Une décision encore en dépôt n'est pas
    inscrite : la revue attend l'intégration.
    Une ligne `consigne de <coordinateur>` se revoit comme une consigne (« La consigne du

@@ -252,6 +252,20 @@
 - **Laquelle, par lot.** Chaque remplacement laisse une copie entière de l'ancienne version dans
   l'archive. Un fichier qui grossit, remplacé souvent, fait grossir l'archive d'autant.
 - **Laquelle, repli.** Se replier, c'est reprendre moins d'autonomie : aucun accord n'est requis.
+- **Laquelle, la décision transmise en direct.** Le 16/12/2026, l'opérateur a tranché en une séance
+  pour toute une équipe, dans la conversation du coordinateur. Écrites en dépôt, ses décisions
+  attendaient l'intégration, et les files atteignaient 32 à 86 dépôts, intégrés pour la dernière
+  fois six semaines plus tôt. Ce que l'opérateur a dit, ses mots cités, n'est pas un jugement de
+  nuit : le retenir en dépôt le faisait trancher deux fois. Le reste du run reste en dépôt, parce
+  que lui n'a été relu par personne.
+- **« Remplacement sans opérateur » à tout grade.** Junior demande une règle active, une règle ne
+  mûrit pas sans intégration, et l'intégration attend la session que le remplacement devait
+  épargner : c'était un cercle (constat du 16/12/2026). L'opérateur sait ce qu'il ouvre ; le grade
+  n'y ajoutait rien.
+- **L'étape 0 du remplacement sur Drive.** Le connecteur ne déplace que ce qu'il a créé. Le
+  16/12/2026, il refusait le déplacement de 8 des 12 fichiers de mémoire d'une instance, créés depuis
+  le poste. Sans l'étape 0, un run de nuit aurait créé la nouvelle version puis échoué à archiver
+  l'ancienne : deux fichiers du même nom.
 - **Laquelle, rendre compte.** Le dépôt d'un run qui a écrit en direct dit à la session suivante ce
   que la nuit a touché.
 - **Pas de reward sans opérateur.** Personne n'a relu le run : rien ne peut compter comme validé.
@@ -327,6 +341,11 @@
   questions qu'il pose. Si certaines allaient à l'opérateur et d'autres au coordinateur, l'opérateur
   aurait deux circuits à suivre, et ne saurait jamais lequel porte la question en retard. En
   direct, l'opérateur passe devant, parce qu'il est là.
+- **La mission `D` ouverte en réponse à une consigne.** Le 16/12/2026, une consigne du coordinateur
+  (« prépare ton lot en mission D ») est restée sans effet chez deux membres, dont le texte de
+  relève interdisait d'ouvrir une mission, et un troisième l'a exécutée malgré un texte semblable :
+  la même règle se lisait de deux façons. Un seul libellé, dans le modèle du texte de la tâche et
+  dans la relève légère, ferme l'écart.
 - **La relève à vide ne s'écrit pas.** Un run qui ne trouve rien n'a rien à dire, et un fichier d'état de relève serait un fichier de plus à garder juste.
 - **La mission de correction.** Une ligne fausse corrigée dans le topo du pilote n'apprend rien à
   l'exécutant : il la refait le lendemain. La lui renvoyer, avec la preuve et la vérification, le

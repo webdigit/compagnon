@@ -20,7 +20,7 @@
 | Lire un fichier `.md` ou `.txt` | Oui, deux outils : l'un rend du texte retouché, et le coupe s'il porte des emojis ; l'autre rend le fichier exact, en base64. Aucune empreinte : la seule preuve est la taille (`fileSize`) | Prouvé (T2a) ; mécanisme constaté une fois (L1 à L7, 08/10/2026) ; double recopie constatée une fois (L11 à L14, 25/10/2026) |
 | Créer un fichier texte | Oui, à condition de désactiver la conversion | Prouvé (T1 à T14) |
 | **Réécrire le contenu d'un fichier existant** | **Non.** La mise à jour ne change que le titre et le dossier parent | Prouvé (v2 de la synthèse Pilote) |
-| Renommer, déplacer | Oui | Prouvé (archivages PR008) |
+| Renommer, déplacer | Oui, **seulement un fichier que le connecteur a créé lui-même**. Un fichier créé depuis le poste (Google Drive pour ordinateur) porte `canEdit` et `canMoveItemWithinDrive` à `false` : ni renommage, ni déplacement, donc pas de remplacement par le connecteur | Prouvé (archivages PR008) ; refus sur les fichiers du poste constaté le 16/12/2026 (deux instances, drapeaux de `search_files`) |
 | Supprimer | Par la corbeille, avec validation | **Non prouvé** (test T19 à faire) |
 | Lire un autre dossier du même compte | Oui, par son identifiant | Prouvé (T11, lecture seule) |
 
@@ -201,6 +201,7 @@ Déclencheur : mettre à jour un fichier existant quand seul le connecteur est d
 Autonomie : NOYAU §5quater. Opérateur présent : remplacement. Personne : « Remplacement sans opérateur » ouvert, sinon dépôt.
 Préconditions : prise en charge tenue (NOYAU §5quinquies), en particulier le point 6 : un seul fichier de ce nom, aucun fichier <nom>.nouveau-*, pas modifié à l'instant par une autre session.
 Étapes :
+0. get_file_metadata de l'ancien : capabilities.canMoveItemWithinDrive et canEdit. L'un des deux à false (fichier créé depuis le poste) : pas de remplacement par le connecteur, dépôt, et le fichier attend son baptême (procédure suivante).
 1. Relister (toutes les pages) ; noter l'ID de l'ancien. Deux fichiers du nom visé, ou un <nom>.nouveau-* présent : arrêt, dépôt.
 2. download_file_content de l'ancien, sortie enregistrée dans un fichier, décodé au shell (PR « Lire intégralement », lire pour réécrire) ; garder cette copie intacte ; vérifier taille et marqueur. Base64 arrivé dans la conversation : arrêt, dépôt.
 3. Éditer une copie par script (jamais retaper un fichier de mémoire de tête), avant le marqueur. Le marqueur garde le vrai nom.
@@ -216,6 +217,22 @@ Fragile : l'ID change ; entre 6 et 8, aucun fichier ne porte le vrai nom (la mé
 Dernière exécution vérifiée : <date>.
 Périme le : <date + 3 mois>.
 Origine : guide d'hôte compagnon google-drive.md (Pilote PR008, ordre revu en 0.16.1, étape 10 en 0.26.0).
+```
+
+```
+## PR### : Baptiser un fichier de mémoire par le connecteur (une fois par fichier)
+Déclencheur : l'étape 0 du remplacement a trouvé canMoveItemWithinDrive ou canEdit à false sur un fichier de mémoire.
+Autonomie : NOYAU §5quater, remplacement avec opérateur présent, session reliée au poste avec le dossier connecté et le connecteur joignable.
+Étapes :
+1. Remplacement ordinaire jusqu'à l'étape 5 comprise : la nouvelle version naît par create_file du connecteur, sous le nom provisoire.
+2. Archivage de l'ancien sur le poste : mv -n "<nom>.<ext>" "_archive/ai-memory/<AAAA-MM>/<nom>-avant-<AAAA-MM-JJ-HHMM>.<ext>". Relister le poste.
+3. Attendre que le Drive ait rattrapé (une à cinq minutes) : relister par le connecteur, plus aucun fichier du vrai nom.
+4. update_file du provisoire : titre <nom>.<ext>. Puis étapes 9 et 10 du remplacement.
+Vérification : get_file_metadata du fichier au vrai nom : canMoveItemWithinDrive et canEdit à true. Le prochain remplacement de nuit passe alors l'étape 0.
+Fragile : non prouvé de bout en bout. Seul constaté (16/12/2026) : un fichier créé par le connecteur porte les deux drapeaux à true. À prouver au premier baptême, fichier par fichier.
+Dernière exécution vérifiée : <date>.
+Périme le : <date + 3 mois>.
+Origine : constat du 16/12/2026 (connecteur refusant le déplacement de fichiers de mémoire créés depuis le poste).
 ```
 
 ```

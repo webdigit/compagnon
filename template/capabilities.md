@@ -114,11 +114,15 @@ rendre un jugement sans évaluation._
 > **Une ligne par compétence.** La même capacité ouverte sur deux compétences fait deux lignes, et
 > chacune a sa propre décision au registre. Une capacité qui porte sur la mémoire elle-même, et non
 > sur une compétence, porte `mémoire`.
+>
+> **« Remplacement sans opérateur » ne dépend d'aucun grade.** Junior demande une règle active, et
+> une règle ne mûrit pas tant que les dépôts de nuit attendent leur intégration : la lier à junior
+> faisait un cercle.
 
 | Capacité | Ce que ça permet | Condition | Statut | Compétence |
 |---|---|---|---|---|
 | `<capacité>` | `<ce que ça permet>` | grade junior · `<condition chiffrée>` · aucune erreur ouverte ni corrigée sur la compétence · accord | VERROUILLÉ | `<C01>` |
-| Remplacement sans opérateur | La nuit ou en tâche programmée, écrire en direct (NOYAU §5quater) **son fichier de journal, les observations et l'état opérationnel, et la part tranchée d'une rotation (NOYAU §5, « Ce qui sort sans nouvel accord »), rien d'autre**. Les jugements vont toujours en dépôt | 5 dépôts consécutifs intégrés sans correction · aucune erreur ouverte ni corrigée sur l'écriture de la mémoire · au moins une compétence junior · accord | VERROUILLÉ | mémoire |
+| Remplacement sans opérateur | La nuit ou en tâche programmée, écrire en direct (NOYAU §5quater) **son fichier de journal, les observations et l'état opérationnel, et la part tranchée d'une rotation (NOYAU §5, « Ce qui sort sans nouvel accord »), rien d'autre**. Les jugements vont toujours en dépôt, hors décision transmise (NOYAU §5quater) | **à tout grade**, par exception au niveau 2 · l'agent la demande sur : 5 dépôts consécutifs intégrés sans correction · aucune erreur ouverte ni corrigée sur l'écriture de la mémoire · accord. L'opérateur peut l'ouvrir sans demande, en direct ou par décision transmise | VERROUILLÉ | mémoire |
 
 ## Niveau 3 et au-delà
 

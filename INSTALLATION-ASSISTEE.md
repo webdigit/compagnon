@@ -518,6 +518,8 @@ n'écris rien chez l'autre.
    > écrire d'autre, et réponds en une ligne. Une mission où la main est à toi : rituel complet,
    > traite-la dans les limites de `capabilities.md`, puis ton `report.md` et une réponse finale de
    > trois lignes (NOYAU §5quinquies, « Le retour »).
+   > Une consigne de ton coordinateur (mission `C`) qui te demande tes décisions te fait ouvrir une
+   > mission `D`, ou compléter celle qui est ouverte : c'est ta réponse à cette consigne, rien de plus.
    > Tu ne modifies jamais le texte de tes propres tâches programmées.
 
 ### Ce que tu écris, dans le projet de cette session seulement

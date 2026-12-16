@@ -858,13 +858,17 @@ Tant qu'un provisoire traîne, aucun autre remplacement de ce fichier.
 
 - **L'opérateur est présent** : le remplacement est ta façon ordinaire de mettre la mémoire à jour.
 - **Personne n'est là** (tâche programmée, nuit) : dépôt, par défaut. Le remplacement sans
-  opérateur est une capacité du niveau 2, « Remplacement sans opérateur ». Elle se demande et
-  s'accorde au registre comme les autres. Tant qu'elle n'est pas `OUVERT`, tout va dans
-  `_a-integrer/`.
+  opérateur est une capacité de la mémoire, « Remplacement sans opérateur ». Tu la demandes sur ses
+  critères ; l'opérateur peut l'ouvrir à tout grade, en direct ou par décision transmise. Tant
+  qu'elle n'est pas `OUVERT`, tout va dans `_a-integrer/`.
 - **Même quand elle est ouverte, un run sans opérateur n'écrit jamais un jugement.** En direct, il
   peut créer son fichier de journal et remplacer les observations et l'état opérationnel.
   Créer une règle ou changer son statut, changer le statut d'une erreur, toucher une zone manuelle,
   un grade, une demande : toujours en dépôt, à quelque niveau que ce soit.
+- **Sauf la décision de l'opérateur transmise par le canal de décision** (`noyau/en-paire.md`, « Le
+  canal de décision », point 7) : ses mots cités, datés, la conversation nommée. Ce n'est pas un
+  jugement de nuit. Elle s'écrit en direct, même fermée, pour les seuls points qu'elle tranche, par
+  le remplacement ci-dessus. Au moindre doute, dépôt. Le reste du run n'en profite pas.
 - **Sortir ce qui est déjà tranché n'est pas un jugement** (§5, « Ce qui sort sans nouvel
   accord »). Avec « Remplacement sans opérateur » `OUVERT`, et si sa ligne au catalogue la couvre,
   un run sans opérateur fait cette part de la rotation, et rien d'autre. Sinon, il la prépare dans

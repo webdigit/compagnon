@@ -10,6 +10,32 @@ ne la change qu'en migrant explicitement.
 **Ce fichier et les étiquettes git sont la seule source du numéro de version.** Aucun autre document
 ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
+## [Non publié]
+
+### Modifié
+
+- **Relève et mission `D`.** Le modèle de texte de la tâche « Relève de paire »
+  (`INSTALLATION-ASSISTEE.md`) et la relève légère (`noyau/en-paire.md`, point 4) disent qu'une
+  mission `C` qui demande ses décisions au membre se traite en ouvrant une mission `D`, ou en
+  complétant celle qui est ouverte. « Le canal de décision », point 3, l'ajoute à ses déclencheurs.
+- **La décision transmise s'écrit en direct.** `noyau/en-paire.md`, « Le canal de décision »,
+  point 7, et NOYAU §5quater, « Laquelle, et quand » : dans un run sans opérateur, une décision de
+  l'opérateur transmise par le canal, ses mots cités, datés, la conversation nommée, s'écrit en
+  direct pour les seuls points qu'elle tranche, par le remplacement et ses contrôles, même sans
+  « Remplacement sans opérateur ». Repli sur le dépôt au moindre doute.
+- **« Remplacement sans opérateur » à tout grade** (`capabilities.md`, niveau 2 ; NOYAU §5quater) :
+  l'agent la demande sur ses critères, sans grade ; l'opérateur peut l'ouvrir sans demande, en
+  direct ou par décision transmise.
+- **Remplacement sur Google Drive** (`hotes/google-drive.md`, `template/hotes/claude.md`) : étape 0
+  qui vérifie `canMoveItemWithinDrive` et `canEdit` ; procédure « Baptiser un fichier de mémoire
+  par le connecteur », non prouvée de bout en bout.
+
+### Ce qui ne change pas
+
+- Le coordinateur n'écrit toujours jamais chez un membre. Une consigne ne touche toujours ni la
+  mémoire, ni une capacité, ni un grade, ni une zone manuelle (`noyau/en-paire.md`, « La consigne
+  du coordinateur », point 5). Seule une décision de l'opérateur, ses mots cités, y touche.
+
 ## [0.45.0] - 2026-12-15
 
 ### Ajouté

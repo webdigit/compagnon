@@ -118,7 +118,10 @@
   (« Un nom altéré ») qui le constatera.
 - **Renommer sans copier, sans poste** : `update_file` du connecteur Google Drive, titre seul.
   Prouvé (archivages et renommages de la procédure de remplacement, instance d'essai, septembre
-  2026). Que l'identifiant reste le même : non prouvé comme tel.
+  2026). Que l'identifiant reste le même : non prouvé comme tel. **Seulement sur un fichier que le
+  connecteur a créé** : un fichier créé depuis le poste porte `canMoveItemWithinDrive` à `false`, et
+  ne se renomme ni ne se déplace par lui (constaté le 16/12/2026). Voir `hotes/google-drive.md`,
+  « Baptiser un fichier de mémoire ».
 - **Supprimer** est fermé par défaut sur le poste, et s'ouvre dossier par dossier, sur une demande
   que l'opérateur accepte. Prouvé (instances en service, septembre 2026).
 - **Git sur le poste** : une commande git lancée depuis le shell de la session, même en lecture,
