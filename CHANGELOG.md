@@ -16,9 +16,10 @@ ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
 - **Les délégations** (`capabilities.md`, nouvelle section « Délégations » ; `noyau/delegations.md`,
   nouveau module) : une décision qui revient toujours dans les mêmes termes, l'opérateur l'accorde
-  une fois pour toutes en datant sa ligne. L'agent l'applique au démarrage, juste après le contrôle
+  une fois pour toutes. L'agent l'applique au démarrage, juste après le contrôle
   des tailles (§0, point 3quater), donc avant le compte des points `décision`. Il le dit en une
-  ligne à l'ouverture et au journal. Deux lignes au gabarit, sans date : **Intégration** (les
+  ligne à l'ouverture et au journal. Deux lignes au gabarit, `active` par défaut, que l'opérateur
+  retire en écrivant `retirée` dans leur `État` : **Intégration** (les
   conditions de « Remplacement sans opérateur » remplies, l'agent ouvre la capacité lui-même et la
   referme à la première correction) et **Tri de volume** (un fichier au-delà du double de son
   plafond : ce qui sort sur accord sort aussi, le plus ancien d'abord, jusqu'à repasser sous le
@@ -27,12 +28,15 @@ ne le duplique, pour qu'il ne puisse pas diverger (P7).
   section.
 - **README** : « Bien s'en servir » gagne la délégation.
 
+Actives par défaut, à la demande de JC : une délégation qu'il faut activer à la main dans
+chaque instance ne fait gagner du temps à personne. Le défaut accorde, l'opérateur retire.
+
 ### Pourquoi le NOYAU change (R9)
 
-Deux déclencheurs, qui doivent être lus avant le module : au point 3 du §0, une ligne datée fait lire
+Deux déclencheurs, qui doivent être lus avant le module : au point 3 du §0, une ligne `active` fait lire
 `noyau/delegations.md` ; au point 3quater, la délégation « Tri de volume » remplace la proposition de
 séance. Le détail est dans le module. Pour compenser, la phrase du point 3quater sur la taille du
-NOYAU sort : le tableau du §5 dit déjà la même chose. Le NOYAU prend 23 octets net et reste au-dessus
+NOYAU sort : le tableau du §5 dit déjà la même chose. Le NOYAU prend 25 octets net et reste au-dessus
 de son plafond de 85 Ko, où il était déjà.
 
 ### La leçon

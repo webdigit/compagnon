@@ -162,8 +162,8 @@ Un ajout, aucun retrait.
 
 - **`noyau/delegations.md`** : le créer, identique à celui de cette étiquette.
 - **`capabilities.md`** : ajouter la section « Délégations » telle que le gabarit la donne, avant
-  « Interdits absolus », **sans aucune date** dans `Accordée le`. Sans date, une ligne ne vaut rien :
-  c'est une structure, pas une décision. Remplacer la phrase du bandeau de gouvernance sur le statut
+  « Interdits absolus », ses deux lignes à `active`, comme le gabarit : les délégations sont
+  actives par défaut. C'est la seule écriture de l'agent dans cette section. Remplacer la phrase du bandeau de gouvernance sur le statut
   `OUVERT` et la note sous le registre (« à cinq exceptions ») par celles du gabarit. Ne toucher à
   rien d'autre de la zone manuelle.
 - **`README.md`** de l'instance : la ligne `noyau/` de la carte des fichiers.
@@ -174,23 +174,23 @@ Un ajout, aucun retrait.
 
 - **Recoller le NOYAU** dans les Instructions de chaque projet, sauf si AIOS a posé la copie et
   contrôlé ses marqueurs (`noyau/recollage.md`).
-- **Dater les délégations qu'il accorde**, s'il en veut, dans `Accordée le`. Sans date, rien ne
-  change : l'agent demande comme avant.
+- **Retirer les délégations qu'il ne veut pas**, en écrivant `retirée` dans leur `État`. Sans rien
+  faire, elles s'appliquent dès la session suivante.
 
 ### Comment vérifier
 
-**Le texte** : le NOYAU porte « Une ligne datée de « Délégations » » au point 3 du §0 et « Une
-délégation « Tri de volume » datée remplace ce point » au point 3quater. `capabilities.md` porte la
-section « Délégations », ses deux lignes sans date. `noyau/delegations.md` finit par
+**Le texte** : le NOYAU porte « Une ligne `active` de « Délégations » » au point 3 du §0 et « Une
+délégation « Tri de volume » active remplace ce point » au point 3quater. `capabilities.md` porte la
+section « Délégations », ses deux lignes à `active`. `noyau/delegations.md` finit par
 `[fin de delegations.md]`. `VERSION.md` porte 0.46.0.
 
-**La suite** : après qu'une ligne a été datée, l'ouverture de session suivante dit
-`Par délégation : …` quand un seuil est atteint, ou rien s'il ne l'est pas.
+**La suite** : l'ouverture de session suivante dit `Par délégation : …` quand un seuil est
+atteint, ou rien s'il ne l'est pas.
 
 ### Ce que cette migration ne fait pas
 
-Elle ne date aucune délégation, n'ouvre aucune capacité, ne lance aucune rotation et ne touche ni
-au catalogue, ni aux grades, ni au registre.
+Elle n'ouvre aucune capacité et ne lance aucune rotation : la session suivante le fera, au rituel,
+si un seuil est atteint. Elle ne touche ni au catalogue, ni aux grades, ni au registre.
 
 ---
 

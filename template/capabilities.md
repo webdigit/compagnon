@@ -2,7 +2,7 @@
 
 > **Gouvernance :** le **catalogue, les conditions et la grille des grades sont fixés par
 > l'opérateur** (zone MANUELLE). Le statut `OUVERT` ne bascule que par lui, ou par une délégation
-> qu'il a datée, et un grade ne s'accorde que par lui. L'agent peut seulement passer une capacité en `DEMANDÉ` quand il a rempli
+> qu'il n'a pas retirée, et un grade ne s'accorde que par lui. L'agent peut seulement passer une capacité en `DEMANDÉ` quand il a rempli
 > les critères, et proposer un grade à l'évaluation. Il *mérite et demande*, l'opérateur *accorde*.
 >
 > **Tout se tient par compétence.** Une autonomie acquise sur une compétence ne se transfère pas à
@@ -130,19 +130,20 @@ cran à la fois** et ne se prend jamais par accumulation automatique.
 
 ## Délégations : ce que <OPÉRATEUR> accorde d'avance
 
-> **Zone MANUELLE.** Une ligne datée vaut accord pour chaque fois que son seuil est atteint :
-> l'agent n'a plus à le demander, il le fait et le dit à l'ouverture. Sans date, la ligne ne vaut
-> rien, et la règle ordinaire s'applique. <OPÉRATEUR> date une ligne pour l'accorder, efface la
-> date pour la retirer. L'agent n'y écrit jamais.
+> **Zone MANUELLE.** Une ligne `active` vaut accord pour chaque fois que son seuil est atteint :
+> l'agent n'a plus à le demander, il le fait et le dit à l'ouverture. Les lignes du gabarit sont
+> `active` par défaut. <OPÉRATEUR> écrit `retirée` pour en retirer une, `active` pour la remettre.
+> Une ligne `retirée` ne vaut rien, et la règle ordinaire s'applique. L'agent n'y écrit jamais,
+> hors migration.
 >
-> **Le détail est dans `noyau/delegations.md`**, lu dès qu'une ligne porte une date (NOYAU §0,
+> **Le détail est dans `noyau/delegations.md`**, lu dès qu'une ligne est `active` (NOYAU §0,
 > point 3). Une délégation n'ouvre jamais un grade, un statut, une zone manuelle, une action vers
 > l'extérieur ni une suppression.
 
-| Délégation | Seuil | Ce que l'agent fait seul | Accordée le |
+| Délégation | Seuil | Ce que l'agent fait seul | État |
 |---|---|---|---|
-| Intégration | Les conditions de « Remplacement sans opérateur », accord excepté | Ouvre cette capacité et l'inscrit au registre. La referme seul à la première correction d'un dépôt intégré | |
-| Tri de volume | Un fichier de mémoire au-dessus du double de son plafond | Sort aussi ce qui sort sur accord, le plus ancien d'abord, jusqu'à repasser sous le plafond, au lieu de proposer la séance de volume | |
+| Intégration | Les conditions de « Remplacement sans opérateur », accord excepté | Ouvre cette capacité et l'inscrit au registre. La referme seul à la première correction d'un dépôt intégré | active |
+| Tri de volume | Un fichier de mémoire au-dessus du double de son plafond | Sort aussi ce qui sort sur accord, le plus ancien d'abord, jusqu'à repasser sous le plafond, au lieu de proposer la séance de volume | active |
 
 ---
 
@@ -207,7 +208,7 @@ grades. Recopiez-en ici la liste courte, pour qu'elle soit sous les yeux au mome
 _Zone manuelle, à cinq exceptions que l'agent tient lui-même : le dépôt d'une ligne `en attente`, le
 constat `sans issue` d'une évaluation et son passage à `en attente`, la colonne `Rappels`, la mise
 à jour de « Grades actuels » **sous la dictée** d'une décision de l'opérateur inscrite au registre, et
-la ligne d'une capacité ouverte ou refermée **par une délégation datée** (`Par` : `délégation`).
+la ligne d'une capacité ouverte ou refermée **par une délégation active** (`Par` : `délégation`).
 La **décision** ne s'écrit jamais sans l'opérateur._
 
 ## Rotations
