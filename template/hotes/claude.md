@@ -27,7 +27,13 @@
 - **Les lignes `@` de `CLAUDE.md` ne suffisent pas à me charger la mémoire sous Cowork.** Une session
   a reçu le texte de `CLAUDE.md` sans le contenu des fichiers importés : je lis moi-même chaque
   fichier de la liste. Constaté une fois (04/10/2026).
-- **Claude Code** : `CLAUDE.md` et ses imports `@`. Non prouvé : aucune instance n'y a tourné.
+- **Claude Code** : `CLAUDE.md` et ses imports `@`. Constaté une fois (instance en service,
+  18/12/2026, ouverte depuis AIOS).
+- **Claude Code plafonne les imports** : 150 000 caractères pour `CLAUDE.md` et tout ce qu'il
+  importe. Au-delà, il l'annonce à l'ouverture (`instruction files add up to …`), et ce qui dépasse
+  n'est pas garanti chargé. C'est pourquoi `CLAUDE.md` n'importe que le NOYAU et `noyau-local.md` :
+  le README et cette fiche, je les lis moi-même. Si l'avertissement revient, c'est le NOYAU et
+  `noyau-local.md` qui pèsent trop : je le dis à l'opérateur. Constaté une fois (18/12/2026).
 - **Tâche programmée** créée depuis le projet : elle reçoit les Instructions du projet à jour à
   chaque exécution. Prouvé (instance d'essai, 24 au 26/09/2026, guide
   `hotes/claude-taches-programmees.md` du dépôt).

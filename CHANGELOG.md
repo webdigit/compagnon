@@ -36,6 +36,13 @@ ne le duplique, pour qu'il ne puisse pas diverger (P7).
   et la seule pour un projet dont les sessions n'ont pas le dossier. AIOS les copie tous deux en un
   clic.
 
+### Corrigé
+
+- **`CLAUDE.md` n'importe plus que le NOYAU et `noyau-local.md`.** Claude Code plafonne à 150 000
+  caractères `CLAUDE.md` et ses imports ; une instance en service les dépassait (NOYAU,
+  spécificités et fiche d'hôte longues) et Claude Code l'a annoncé à l'ouverture. Le README et la
+  fiche d'hôte restent dans la liste à lire, sans import. `hotes/claude.md` note le plafond.
+
 Le seuil porte un nombre que l'opérateur peut changer (dépôts, pourcentage au-dessus du plafond),
 directement ou en le demandant à l'agent, depuis AIOS par exemple : l'agent écrit alors la valeur
 dictée, et rien d'autre.

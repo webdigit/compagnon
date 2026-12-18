@@ -187,8 +187,9 @@ dépôt, et remplissez le nom de l'agent dans leur titre. Rien d'autre. Chaque h
 démarrage :
 
 - **`CLAUDE.md`** : Claude sur un dossier (Cowork, Claude Code). Il désigne `ai-memory/README.md`, le
-  NOYAU, `noyau-local.md` et la fiche `ai-memory/hotes/claude.md`, et les importe aussi par des
-  lignes `@` là où Claude le permet.
+  NOYAU, `noyau-local.md` et la fiche `ai-memory/hotes/claude.md`, et importe les deux plus
+  importants, le NOYAU et `noyau-local.md`, par des lignes `@` là où Claude le permet (Claude Code
+  plafonne l'ensemble importé à 150 000 caractères).
 - **`AGENTS.md`** : Codex. Il désigne les mêmes fichiers dans le même ordre, et nomme
   `ai-memory/hotes/codex.md`.
 - **`GEMINI.md`** : Gemini, même texte, fiche `ai-memory/hotes/gemini.md`. Aucune instance n'y a
