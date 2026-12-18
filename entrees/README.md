@@ -13,8 +13,20 @@ Chaque hôte a le sien. Sans lui, `ai-memory/` est inerte (NOYAU, bandeau d'en-t
 | `AGENTS.md` | Codex | Constaté une fois (instance Vincent, 04/10/2026) |
 | `GEMINI.md` | Gemini | Non prouvé : aucune instance n'y a encore tourné |
 
-Un projet claude.ai sans dossier ne charge aucun de ces fichiers : il reçoit le NOYAU par les
-Instructions du projet (`INSTALLATION.md`, étape 4), et le NOYAU lui désigne sa fiche d'hôte.
+Un projet claude.ai ne charge aucun de ces fichiers : il reçoit ce qu'on colle dans ses
+Instructions (`INSTALLATION.md`, étape 4). Deux façons :
+
+- **le NOYAU complet**, puis `noyau-local.md` à sa suite. Prouvé, mais à recoller à chaque fois
+  que l'un des deux bouge ;
+- **le pointeur**, `INSTRUCTIONS-PROJET.md` de ce dossier : une vingtaine de lignes qui ne bougent
+  jamais, nom et chemin remplis, et qui disent à l'agent de lire sa mémoire dans le dossier. Rien
+  à recoller après une migration. Il suppose que chaque session du projet lit le dossier
+  (Cowork, dossier connecté) : sans dossier, l'agent s'arrête et le dit. Non prouvé : à essayer
+  sur un agent avant de le généraliser.
+
+`INSTRUCTIONS-PROJET.md` ne se pose pas à la racine : il se colle. Il suit la même règle que les
+trois autres pour son contenu : la liste et la dernière phrase sont les leurs, au caractère près, et
+rien de propre à l'instance n'y entre, hors le nom de l'agent et le chemin du dossier.
 
 ## Une seule règle : les trois disent la même chose
 

@@ -18,6 +18,10 @@
 - **Projet claude.ai** (navigateur, application de bureau, Cowork) : le champ **Instructions du
   projet**, NOYAU puis `noyau-local.md`. Ce champ ne charge pas cette fiche : c'est le NOYAU qui me
   dit de la lire. Prouvé (instances en service, depuis août 2026).
+- **Projet claude.ai, Instructions-pointeur** (`entrees/INSTRUCTIONS-PROJET.md` du dépôt) : le
+  champ ne porte que mon nom, le chemin du dossier et la liste des fichiers à lire ; je lis moi-même
+  le NOYAU et `noyau-local.md` dans le dossier, et je contrôle leur marqueur. Sans accès au dossier,
+  je ne travaille pas et je le dis. Non prouvé : aucune instance n'y a encore tourné.
 - **Cowork sur un dossier** : `CLAUDE.md` à la racine du projet, chargé au démarrage. Prouvé
   (instance en service, septembre et octobre 2026).
 - **Les lignes `@` de `CLAUDE.md` ne suffisent pas à me charger la mémoire sous Cowork.** Une session
