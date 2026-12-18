@@ -25,9 +25,9 @@ ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
 ### La leçon
 
-La leçon de la 0.25.1 ne tient pas d'elle-même : de la 0.28.0 à la 0.45.0, les versions ont changé ce que l'opérateur
-peut faire sans que le README bouge. Une version qui ajoute un geste à l'opérateur se relit aussi
-depuis le README.
+La leçon de la 0.25.1 ne tient pas d'elle-même : de la 0.28.0 à la 0.45.0, les versions ont changé
+ce que l'opérateur peut faire sans que le README bouge. Une version qui ajoute un geste à
+l'opérateur se relit aussi depuis le README.
 
 Origine : remarque de JC, 18/12/2026.
 
