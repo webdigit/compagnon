@@ -150,5 +150,7 @@ partout à chaque version qui le modifie. Moins il change, moins la maintenance 
 9. Les trois points d'entrée d'`entrees/` sont identiques, une fois retirées les lignes `@`, la
    ligne `Hôte` et la ligne de la liste qui nomme la fiche (`entrees/README.md`). Ils partent dans les instances
    sans passer par `template/` : leur diff compte comme celui de `template/` (R6).
+   `INSTRUCTIONS-PROJET.md`, le pointeur à coller, reprend leur liste et leur dernière phrase au
+   caractère près.
 10. Le NOYAU n'a changé que pour ce qui ne pouvait pas aller dans un module, et le `CHANGELOG.md`
    dit pourquoi (R9).

@@ -67,7 +67,9 @@ conversation sur claude.ai, dans le navigateur, ne le peut pas : prenez alors la
    qui est marqué à remplir.
 3. **Copiez les trois fichiers d'`entrees/`** (`CLAUDE.md`, `AGENTS.md`, `GEMINI.md`) à la racine du
    projet, nom de l'agent rempli. Sur un projet Claude, **collez aussi le NOYAU rempli**, puis
-   `noyau-local.md` à sa suite, dans les Instructions du projet. Sous Codex, `AGENTS.md` suffit.
+   `noyau-local.md` à sa suite, dans les Instructions du projet ; ou, à l'essai, le pointeur
+   `entrees/INSTRUCTIONS-PROJET.md`, qui n'aura jamais à être recollé. Sous Codex, `AGENTS.md`
+   suffit.
 4. **Vérifiez** avec la même question, dans une conversation neuve.
 
 Le détail de chaque étape, les autres outils et les pièges connus sont dans

@@ -15,12 +15,21 @@ objets : le fichier dans le dossier, et la copie que l'hôte injecte (Instructio
 point d'entrée). Modifier le fichier ne change rien aux sessions tant que la copie n'est pas
 refaite.
 
+## Avec les Instructions-pointeur, rien à recoller
+
+Si les Instructions du projet sont le pointeur (`entrees/INSTRUCTIONS-PROJET.md` du dépôt : ton
+nom, le chemin du dossier, la liste des fichiers à lire), il n'y a pas de copie : tu lis le NOYAU et
+`noyau-local.md` dans le dossier, à chaque session. Une migration qui les change n'appelle aucun
+recollage. Les marqueurs se contrôlent sur les fichiers lus, et un marqueur manquant arrête la
+session de la même façon.
+
 ## Qui le pose
 
 Ni toi, ni un autre agent. Le §6 l'interdit. Deux voies, une suffit :
 
-1. **AIOS**, s'il est là : il reconstruit la copie depuis les deux fichiers du dossier, la pose
-   dans le champ que l'hôte injecte, et contrôle.
+1. **AIOS**, s'il est là : il reconstruit la copie depuis les deux fichiers du dossier, contrôle,
+   et la met dans le presse-papiers (« Copier les Instructions complètes ») ; <OPÉRATEUR> n'a plus
+   qu'à coller.
 2. **<OPÉRATEUR>**, à la main : il colle le même texte, dans le même ordre
    (`INSTALLATION.md`, étape 4).
 
@@ -31,8 +40,7 @@ Ni toi, ni un autre agent. Le §6 l'interdit. Deux voies, une suffit :
    spécificités, `[fin de noyau-local.md]` tout à la fin, rien après.
 3. Le dernier paragraphe modifié du fichier source figure dans la copie, au mot près.
 
-Un contrôle qui manque : AIOS ne déclare pas le recollage fait. Il le dit, et la copie reste
-l'ancienne.
+Un contrôle qui manque : AIOS ne copie rien. Il le dit, et la copie reste l'ancienne.
 
 ## Ce que tu fais
 

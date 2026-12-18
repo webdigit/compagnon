@@ -27,6 +27,14 @@ ne le duplique, pour qu'il ne puisse pas diverger (P7).
   zone manuelle, une action vers l'extérieur, une suppression. L'agent n'écrit jamais dans la
   section.
 - **README** : « Bien s'en servir » gagne la délégation.
+- **Les Instructions-pointeur** (`entrees/INSTRUCTIONS-PROJET.md`) : à coller une fois dans les
+  Instructions d'un projet claude.ai, à la place du NOYAU complet. Le nom de l'agent, le chemin du
+  dossier, la liste des fichiers à lire en entier, et l'arrêt si l'un manque. L'agent lit le NOYAU
+  et `noyau-local.md` dans le dossier à chaque session : plus rien à recoller après une migration.
+  `noyau/recollage.md`, `noyau/migration.md` (point 6), `hotes/claude.md`, `INSTALLATION.md`
+  (étapes 4 et 5) et `entrees/README.md` le connaissent. Le collage complet reste la voie prouvée,
+  et la seule pour un projet dont les sessions n'ont pas le dossier. AIOS les copie tous deux en un
+  clic.
 
 Le seuil porte un nombre que l'opérateur peut changer (dépôts, pourcentage au-dessus du plafond),
 directement ou en le demandant à l'agent, depuis AIOS par exemple : l'agent écrit alors la valeur
@@ -38,6 +46,12 @@ lecture datée, recomptée à chaque fois sur les journaux, jamais une source : 
 
 Actives par défaut, à la demande de JC : une délégation qu'il faut activer à la main dans
 chaque instance ne fait gagner du temps à personne. Le défaut accorde, l'opérateur retire.
+
+Le pointeur vient d'une plainte de JC : recoller NOYAU et spécificités dans chaque projet, à chaque
+migration, est le geste le plus pénible du gabarit, et le plus souvent oublié. `CLAUDE.md` montrait
+déjà qu'une session sur un dossier lit sa mémoire elle-même : le pointeur fait de même depuis le
+champ Instructions. Il reste à l'essai tant qu'un agent ne l'a pas tenu en service. Le NOYAU n'a
+pas bougé pour lui (R9) : tout tient dans les modules, la fiche d'hôte et les points d'entrée.
 
 ### Pourquoi le NOYAU change (R9)
 

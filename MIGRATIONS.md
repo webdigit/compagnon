@@ -151,16 +151,22 @@ changé, il n'a pas migré, il a réécrit.
 
 ### Ce qui change
 
-Un ajout, aucun retrait.
+Deux ajouts, aucun retrait.
 
 - **Les délégations** : section « Délégations » de `capabilities.md` (avec une phrase du bandeau
   de gouvernance et la note du registre), nouveau module `noyau/delegations.md`, NOYAU §0 points 3
   et 3quater.
 - **`README.md`** de l'instance : la ligne `noyau/` de la carte des fichiers nomme les délégations.
+- **Les Instructions-pointeur** : nouveau `entrees/INSTRUCTIONS-PROJET.md`, à coller une fois dans
+  les Instructions d'un projet claude.ai à la place du NOYAU complet ; `noyau/recollage.md`,
+  `noyau/migration.md` (point 6) et `hotes/claude.md` le connaissent. Facultatif, non prouvé.
 
 ### Ce que l'agent fait seul
 
 - **`noyau/delegations.md`** : le créer, identique à celui de cette étiquette.
+- **`noyau/recollage.md`**, **`noyau/migration.md`** : les remplacer en entier par ceux de cette
+  étiquette. **`hotes/claude.md`** : remplacer la partie « Du gabarit », sans toucher à « Constaté
+  ici ».
 - **`capabilities.md`** : ajouter la section « Délégations » telle que le gabarit la donne, avant
   « Interdits absolus », ses deux lignes à `active` et leur `Où en est` vide, comme le gabarit : les délégations sont
   actives par défaut. C'est la seule écriture de l'agent dans cette section. Remplacer la phrase du bandeau de gouvernance sur le statut
@@ -172,8 +178,12 @@ Un ajout, aucun retrait.
 
 ### Ce que l'opérateur doit faire lui-même
 
-- **Recoller le NOYAU** dans les Instructions de chaque projet, sauf si AIOS a posé la copie et
-  contrôlé ses marqueurs (`noyau/recollage.md`).
+- **Recoller le NOYAU** dans les Instructions de chaque projet (AIOS : « Copier les Instructions
+  complètes », qui contrôle les marqueurs, puis coller).
+- **Ou, pour un agent dont chaque session lit le dossier, essayer le pointeur** : coller une
+  dernière fois `entrees/INSTRUCTIONS-PROJET.md`, nom et chemin remplis (AIOS : « Copier le
+  pointeur »). Les migrations suivantes n'auront plus rien à recoller pour ce projet. Un agent
+  d'abord, puis les autres s'il tient (`INSTALLATION.md`, étape 4).
 - **Retirer les délégations qu'il ne veut pas**, en écrivant `retirée` dans leur `État`, et changer
   un seuil s'il le veut. Sans rien faire, elles s'appliquent dès la session suivante.
 
@@ -182,7 +192,12 @@ Un ajout, aucun retrait.
 **Le texte** : le NOYAU porte « Une ligne `active` de « Délégations » » au point 3 du §0 et « Une
 délégation « Tri de volume » active remplace ce point » au point 3quater. `capabilities.md` porte la
 section « Délégations », ses deux lignes à `active`. `noyau/delegations.md` finit par
-`[fin de delegations.md]`. `VERSION.md` porte 0.46.0.
+`[fin de delegations.md]`. `noyau/recollage.md` porte « Avec les Instructions-pointeur, rien à
+recoller ». `VERSION.md` porte 0.46.0.
+
+**Le pointeur**, s'il est collé : dans une conversation neuve, la question de l'étape 5
+d'`INSTALLATION.md`. L'agent répond sous son nom et décrit son rituel ; sans le dossier, il dit
+qu'il ne peut pas lire sa mémoire et ne fait rien d'autre.
 
 **La suite** : l'ouverture de session suivante dit `Par délégation : …` quand un seuil est
 atteint, ou rien s'il ne l'est pas.

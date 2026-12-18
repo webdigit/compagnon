@@ -256,6 +256,9 @@ demande-lui ce qu'il voit à l'écran.
   suite**, la même chose avec `ai-memory/noyau-local.md`, titre compris. Il enregistre.
   Ne lui propose pas de fichier tout prêt à coller qui réunirait les deux : ce serait une troisième
   copie du NOYAU, qui divergerait à la première modification (INSTALLATION.md, étape 4).
+  S'il veut essayer le **pointeur** (à l'essai, et seulement si chaque session du projet aura le
+  dossier) : donne-lui le texte d'`entrees/INSTRUCTIONS-PROJET.md`, nom de l'agent et chemin complet
+  remplis, à coller seul. Ce n'est pas une copie du NOYAU : il ne diverge pas.
 - **Un hôte qui lit un point d'entrée à la racine** (Cowork sur un dossier ou Claude Code :
   `CLAUDE.md` ; Codex : `AGENTS.md` ; Gemini : `GEMINI.md`, non prouvé) : il est déjà posé (étape 4,
   point 10). Montre-le à

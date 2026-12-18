@@ -58,7 +58,8 @@ Ta version est déclarée dans `VERSION.md`. À la demande :
 6. **Termine par un rapport en deux listes** : ce que tu as changé, et ce que l'opérateur doit faire
    lui-même. La seconde ne reste jamais implicite.
    Dès que le NOYAU ou `noyau-local.md` a bougé, le recollage y figure en tête : **NOYAU puis
-   spécificités**, les deux, dans cet ordre.
+   spécificités**, les deux, dans cet ordre. Sauf si les Instructions du projet sont le pointeur
+   (`noyau/recollage.md`) : dis-le, il n'y a rien à recoller.
 
 Si tu ne peux ni lire le dépôt ni atteindre le web, dis-le et demande le `MIGRATIONS.md` de la
 version visée. Ne prétends jamais avoir récupéré une version. Jamais de script (compagnon P11).

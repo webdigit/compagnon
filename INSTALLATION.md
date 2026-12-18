@@ -162,6 +162,15 @@ Le NOYAU d'abord, les spécificités ensuite : c'est cet ensemble que l'on appel
 Si AIOS est là, c'est lui qui pose cette copie et en contrôle les deux marqueurs
 (`noyau/recollage.md`). Sinon, vous collez à la main. L'agent ne pose jamais la copie lui-même.
 
+**Plus simple, à l'essai : le pointeur.** Si chaque session du projet a accès au dossier (Cowork,
+dossier connecté), collez plutôt `entrees/INSTRUCTIONS-PROJET.md`, nom de l'agent et chemin complet
+du dossier remplis. Une vingtaine de lignes qui ne changent jamais : l'agent lit lui-même le NOYAU
+et `noyau-local.md` dans le dossier, à chaque session, et il n'y a plus rien à recoller après une
+migration. Une session qui ne peut pas lire le dossier s'arrête et le dit : connectez le dossier,
+ou collez les Instructions complètes pour ce projet-là. Ce mode n'est pas encore prouvé : essayez-le
+sur un agent, posez-lui la question de l'étape 5, et gardez le collage complet pour les autres
+tant qu'il n'a pas tenu une semaine.
+
 Attention au piège : déposer le NOYAU comme *document* du projet ne suffit pas. Un document est
 consultable, il n'est pas injecté au démarrage. Seul le champ **Instructions** l'est.
 
@@ -231,7 +240,9 @@ S'il ne sait pas répondre, l'étape 4 a échoué. Reprenez-la.
 Troisième contrôle, sans rien demander à l'agent : **le texte collé se termine par
 `[fin de noyau-local.md]`**, et contient `[fin de NOYAU-instructions-projet.md]` juste avant les
 spécificités. Certains champs d'instructions coupent un texte trop long sans prévenir. Un marqueur
-absent, c'est la fin de vos consignes qui n'est jamais arrivée.
+absent, c'est la fin de vos consignes qui n'est jamais arrivée. Avec le pointeur, rien de long
+n'est collé : c'est l'agent qui contrôle les deux marqueurs dans les fichiers, et qui s'arrête si
+l'un manque.
 
 ---
 
