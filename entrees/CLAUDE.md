@@ -9,10 +9,8 @@ désigner : il ne porte aucune consigne propre, tout est dans `ai-memory/`.
 4. `ai-memory/hotes/claude.md`
 
 Hôte : **Claude**. Ta fiche d'hôte est `ai-memory/hotes/claude.md`.
-@ai-memory/README.md
 @ai-memory/NOYAU-instructions-projet.md
 @ai-memory/noyau-local.md
-@ai-memory/hotes/claude.md
 
 Le cerveau courant du projet est `ai-memory/`, et c'est la seule source normative. `_archive/` est
 la trace scellée de ce qui a été fait : on la lit, on ne la modifie jamais.

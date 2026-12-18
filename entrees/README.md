@@ -36,6 +36,9 @@ Les trois fichiers sont **identiques**, à deux exceptions près :
 2. **les lignes `@`** de `CLAUDE.md` : Claude Code importe les fichiers par cette syntaxe. Ce n'est
    pas garanti partout (une session Cowork a reçu le texte sans les fichiers importés) : la liste
    reste la consigne, et chaque hôte lit lui-même les fichiers, dans son ordre.
+   Seuls le NOYAU et `noyau-local.md` sont importés : Claude Code plafonne l'ensemble importé à
+   150 000 caractères, et une instance l'a dépassé en important aussi le README et sa fiche d'hôte
+   (18/12/2026). Ces deux-là se lisent, sans import.
 
 Retirez les lignes `@`, la ligne `Hôte` et la ligne de la liste qui nomme la fiche : ce qui reste
 doit être le même texte, au caractère près. C'est ce que

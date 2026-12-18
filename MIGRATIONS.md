@@ -164,6 +164,9 @@ Deux ajouts, aucun retrait.
 ### Ce que l'agent fait seul
 
 - **`noyau/delegations.md`** : le créer, identique à celui de cette étiquette.
+- **`CLAUDE.md`** à la racine : retirer les lignes `@ai-memory/README.md` et
+  `@ai-memory/hotes/claude.md`, garder celles du NOYAU et de `noyau-local.md` (point 1ter : c'est le
+  `CLAUDE.md` de cette étiquette). Claude Code plafonne l'ensemble importé à 150 000 caractères.
 - **`noyau/recollage.md`**, **`noyau/migration.md`** : les remplacer en entier par ceux de cette
   étiquette. **`hotes/claude.md`** : remplacer la partie « Du gabarit », sans toucher à « Constaté
   ici ».
