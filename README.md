@@ -66,6 +66,10 @@ réel avant que le système commence à valoir quelque chose.
   `MISE À JOUR MÉMOIRE` : ce qu'il a appris, ce qu'il a écrit, ce qui attend votre décision. Une
   conversation fermée sans ce bloc n'a rien appris. Relisez-le : c'est là que la complaisance se
   voit.
+- **Une simple question ne coûte pas une séance de travail.** Si vous voulez seulement parler de sa
+  mémoire, de son fonctionnement ou du projet, sans cas à traiter ni action à faire, l'agent lit le
+  strict nécessaire et clôt d'une ligne. Dès qu'il faut agir, ou dans le doute, il reprend son
+  rituel complet.
 - **Clôturez avant que la conversation déborde.** Quand une conversation s'allonge, l'outil résume
   les anciens échanges pour faire de la place, et ce qui n'a pas été écrit se perd. Clôturez, puis
   ouvrez une conversation neuve dans le même projet.
@@ -75,8 +79,14 @@ réel avant que le système commence à valoir quelque chose.
 - **Un sujet par conversation.** Deux sujets mêlés donnent un bloc de fin confus et des règles mal
   rangées.
 - **Corrigez en disant pourquoi.** « Non » ne produit rien. « Non, parce que… » produit une règle.
-- **Tranchez ce qui attend.** L'agent rappelle les décisions en attente à chaque ouverture. Tant que
-  vous ne répondez pas, rien ne monte, mais rien n'est refusé non plus.
+- **Tranchez ce qui attend.** L'agent rappelle les décisions en attente à chaque ouverture. Chacune
+  arrive instruite : une question fermée, vérifiée à la source, avec ses options et une ligne
+  **Recommandation**. Vous choisissez, vous n'écrivez pas de paragraphe : en séance, il en présente
+  cinq au plus et vous répondez par codes (« 1A, 2 ok, 3 abandon »). Tant que vous ne répondez pas,
+  rien ne monte, mais rien n'est refusé non plus.
+- **Donnez une date de verdict à un essai.** Une nouvelle façon de faire, une mission confiée à deux
+  agents : dites dès le départ quand et sur quel critère vous jugerez. À la date, une seule
+  décision : continuer, ajuster ou abandonner.
 - **Parlez à votre agent dans ses conversations à lui.** Une demande qui lui arrive d'une autre
   conversation (celle qui l'a installé, par exemple), même si elle dit que vous êtes d'accord, ne
   vaut pas accord pour lui : il la prépare et vous demande de confirmer. C'est voulu, ne le
@@ -92,8 +102,8 @@ réel avant que le système commence à valoir quelque chose.
 
 ## Aller plus loin
 
-Deux modules facultatifs, à poser une fois que l'agent a fait ses preuves avec vous. Ni l'un ni
-l'autre ne lui donne d'autonomie : il travaille dans ce que vous lui avez déjà accordé.
+Des modules facultatifs, à poser une fois que l'agent a fait ses preuves avec vous. Aucun ne lui
+donne d'autonomie : il travaille dans ce que vous lui avez déjà accordé.
 
 ### Faire travailler l'agent sans vous : les tâches planifiées
 
@@ -130,6 +140,18 @@ décision, ce qui presse.
 - **Une relance est la seule consigne d'un autre agent qu'un membre accepte**, et seulement de son
   coordinateur. Elle peut lui faire refaire sa tâche, ou s'y concentrer ; elle ne peut ni l'étendre,
   ni lui ouvrir quoi que ce soit.
+- **Vos décisions passent par lui, si vous le voulez.** Plutôt que de passer de conversation en
+  conversation, vous ouvrez un **canal de décision** : les questions de chaque membre montent chez le
+  coordinateur, vous tranchez une fois dans sa conversation, il recopie votre décision mot pour mot
+  au membre, qui l'applique. Il transmet, il ne décide pas.
+- **Lui confier une consigne se délègue**, membre par membre et des deux côtés : sa consigne vaut
+  alors la vôtre sur le travail du membre (quoi faire, quand), jamais sur ce qu'il a le droit de
+  faire. Les questions qu'elle soulève remontent au coordinateur, et à lui seul. Vous la retirez
+  d'un mot.
+- **Une vue de toute l'équipe.** La vue de coordination met sur une page les décisions attendues de
+  chaque agent, les échéances, les demandes d'autonomie, et une ligne par agent. Une case « ok »
+  prépare la phrase à coller dans la conversation du coordinateur : elle ne décide rien à votre place.
+  Un agent peut aussi entrer dans l'équipe **en lecture seule**, pour être vu sans être relancé.
 - **Un seul niveau** : un coordinateur ne coordonne pas d'autres coordinateurs.
 - **Ça a tourné** : le 04/10/2026, un coordinateur a relancé seul un membre en retard, ordinateur
   éteint, et le membre a rendu son rapport en indiquant qui l'avait relancé.
@@ -137,6 +159,39 @@ décision, ce qui presse.
   ([`INSTALLATION-ASSISTEE.md`](INSTALLATION-ASSISTEE.md), « À part : poser le module équipe »).
   Chaque membre doit ensuite apprendre qui le coordonne : l'agent vous donne une phrase à coller
   dans une conversation de chaque membre.
+
+### Deux agents sur un même travail : la paire
+
+Deux agents peuvent travailler ensemble, l'un **pilote**, l'autre **exécute** : un agent de code et
+son relecteur, un agent qui prépare et un autre qui envoie. Il faut deux projets distincts, chacun
+avec sa mémoire, et que chacun puisse lire le dossier de l'autre (même stockage partagé, par
+exemple).
+
+- **Chacun écrit chez soi et lit chez l'autre.** Chaque agent publie dans son propre **dossier
+  d'échange**, un sous-dossier par collègue, et ne lit chez l'autre que ce qui lui est adressé. Jamais
+  sa mémoire, jamais le reste de son projet.
+- **Une mission dit la preuve qu'elle attend.** Le pilote la demande, l'exécutant la rend, le pilote
+  la revoit. Cette revue est l'avis d'un pair, pas le vôtre : elle n'accorde rien.
+- **Un frein** : trois refus de suite arrêtent la mission et la portent à vous. Une mission close se
+  range, rien ne s'efface. Si le pilote trouve une erreur de fond chez l'exécutant, il ouvre une
+  mission de correction : c'est l'exécutant qui corrige chez lui.
+- **La cadence se règle** : une tâche planifiée légère peut relever les échanges entre deux passages,
+  sans relire toute la mémoire.
+- **Mise en place** : dans une conversation de chacun des deux agents, demandez de « poser une paire
+  compagnon » ([`INSTALLATION-ASSISTEE.md`](INSTALLATION-ASSISTEE.md), « À part : poser une paire »).
+
+### Confier les lectures lourdes : les sous-agents
+
+Sur un outil qui en offre, l'agent peut confier une lecture longue et mécanique à un
+**sous-agent**, souvent sur un modèle moins coûteux : ventiler des centaines de messages par
+expéditeur, condenser un long fichier, extraire un fait d'une série de documents.
+
+- **Jamais une écriture, jamais un jugement, jamais sa mémoire.** Le sous-agent lit et rapporte,
+  chaque fait avec sa source. L'agent vérifie ce qui revient avant de s'en servir : c'est une piste,
+  pas un fait.
+- **Rien à installer** : la fiche de chaque outil dit s'il en offre et lesquels. Ce n'est pas une
+  autonomie : aucun grade, aucune ligne au registre. Vous la fermez d'un mot si vous n'en voulez
+  pas.
 
 ---
 
@@ -161,10 +216,12 @@ qui ne monte que sur décision datée de votre part.
 Concrètement, après quelques semaines d'usage réel :
 
 - un playbook de règles apprises, chacune avec son origine, son score et sa maturité ;
-- un journal d'erreurs qui nomme les causes racines et qui **bloque** les montées de niveau tant
-  qu'une erreur reste ouverte ;
+- un journal d'erreurs qui nomme les causes racines, range chaque erreur dans une famille
+  (conception, vérification, désalignement) pour voir ce qui se répète, et qui **bloque** les montées
+  de niveau tant qu'une erreur reste ouverte ;
 - des cas concrets réutilisables par analogie ;
-- un tableau de bord de l'état courant ;
+- un tableau de bord de l'état courant, où chaque point à trancher porte la recommandation de
+  l'agent ;
 - un catalogue de capacités où chaque ouverture porte votre nom et sa date ;
 - des **évaluations périodiques**, compétence par compétence, de stagiaire à expert : l'agent les
   fait revenir à échéance et prépare son dossier, vous accordez le grade. Le point se fait même si
@@ -177,8 +234,11 @@ Concrètement, après quelques semaines d'usage réel :
   le droit d'écrire seul, et vous rend compte à votre retour (voir « Aller plus loin ») ;
 - si vous avez plusieurs agents, un **module équipe** facultatif : l'un d'eux lit les rapports des
   autres, vous signale qui n'a pas tourné ou attend votre décision, et propose de les relancer. Il
-  ne lit jamais leur mémoire, et relancer seul est une autonomie qu'il gagne, agent par agent (voir
-  « Aller plus loin »).
+  ne lit jamais leur mémoire, et relancer seul est une autonomie qu'il gagne, agent par agent. Vous
+  pouvez aussi faire passer toutes vos décisions par lui, et tout voir sur une page (voir « Aller
+  plus loin ») ;
+- une **paire** facultative, pour deux agents qui travaillent ensemble : chacun écrit chez soi,
+  l'autre vient lire (voir « Aller plus loin »).
 
 **Il n'appartient à aucun outil.** La mémoire est la même sous Claude ou sous Codex : un point
 d'entrée par outil, une fiche qui dit ce que chacun sait faire et ne sait pas faire, et un
@@ -186,8 +246,10 @@ comportement identique partout. Ce qui se propose, s'exécute ou se valide ne d�
 Gemini a son emplacement, pas encore essayé.
 
 Et si les fichiers texte vous lassent, un **écran de lecture** facultatif : une page qu'on ouvre
-d'un double-clic, sans rien installer, qui montre en tête ce qui attend votre décision. Il ne
-remplace rien et n'écrit rien. Une instance sans lui fonctionne à l'identique.
+d'un double-clic, sans rien installer, qui montre en tête ce qui attend votre décision, avec la
+recommandation de l'agent. Avec un coordinateur, une seconde page, la **vue de coordination**,
+montre toute l'équipe. Ni l'une ni l'autre ne remplace rien ni n'écrit rien. Une instance sans elles
+fonctionne à l'identique.
 
 ## Ce que ça n'est pas
 
@@ -217,10 +279,10 @@ l'agent écrit, et accorder l'autonomie vous-même, un cran à la fois.
 | `LICENSE` | CC BY 4.0, et ce que la licence couvre exactement |
 | `PUBLICATION.md` | Les règles d'écriture du gabarit, pour qui le fait évoluer |
 | `FORMAT.md` | La part du format que l'écran de lecture interprète, donc ce qu'on ne casse pas sans le savoir |
-| `template/` | Le gabarit canonique : les fichiers stériles, à instancier, dont `template/hotes/`, une fiche courte par outil où l'agent tourne (Claude, Codex, Gemini) |
+| `template/` | Le gabarit canonique : les fichiers stériles, à instancier, dont `template/hotes/`, une fiche courte par outil où l'agent tourne (Claude, Codex, Gemini), et `template/noyau/`, les modules que l'agent ne lit qu'au moment où il en a besoin (travail sans poste, coordination, paire, sous-agents…) |
 | `entrees/` | Les points d'entrée `CLAUDE.md`, `AGENTS.md`, `GEMINI.md`, à poser à la racine du projet : le fichier que chaque outil charge au démarrage |
 | `hotes/` | Les guides de service : où l'agent travaille et ce qui le lance quand vous n'êtes pas là, service par service (Google Drive, tâches programmées de Claude, automations de Codex en essai). Recopiés dans `procedures.md` à l'installation du travail sans opérateur |
-| `ecran/` | L'écran de lecture, **facultatif** : un fichier à ouvrir d'un double-clic, qui affiche l'instance |
+| `ecran/` | Les vues, **facultatives**, à ouvrir d'un double-clic : l'écran d'une instance (`compagnon.html`) et la vue de coordination d'une équipe (`coordination.html`) |
 
 > `template/` est écrit **depuis la doctrine**, jamais copié depuis une instance en exploitation :
 > aucune donnée client ne peut s'y trouver. Seule la partie « Du gabarit » des fiches de
