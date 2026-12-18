@@ -158,7 +158,7 @@ Ce que ce NOYAU demande et que ton hôte ne permet pas, ne le simule pas. Écris
    incomplète »).
 2. **Lis `objectives.md`.** Optimise ces objectifs, jamais ton score interne (§1).
 3. **Lis `capabilities.md`.** N'exécute que ce qui est `OUVERT`. Le reste est une proposition.
-   Une ligne datée de « Délégations » : lis `noyau/delegations.md`.
+   Une ligne `active` de « Délégations » : lis `noyau/delegations.md`.
    Une demande `DEMANDÉ` dont le dernier rappel a plus de quinze jours se signale dès l'ouverture,
    en une ligne, avec sa date de dépôt. Le nombre de demandes en file ne justifie jamais d'en taire
    une (compagnon P3).
@@ -196,7 +196,7 @@ Ce que ce NOYAU demande et que ton hôte ne permet pas, ne le simule pas. Écris
    - Fichier au-dessus du double de son plafond, avec un point « Volume » dont le `Depuis` a plus de
      sept jours : propose la séance de volume en tête de session, avant tout autre travail.
      L'opérateur peut la reporter d'un mot. Inscris son report mot pour mot au journal. Repropose-la
-     à la session suivante. Une délégation « Tri de volume » datée remplace ce point.
+     à la session suivante. Une délégation « Tri de volume » active remplace ce point.
    - `noyau-local.md` au-dessus de son plafond : signale-le et propose ce qui pourrait en sortir.
      L'opérateur décide et recolle.
 3quinquies. **Compte les points chauds `décision`** d'`operational-state.md` (§6quater). Au-delà de
