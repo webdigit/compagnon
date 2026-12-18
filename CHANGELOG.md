@@ -10,6 +10,30 @@ ne la change qu'en migrant explicitement.
 **Ce fichier et les étiquettes git sont la seule source du numéro de version.** Aucun autre document
 ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
+## [0.45.1] - 2026-12-18
+
+### Changé
+
+- **README** : il rattrape ce que les versions 0.28.0 à 0.45.0 ont changé pour l'opérateur.
+  « Bien s'en servir » gagne le parcours discussion (une simple question ne coûte pas une séance), la
+  décision instruite (ligne `Recommandation`, séance de cinq, réponse par codes) et la date de
+  verdict. « Aller plus loin » gagne, côté équipe, le canal de décision, la consigne déléguée, la vue
+  de coordination et le membre en lecture seule ; et deux modules : la paire (P18) et la lecture
+  confiée aux sous-agents. « Ce que fait compagnon » gagne la famille d'une erreur, la
+  recommandation au tableau de bord, la paire et la vue de coordination. Le tableau du dépôt nomme
+  `template/noyau/` et les deux vues d'`ecran/`. Aucun nombre recopié (R7).
+- **README, « À quoi ça ressemble »** : deux captures, l'écran d'une instance et la vue de
+  coordination, prises sur les états d'exemple fictifs d'`ecran/`. Dossier `images/`.
+
+### La leçon
+
+La leçon de la 0.25.1 ne tient pas d'elle-même : de la 0.28.0 à la 0.45.0, les versions ont changé
+ce que l'opérateur peut faire sans que le README bouge. Une version qui ajoute un geste à
+l'opérateur se relit aussi depuis le README.
+
+Origine : remarque de JC, 18/12/2026, et une demande reçue sur LinkedIn : « un site vitrine ou
+des captures d'écran pour voir rapidement ce que l'outil propose ».
+
 ## [0.45.0] - 2026-12-15
 
 ### Ajouté
