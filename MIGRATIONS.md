@@ -162,7 +162,7 @@ Un ajout, aucun retrait.
 
 - **`noyau/delegations.md`** : le créer, identique à celui de cette étiquette.
 - **`capabilities.md`** : ajouter la section « Délégations » telle que le gabarit la donne, avant
-  « Interdits absolus », ses deux lignes à `active`, comme le gabarit : les délégations sont
+  « Interdits absolus », ses deux lignes à `active` et leur `Où en est` vide, comme le gabarit : les délégations sont
   actives par défaut. C'est la seule écriture de l'agent dans cette section. Remplacer la phrase du bandeau de gouvernance sur le statut
   `OUVERT` et la note sous le registre (« à cinq exceptions ») par celles du gabarit. Ne toucher à
   rien d'autre de la zone manuelle.

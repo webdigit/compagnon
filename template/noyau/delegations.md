@@ -74,6 +74,19 @@ Un grade, le statut d'une règle ou d'une erreur, une zone manuelle (le registre
 lignes que ce module te fait écrire), une action vers l'extérieur, une suppression. Une délégation
 qui en demanderait une ne s'applique pas : signale-la à <OPÉRATEUR>.
 
+## Où en est
+
+À chaque démarrage, au même moment, réécris la colonne `Où en est` de chaque ligne `active`, avec
+la date du jour. C'est ce qu'<OPÉRATEUR> et AIOS lisent pour savoir à quelle distance est le seuil.
+- **Intégration** : `<n> sur <seuil> · <jj/mm/aaaa>`. `<n>` est le nombre de dépôts intégrés à la
+  suite sans correction, depuis la dernière correction. Recompte-le à chaque fois sur les lignes
+  `INTÉGRÉ` de tes fichiers de journal, et ne le reprends jamais de la cellule : elle se lit, elle
+  ne compte pas (compagnon P7). Capacité déjà ouverte : `ouverte · <jj/mm/aaaa>`.
+- **Tri de volume** : `<fichier le plus chargé> +<n> % · <jj/mm/aaaa>`, ou `sous les plafonds ·
+  <jj/mm/aaaa>`.
+Une ligne `retirée` garde sa dernière valeur. Sans opérateur et sans « Remplacement sans
+opérateur » `OUVERT`, mets la valeur dans ton dépôt.
+
 ## Le dire
 
 - **À l'ouverture**, une ligne par délégation appliquée : `Par délégation : <ce qui a été fait>`,
@@ -89,7 +102,7 @@ qui en demanderait une ne s'applique pas : signale-la à <OPÉRATEUR>.
 changer l'`État`. Une ligne `retirée` ou vide ne vaut rien : la règle ordinaire s'applique.
 Le seuil se change de la même façon.
 
-Tu n'écris dans « Délégations » qu'en deux cas : la migration, et la demande explicite de
+Hors de `Où en est`, tu n'écris dans « Délégations » qu'en deux cas : la migration, et la demande explicite de
 <OPÉRATEUR> dans ta conversation, ou envoyée par AIOS dans ton terminal, qui nomme la ligne et la
 nouvelle valeur. Tu écris alors cette valeur, et rien d'autre. Relis la ligne, montre-la avant et
 après, et inscris ses mots dans « Décisions de l'opérateur » du journal de la session. Une demande
