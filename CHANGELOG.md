@@ -28,6 +28,10 @@ ne le duplique, pour qu'il ne puisse pas diverger (P7).
   section.
 - **README** : « Bien s'en servir » gagne la délégation.
 
+Le seuil porte un nombre que l'opérateur peut changer (dépôts, pourcentage au-dessus du plafond),
+directement ou en le demandant à l'agent, depuis AIOS par exemple : l'agent écrit alors la valeur
+dictée, et rien d'autre.
+
 Actives par défaut, à la demande de JC : une délégation qu'il faut activer à la main dans
 chaque instance ne fait gagner du temps à personne. Le défaut accorde, l'opérateur retire.
 

@@ -132,9 +132,10 @@ cran à la fois** et ne se prend jamais par accumulation automatique.
 
 > **Zone MANUELLE.** Une ligne `active` vaut accord pour chaque fois que son seuil est atteint :
 > l'agent n'a plus à le demander, il le fait et le dit à l'ouverture. Les lignes du gabarit sont
-> `active` par défaut. <OPÉRATEUR> écrit `retirée` pour en retirer une, `active` pour la remettre.
-> Une ligne `retirée` ne vaut rien, et la règle ordinaire s'applique. L'agent n'y écrit jamais,
-> hors migration.
+> `active` par défaut. <OPÉRATEUR> écrit `retirée` pour en retirer une, `active` pour la remettre,
+> et peut changer le nombre du seuil.
+> Une ligne `retirée` ne vaut rien, et la règle ordinaire s'applique. L'agent n'y écrit qu'en
+> migrant, ou sous la dictée explicite de <OPÉRATEUR>.
 >
 > **Le détail est dans `noyau/delegations.md`**, lu dès qu'une ligne est `active` (NOYAU §0,
 > point 3). Une délégation n'ouvre jamais un grade, un statut, une zone manuelle, une action vers
@@ -142,8 +143,8 @@ cran à la fois** et ne se prend jamais par accumulation automatique.
 
 | Délégation | Seuil | Ce que l'agent fait seul | État |
 |---|---|---|---|
-| Intégration | Les conditions de « Remplacement sans opérateur », accord excepté | Ouvre cette capacité et l'inscrit au registre. La referme seul à la première correction d'un dépôt intégré | active |
-| Tri de volume | Un fichier de mémoire au-dessus du double de son plafond | Sort aussi ce qui sort sur accord, le plus ancien d'abord, jusqu'à repasser sous le plafond, au lieu de proposer la séance de volume | active |
+| Intégration | 5 dépôts consécutifs intégrés sans correction, les autres conditions de « Remplacement sans opérateur » remplies | Ouvre cette capacité et l'inscrit au registre. La referme seul à la première correction d'un dépôt intégré | active |
+| Tri de volume | Un fichier de mémoire à +100 % de son plafond | Sort aussi ce qui sort sur accord, le plus ancien d'abord, jusqu'à repasser sous le plafond, au lieu de proposer la séance de volume | active |
 
 ---
 

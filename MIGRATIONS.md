@@ -174,8 +174,8 @@ Un ajout, aucun retrait.
 
 - **Recoller le NOYAU** dans les Instructions de chaque projet, sauf si AIOS a posé la copie et
   contrôlé ses marqueurs (`noyau/recollage.md`).
-- **Retirer les délégations qu'il ne veut pas**, en écrivant `retirée` dans leur `État`. Sans rien
-  faire, elles s'appliquent dès la session suivante.
+- **Retirer les délégations qu'il ne veut pas**, en écrivant `retirée` dans leur `État`, et changer
+  un seuil s'il le veut. Sans rien faire, elles s'appliquent dès la session suivante.
 
 ### Comment vérifier
 
