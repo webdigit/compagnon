@@ -32,6 +32,10 @@ Le seuil porte un nombre que l'opérateur peut changer (dépôts, pourcentage au
 directement ou en le demandant à l'agent, depuis AIOS par exemple : l'agent écrit alors la valeur
 dictée, et rien d'autre.
 
+La colonne `Où en est`, réécrite par l'agent à chaque démarrage, dit à quelle distance est le
+seuil : `3 sur 5` dépôts sans correction, ou le fichier le plus chargé et son dépassement. C'est une
+lecture datée, recomptée à chaque fois sur les journaux, jamais une source : la règle R7 tient.
+
 Actives par défaut, à la demande de JC : une délégation qu'il faut activer à la main dans
 chaque instance ne fait gagner du temps à personne. Le défaut accorde, l'opérateur retire.
 
