@@ -22,6 +22,8 @@ ne le duplique, pour qu'il ne puisse pas diverger (P7).
   confiée aux sous-agents. « Ce que fait compagnon » gagne la famille d'une erreur, la
   recommandation au tableau de bord, la paire et la vue de coordination. Le tableau du dépôt nomme
   `template/noyau/` et les deux vues d'`ecran/`. Aucun nombre recopié (R7).
+- **README, « À quoi ça ressemble »** : deux captures, l'écran d'une instance et la vue de
+  coordination, prises sur les états d'exemple fictifs d'`ecran/`. Dossier `images/`.
 
 ### La leçon
 
@@ -29,7 +31,8 @@ La leçon de la 0.25.1 ne tient pas d'elle-même : de la 0.28.0 à la 0.45.0, le
 ce que l'opérateur peut faire sans que le README bouge. Une version qui ajoute un geste à
 l'opérateur se relit aussi depuis le README.
 
-Origine : remarque de JC, 18/12/2026.
+Origine : remarque de JC, 18/12/2026, et une demande reçue sur LinkedIn : « un site vitrine ou
+des captures d'écran pour voir rapidement ce que l'outil propose ».
 
 ## [0.45.0] - 2026-12-15
 

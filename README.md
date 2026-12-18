@@ -5,6 +5,22 @@
 Pas un logiciel. Pas une dépendance. Un dossier de fichiers texte et une doctrine qui les fait
 vivre.
 
+## À quoi ça ressemble
+
+L'agent tient sa mémoire en fichiers texte. Si vous préférez la lire d'un coup d'œil, un **écran**
+facultatif l'affiche, sans rien installer : un double-clic sur une page. En tête, ce qui attend
+votre décision ; ensuite, les erreurs qui freinent ses montées de niveau et les règles qu'il
+apprend.
+
+![L'écran d'une instance : ce qui attend votre décision, le frein, les erreurs et les règles à confirmer](images/ecran-instance.png)
+
+Avec plusieurs agents, la **vue de coordination** met toute l'équipe sur une page : les décisions
+attendues de chacun, avec la recommandation de l'agent, puis les échéances.
+
+![La vue de coordination : les décisions attendues de toute l'équipe et les échéances](images/vue-coordination.png)
+
+_Captures faites sur les exemples fictifs livrés dans [`ecran/`](ecran/) : aucune donnée réelle._
+
 ---
 
 ## Installer
