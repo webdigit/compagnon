@@ -10,6 +10,39 @@ ne la change qu'en migrant explicitement.
 **Ce fichier et les étiquettes git sont la seule source du numéro de version.** Aucun autre document
 ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
+## [0.46.0] - 2026-12-18
+
+### Ajouté
+
+- **Les délégations** (`capabilities.md`, nouvelle section « Délégations » ; `noyau/delegations.md`,
+  nouveau module) : une décision qui revient toujours dans les mêmes termes, l'opérateur l'accorde
+  une fois pour toutes en datant sa ligne. L'agent l'applique au démarrage, juste après le contrôle
+  des tailles (§0, point 3quater), donc avant le compte des points `décision`. Il le dit en une
+  ligne à l'ouverture et au journal. Deux lignes au gabarit, sans date : **Intégration** (les
+  conditions de « Remplacement sans opérateur » remplies, l'agent ouvre la capacité lui-même et la
+  referme à la première correction) et **Tri de volume** (un fichier au-delà du double de son
+  plafond : ce qui sort sur accord sort aussi, le plus ancien d'abord, jusqu'à repasser sous le
+  plafond, au lieu de proposer la séance de volume). Jamais délégués : un grade, un statut, une
+  zone manuelle, une action vers l'extérieur, une suppression. L'agent n'écrit jamais dans la
+  section.
+- **README** : « Bien s'en servir » gagne la délégation.
+
+### Pourquoi le NOYAU change (R9)
+
+Deux déclencheurs, qui doivent être lus avant le module : au point 3 du §0, une ligne datée fait lire
+`noyau/delegations.md` ; au point 3quater, la délégation « Tri de volume » remplace la proposition de
+séance. Le détail est dans le module. Pour compenser, la phrase du point 3quater sur la taille du
+NOYAU sort : le tableau du §5 dit déjà la même chose. Le NOYAU prend 23 octets net et reste au-dessus
+de son plafond de 85 Ko, où il était déjà.
+
+### La leçon
+
+Une décision que l'opérateur accorde à chaque fois n'est plus une décision : c'est une file
+d'attente. Le gabarit demandait son accord au bon moment, mais à chaque fois, et les décisions en
+attente prenaient plus de temps qu'elles n'en valaient. Origine : JC, 18/12/2026 : « quand on arrive
+à 5 intégrations, on ne demande plus et on intègre. Quand on arrive à +100 % du poids de fichier, on
+fait le tri ».
+
 ## [0.45.1] - 2026-12-18
 
 ### Changé

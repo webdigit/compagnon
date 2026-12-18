@@ -100,6 +100,10 @@ réel avant que le système commence à valoir quelque chose.
   **Recommandation**. Vous choisissez, vous n'écrivez pas de paragraphe : en séance, il en présente
   cinq au plus et vous répondez par codes (« 1A, 2 ok, 3 abandon »). Tant que vous ne répondez pas,
   rien ne monte, mais rien n'est refusé non plus.
+- **Déléguez ce que vous accordez toujours.** Certaines décisions reviennent sans cesse dans les
+  mêmes termes, comme ouvrir l'écriture de nuit quand l'agent a fait ses preuves, ou trier un
+  fichier devenu trop lourd. Datez leur ligne dans « Délégations » de `capabilities.md` : l'agent le fera seul au
+  démarrage et vous le dira à l'ouverture. Effacez la date pour reprendre la main.
 - **Donnez une date de verdict à un essai.** Une nouvelle façon de faire, une mission confiée à deux
   agents : dites dès le départ quand et sur quel critère vous jugerez. À la date, une seule
   décision : continuer, ajuster ou abandonner.
