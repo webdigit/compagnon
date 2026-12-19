@@ -109,7 +109,8 @@ réel avant que le système commence à valoir quelque chose.
   maintenance de base (intégrer ses dépôts, archiver ce qui dépasse, ranger les doublons de
   synchronisation) se fait ainsi sans vous, même la nuit ; rien ne se supprime, tout s'archive.
   Écrivez `retirée` sur une ligne pour reprendre la main. Avec une équipe, vous pouvez aussi
-  laisser le pilote trancher ce qui reste de la maintenance de chaque agent : un clic dans AIOS.
+  laisser le pilote trancher ce qui reste de la maintenance de chaque agent, et le mettre à jour
+  du gabarit : un clic dans AIOS. Une migration archive d'abord ce qu'elle remplace et se défait.
 - **Donnez une date de verdict à un essai.** Une nouvelle façon de faire, une mission confiée à deux
   agents : dites dès le départ quand et sur quel critère vous jugerez. À la date, une seule
   décision : continuer, ajuster ou abandonner.

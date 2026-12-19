@@ -10,6 +10,29 @@ ne la change qu'en migrant explicitement.
 **Ce fichier et les étiquettes git sont la seule source du numéro de version.** Aucun autre document
 ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
+## [0.49.0] - 2026-12-19
+
+### Ajouté
+
+- **Le pilote met ses membres à jour, sur un clic de <OPÉRATEUR>.** La mission `U` et la capacité
+  « Mise à jour à la demande du coordinateur » existaient, mais s'ouvraient par un accord dit à
+  chaque agent. Elles s'ouvrent maintenant aussi par un reçu AIOS `mise-a-jour-pilote-…json`, posé
+  chez le membre et chez le pilote, sur le modèle de la maintenance par le pilote (0.48.0). Ce qui
+  attend un accord pendant une migration l'attend toujours.
+- **Toute migration archive d'abord ce qu'elle remplace** (`noyau/migration.md`, §6bis, point
+  4bis), dans `_archive/migration/<de>-vers-<à>-<date>/`, et se défait d'un mot de <OPÉRATEUR>.
+  Vaut aussi pour une migration demandée par l'opérateur.
+
+### Pourquoi le NOYAU change (R9)
+
+Le déclencheur du §0, point 3, nomme le nouveau reçu : sans lui, le membre ne lirait pas le module
+qui l'interprète. Le reste est dans les modules. Le NOYAU prend 32 octets.
+
+### La leçon
+
+Une migration sans opérateur n'est acceptable que si elle se défait. Origine : JC, 19/12/2026 :
+« Est-ce que Vincent pourra faire les migrations vers la 0.49, 0.50, etc. »
+
 ## [0.48.0] - 2026-12-19
 
 ### Ajouté

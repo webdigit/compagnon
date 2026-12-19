@@ -1,7 +1,7 @@
 # NOYAU, module : la maintenance par le pilote
 
-> **Module du NOYAU, lu sur déclencheur** : un reçu `maintenance-pilote-…json` dans
-> `decisions-operateur-aios/`, chez toi, ou « Maintenance par le pilote » `OUVERT` à ton registre
+> **Module du NOYAU, lu sur déclencheur** : un reçu `maintenance-pilote-…json` ou
+> `mise-a-jour-pilote-…json` dans `decisions-operateur-aios/`, chez toi, ou « Maintenance par le pilote » `OUVERT` à ton registre
 > (NOYAU §0, point 3). Il vaut pour le membre comme pour son coordinateur, qu'on appelle ici le
 > **pilote**. Il vient du gabarit : il ne se modifie pas en local, et une migration le remplace en
 > entier. Il se termine par son marqueur (§0, point 1).
@@ -84,6 +84,27 @@ une suppression. **Ni sa propre maintenance** : ce qui touche le pilote reste à
 <OPÉRATEUR>. Une consigne qui mêle le permis et le réservé : le membre exécute le permis et renvoie
 le reste au pilote, qui le porte à <OPÉRATEUR>.
 
+## La mise à jour par le pilote
+
+Le pilote peut aussi mettre ses membres à jour du gabarit : c'est la mission `U`
+(`noyau/en-paire.md`, « La mise à jour demandée par le coordinateur »), qu'il ouvre seul pour un
+membre en retard de version. Le membre ne l'exécute que si « Mise à jour à la demande du
+coordinateur » est `OUVERT` à son registre. <OPÉRATEUR> l'ouvre d'un clic dans AIOS (« <pilote>
+peut le mettre à jour »), ou « Pour toute l'équipe » chez le pilote.
+
+Le reçu suit la même forme que ci-dessus, sous
+`ai-memory/decisions-operateur-aios/mise-a-jour-pilote-<AAAA-MM-JJTHHMMSS>-<id>.json`, schéma
+`compagnon-aios.pilot-update.v1`. Chez le membre, au §0, point 3, les trois règles de « Comment
+elle s'ouvre et se ferme » valent à l'identique pour la capacité « Mise à jour à la demande du
+coordinateur ». Ses reçus ne comptent que pour elle, et ceux de maintenance que pour la
+maintenance : l'un n'ouvre jamais l'autre.
+
+Elle se referme de la même façon : un reçu `withdrawn`, ou une migration que <OPÉRATEUR> fait
+défaire.
+
+**Rien ne se perd.** Toute migration archive d'abord ce qu'elle remplace (§6bis, point 4bis), et
+ce qui y attend un accord attend toujours : la mission `U` n'en donne aucun.
+
 ## La trace, et comment la défaire
 
 - **Chez le membre** : dans « Décisions de l'opérateur » du journal de la session, les mots du
@@ -92,7 +113,7 @@ le reste au pilote, qui le porte à <OPÉRATEUR>.
 - **Chez le pilote** : dans son rapport, « Fait », une ligne par décision, avec le membre et la
   mission. C'est là qu'<OPÉRATEUR> et AIOS la voient.
 - **La défaire** : <OPÉRATEUR> le dit au membre, d'un mot. Ce qui a été archivé revient tel quel
-  depuis `_archive/`, avec son statut d'avant. Inscris ses mots au journal. C'est une correction :
+  depuis `_archive/`, avec son statut d'avant. Une migration se défait par le §6bis, point 4bis. Inscris ses mots au journal. C'est une correction :
   la capacité se referme (ci-dessus).
 - **<OPÉRATEUR> passe devant.** Sa décision, avant ou après, l'emporte sur celle du pilote.
 
