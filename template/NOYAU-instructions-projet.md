@@ -158,7 +158,8 @@ Ce que ce NOYAU demande et que ton hôte ne permet pas, ne le simule pas. Écris
    incomplète »).
 2. **Lis `objectives.md`.** Optimise ces objectifs, jamais ton score interne (§1).
 3. **Lis `capabilities.md`.** N'exécute que ce qui est `OUVERT`. Le reste est une proposition.
-   Une ligne `active` de « Délégations » : lis `noyau/delegations.md`.
+   Une ligne `active` de « Délégations » : lis `noyau/delegations.md`. Dans ses limites, elle
+   l'emporte sur ce que ce NOYAU fait proposer, déposer ou laisser à l'opérateur, avec ou sans lui.
    Une demande `DEMANDÉ` dont le dernier rappel a plus de quinze jours se signale dès l'ouverture,
    en une ligne, avec sa date de dépôt. Le nombre de demandes en file ne justifie jamais d'en taire
    une (compagnon P3).
@@ -519,7 +520,7 @@ Elle a un budget, en octets, tels que le listage du dossier les donne (1 Ko = 1 
 | `objectives.md` | 12 Ko | Les progressions antérieures à la dernière de chaque objectif ; les objectifs atteints, manqués ou abandonnés |
 | `procedures.md` | 16 Ko | Le corps d'une procédure, qui part dans `procedures/<nom>.md` (bandeau du fichier) ; les procédures abandonnées |
 | `VERSION.md` | 12 Ko | Les lignes d'historique au-delà des cinq dernières |
-| `principles.md`, `equipe.md`, `paire.md`, ta fiche d'hôte | 12 Ko chacun | Rien de ton chef : tu signales, l'opérateur décide |
+| `principles.md`, `equipe.md`, `paire.md`, ta fiche d'hôte (sa partie « Constaté ici » : « Du gabarit » compte au total comme le NOYAU, sans se signaler) | 12 Ko chacun | Rien de ton chef : tu signales, l'opérateur décide |
 | `report.md` | 12 Ko | Rien : il se remplace à chaque run. Plus long, c'est un rapport qui recopie au lieu de pointer (§5bis, point 4) |
 | **La lecture de run entière** | **150 Ko** | Le premier des seuils atteint déclenche |
 | `noyau-local.md` | 12 Ko | Rien de ton chef : c'est la zone de l'opérateur. Tu signales, et tu proposes ce qui pourrait sortir |
@@ -907,7 +908,7 @@ avant toute décision :
    « Le journal des cas »), avec leur date d'origine et `non relu` ;
 4. ce qui relève d'une zone manuelle, d'un statut ou d'un grade reste une proposition. L'opérateur
    la tranche maintenant. Sauf le passage d'une erreur à `corrigée`, qui s'applique sans question
-   (§1) ;
+   (§1). « Intégration de la file » `active` : un point chaud, sans t'arrêter (`noyau/delegations.md`) ;
 4bis. une **rotation préparée** : sa part tranchée s'applique sans question (§5, « Ce qui sort sans
    nouvel accord »). Sa part sur accord et ses questions de consolidation vont en séance (§6quater,
    point 9) ;

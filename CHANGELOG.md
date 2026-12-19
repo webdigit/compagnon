@@ -10,6 +10,51 @@ ne la change qu'en migrant explicitement.
 **Ce fichier et les étiquettes git sont la seule source du numéro de version.** Aucun autre document
 ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
+## [0.47.0] - 2026-12-19
+
+### Ajouté
+
+- **Quatre délégations** (`capabilities.md`, « Délégations » ; `noyau/delegations.md`), actives par
+  défaut, et qui s'appliquent aussi sans opérateur dès que l'hôte sait remplacer un fichier :
+  - **Doublons de synchro** : une variante identique au vrai fichier (`report (1).md`…) part dans
+    `_archive/` sous `-doublon-` ; pour `report.md`, la plus ancienne des deux. Un vrai conflit
+    reste à l'opérateur ;
+  - **Intégration de la file** : `_a-integrer/` s'intègre même la nuit. Ce qui demande l'avis de
+    l'opérateur (statut, grade, zone manuelle, fichier cible changé, contradiction) devient un
+    point chaud `décision` instruit, au lieu de bloquer le dépôt. Chaque dépôt part tel quel dans
+    `_archive/`. Suspendue à la première correction de l'opérateur ;
+  - **Règles dormantes** : une règle `hypothèse` ou `provisoire` sans usage depuis 60 jours passe
+    `archivé`, motif « sans usage », et revient d'un mot. Seule délégation qui change un statut ;
+  - **Découpe préparée** : `noyau-local.md`, la fiche d'hôte, `principles.md`, `equipe.md`,
+    `paire.md` au-dessus du plafond. Ce qui recopie le NOYAU mot pour mot sort seul ; le reste est
+    préparé en un point chaud `décision` avec sa recommandation.
+
+### Changé
+
+- **Tri de volume** part dès le plafond (+0 %), au lieu du double, et la nuit aussi.
+- **Le plafond de la fiche d'hôte** (NOYAU §5, tableau du budget) porte sur sa partie « Constaté
+  ici ». « Du gabarit » vient du dépôt et compte au total, comme le NOYAU, sans se signaler.
+
+### Pourquoi le NOYAU change (R9)
+
+Trois phrases, qui doivent être lues avant le module ou à la place d'un geste : au §0, point 3, une
+ligne `active` l'emporte, dans ses limites, sur ce que le NOYAU fait proposer, déposer ou laisser à
+l'opérateur (sans elle, le NOYAU interdisait à un run de nuit ce que la délégation lui permet) ; au
+§5quater, « Intégrer », point 4, l'intégration qui se fait avant la lecture de `capabilities.md`
+apprend qu'elle ne s'arrête plus ; au §5, le tableau du budget est le seul endroit où vit le plafond
+de la fiche d'hôte. Le NOYAU prend 325 octets et reste au-dessus de son plafond, où il était déjà.
+
+### La leçon
+
+Une maintenance que l'opérateur doit faire lui-même ne se fait pas. Chez un agent réel, le
+19/12/2026 : 26 dépôts en attente, des fichiers à trois et quatre fois leur plafond, des doublons de
+synchronisation, et une consolidation qui attendait. Tout ce qui range sans juger passe à l'agent ;
+seul ce qui change le sens reste à l'opérateur, et lui arrive instruit. Origine : JC, 19/12/2026 :
+« sur toute cette maintenance de base, que l'agent soit le plus autonome possible ». Le plafond de
+la fiche d'hôte, lui, a été remonté par un deuxième agent : la partie « Du gabarit » de
+`hotes/claude.md` pesait 14 610 octets pour un plafond de 12 Ko, et le NOYAU lui interdisait d'en
+rien sortir.
+
 ## [0.46.0] - 2026-12-18
 
 ### Ajouté

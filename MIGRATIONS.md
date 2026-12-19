@@ -147,6 +147,64 @@ changé, il n'a pas migré, il a réécrit.
 
 ---
 
+## 0.46.0 → 0.47.0
+
+### Ce qui change
+
+Quatre délégations de plus, une qui change, et un plafond corrigé. Aucun retrait.
+
+- **Délégations** : quatre lignes nouvelles dans « Délégations » de `capabilities.md`
+  (**Doublons de synchro**, **Intégration de la file**, **Règles dormantes**, **Découpe préparée**),
+  toutes `active`. **Tri de volume** part dès le plafond (+0 %) au lieu du double, et s'applique
+  aussi sans opérateur. Le bandeau de la section dit ce qu'une délégation peut ouvrir. Le module
+  `noyau/delegations.md` est réécrit.
+- **NOYAU** : §0 point 3 (une ligne `active` l'emporte, dans ses limites, sur ce que le NOYAU fait
+  proposer, déposer ou laisser à l'opérateur) ; §5, tableau du budget (le plafond de la fiche d'hôte
+  porte sur « Constaté ici ») ; §5quater, « Intégrer », point 4.
+
+### Ce que l'agent fait seul
+
+- **`noyau/delegations.md`** : le remplacer en entier par celui de cette étiquette.
+- **`capabilities.md`**, section « Délégations », et rien d'autre de la zone manuelle :
+  - ajouter les quatre lignes nouvelles telles que le gabarit les donne, à `active`, `Où en est`
+    vide, dans l'ordre du gabarit ;
+  - **Tri de volume** : si son seuil porte encore `+100 %`, la valeur posée par la 0.46.0, remplacer
+    la ligne par celle du gabarit, en gardant `État` et `Où en est`. Si l'opérateur a changé le
+    seuil, garder son seuil et ne remplacer que « Ce que l'agent fait seul » ;
+  - **Intégration** : ne rien changer ;
+  - remplacer la dernière phrase du bandeau (« Une délégation n'ouvre jamais… ») par celle du
+    gabarit.
+- **NOYAU** : préparer la nouvelle copie (`noyau/migration.md`).
+- **`VERSION.md`** : version courante 0.47.0, **Alignée sur**, ligne d'historique.
+
+### Ce que l'opérateur doit faire lui-même
+
+- **Recoller le NOYAU** dans les Instructions de chaque projet (AIOS : « Copier les Instructions
+  complètes »), **sauf** pour un projet qui a les Instructions-pointeur : rien à recoller.
+- **Retirer les délégations qu'il ne veut pas**, en écrivant `retirée` dans leur `État`, et changer
+  un seuil s'il le veut. **Règles dormantes** est la seule qui change un statut : une règle
+  `hypothèse` ou `provisoire` sans usage depuis 60 jours passe `archivé`, et revient d'un mot. Sans
+  rien faire, les cinq s'appliquent dès la session suivante, et la nuit aussi.
+
+### Comment vérifier
+
+**Le texte** : le NOYAU porte « elle l'emporte sur ce que ce NOYAU fait proposer » au point 3 du
+§0, « sa partie « Constaté ici » » au tableau du §5 et « « Intégration de la file » `active` : un
+point chaud » au §5quater. `capabilities.md` porte six lignes dans « Délégations ».
+`noyau/delegations.md` porte la section « Découpe préparée » et finit par
+`[fin de delegations.md]`. `VERSION.md` porte 0.47.0.
+
+**La suite** : à l'ouverture suivante, une ligne `Par délégation : …` par délégation appliquée,
+avec la taille avant et après pour un tri. `_a-integrer/` ne garde que les dépôts qui ont une
+raison écrite. Les questions qu'ils posaient sont des points chauds `décision`.
+
+### Ce que cette migration ne fait pas
+
+Elle n'applique aucune délégation : la session suivante le fera, au rituel. Elle ne touche ni au
+catalogue, ni aux grades, ni au registre, ni à `noyau-local.md`.
+
+---
+
 ## 0.45.1 → 0.46.0
 
 ### Ce qui change

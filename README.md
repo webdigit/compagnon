@@ -105,8 +105,10 @@ réel avant que le système commence à valoir quelque chose.
 - **Les décisions toujours accordées sont déléguées.** Certaines reviennent sans cesse dans les
   mêmes termes, comme ouvrir l'écriture de nuit quand l'agent a fait ses preuves, ou trier un
   fichier devenu trop lourd. Elles sont actives par défaut, dans « Délégations » de
-  `capabilities.md` : l'agent le fait seul au démarrage et vous le dit à l'ouverture. Écrivez
-  `retirée` sur une ligne pour reprendre la main.
+  `capabilities.md` : l'agent le fait seul au démarrage et vous le dit à l'ouverture. La
+  maintenance de base (intégrer ses dépôts, archiver ce qui dépasse, ranger les doublons de
+  synchronisation) se fait ainsi sans vous, même la nuit ; rien ne se supprime, tout s'archive.
+  Écrivez `retirée` sur une ligne pour reprendre la main.
 - **Donnez une date de verdict à un essai.** Une nouvelle façon de faire, une mission confiée à deux
   agents : dites dès le départ quand et sur quel critère vous jugerez. À la date, une seule
   décision : continuer, ajuster ou abandonner.
