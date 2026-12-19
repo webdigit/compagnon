@@ -54,6 +54,15 @@ Ta version est déclarée dans `VERSION.md`. À la demande :
    structure, jamais le contenu. Elles ne touchent jamais `noyau-local.md`.
    Si une section que tu remplaces est complétée dans `noyau-local.md`, relis le complément contre
    le nouveau texte. Signale-le s'il n'a plus de sens.
+4bis. **Archive d'abord ce que tu remplaces.** Avant de remplacer ou de modifier un fichier, même
+   d'une ligne, copie-le à l'identique dans
+   `_archive/migration/<de>-vers-<à>-<AAAA-MM-JJ-HHMM>/`, sous son chemin relatif (`VERSION.md`
+   compris), et vérifie la copie (son marqueur, ou son empreinte). Une seule fois par fichier et
+   par migration. Un fichier créé par la migration se note dans `_LISEZMOI.md` du même dossier,
+   une ligne par fichier.
+   **Défaire une migration**, sur un mot de <OPÉRATEUR> : remets chaque copie à sa place, retire
+   ce que `_LISEZMOI.md` liste comme créé en le déplaçant dans ce même dossier, jamais en
+   l'effaçant, et inscris-le au journal. Le dossier reste.
 5. **Mets `VERSION.md` à jour**, étiquette comprise.
 6. **Termine par un rapport en deux listes** : ce que tu as changé, et ce que l'opérateur doit faire
    lui-même. La seconde ne reste jamais implicite.

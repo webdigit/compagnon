@@ -147,6 +147,59 @@ changé, il n'a pas migré, il a réécrit.
 
 ---
 
+## 0.48.0 → 0.49.0
+
+### Ce qui change
+
+Un ajout, aucun retrait.
+
+- **La mise à jour par le pilote s'accorde d'un clic** : la capacité « Mise à jour à la demande du
+  coordinateur », qui existe déjà, s'ouvre aussi par un reçu AIOS `mise-a-jour-pilote-…json`.
+  `noyau/maintenance-pilote.md` (nouvelle section « La mise à jour par le pilote ») ; condition de
+  la capacité dans `capabilities.md` et note du registre ; NOYAU §0, point 3 (le déclencheur
+  nomme le nouveau reçu) ; `noyau/en-paire.md`, « La mise à jour demandée par le coordinateur »,
+  point 2 ; `noyau/coordination.md`, point 13.
+- **Toute migration archive d'abord ce qu'elle remplace**, et se défait d'un mot :
+  `noyau/migration.md`, §6bis, point 4bis.
+
+### Ce que l'agent fait seul
+
+- **`noyau/maintenance-pilote.md`**, **`noyau/migration.md`**, **`noyau/en-paire.md`**,
+  **`noyau/coordination.md`** : les remplacer en entier par ceux de cette étiquette. Dès cette
+  migration, applique le point 4bis du nouveau `noyau/migration.md` : archive chaque fichier avant
+  de le toucher.
+- **`capabilities.md`** : dans la ligne « Mise à jour à la demande du coordinateur », remplacer la
+  seule cellule `Condition` par celle du gabarit, sans toucher au `Statut`. Remplacer la note sous
+  le registre par celle du gabarit. Ne toucher à rien d'autre de la zone manuelle.
+- **NOYAU** : préparer la nouvelle copie (`noyau/migration.md`).
+- **`VERSION.md`** : version courante 0.49.0, **Alignée sur**, ligne d'historique.
+
+### Ce que l'opérateur doit faire lui-même
+
+- **Recoller le NOYAU** dans les Instructions de chaque projet (AIOS : « Copier les Instructions
+  complètes »), **sauf** pour un projet qui a les Instructions-pointeur : rien à recoller.
+- **S'il le veut, laisser le pilote mettre l'agent à jour** : dans AIOS, Réglages du compagnon,
+  « <pilote> peut le mettre à jour », ou « Pour toute l'équipe » chez le pilote. Sans rien faire,
+  rien ne change.
+
+### Comment vérifier
+
+**Le texte** : le NOYAU nomme `mise-a-jour-pilote-…json` au point 3 du §0. `noyau/migration.md`
+porte le point 4bis. `noyau/maintenance-pilote.md` porte « La mise à jour par le pilote » et finit
+par `[fin de maintenance-pilote.md]`. `VERSION.md` porte 0.49.0. `_archive/migration/0.48.0-vers-0.49.0-…/`
+contient l'état d'avant des fichiers touchés.
+
+**La suite** : après le clic, la session suivante du membre inscrit « Mise à jour à la demande du
+coordinateur » `OUVERT par reçu AIOS`. À la prochaine étiquette, le pilote lui ouvre une mission
+`U`, et le membre migre seul, sauf ce qui attend un accord.
+
+### Ce que cette migration ne fait pas
+
+Elle n'ouvre la capacité pour personne, et ne touche ni à `equipe.md`, ni à `paire.md`, ni aux
+grades.
+
+---
+
 ## 0.47.0 → 0.48.0
 
 ### Ce qui change

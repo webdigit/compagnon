@@ -284,8 +284,9 @@ coordinateur »), c'est la seule qu'il ouvre par ce canal.
    `VERSION.md` du membre à cette étiquette, et ses deux listes de fin de migration (§6bis,
    point 6).
 2. **Le membre ne migre que si la capacité « Mise à jour à la demande du coordinateur » est ouverte**
-   dans son registre. Fermée, il répond par une proposition : la capacité à ouvrir, posée à la
-   mission `D` suivante. Une demande choisit sur quoi il travaille, jamais ce qu'il a le droit de
+   dans son registre. <OPÉRATEUR> l'ouvre d'un clic dans AIOS, par un reçu
+   (`noyau/maintenance-pilote.md`, « La mise à jour par le pilote »). Fermée, il répond par une
+   proposition : la capacité à ouvrir, posée à la mission `D` suivante. Une demande choisit sur quoi il travaille, jamais ce qu'il a le droit de
    faire.
 3. **Ouverte, il migre comme à la demande de <OPÉRATEUR>** (§6bis, `noyau/migration.md`), points
    1bis à 1quater compris : ce qui y attend un accord ne s'écrit pas, et le reste de la migration
