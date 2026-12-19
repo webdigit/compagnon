@@ -139,13 +139,18 @@ cran à la fois** et ne se prend jamais par accumulation automatique.
 > qu'il réécrit à chaque démarrage.
 >
 > **Le détail est dans `noyau/delegations.md`**, lu dès qu'une ligne est `active` (NOYAU §0,
-> point 3). Une délégation n'ouvre jamais un grade, un statut, une zone manuelle, une action vers
-> l'extérieur ni une suppression.
+> point 3). Une délégation range, elle ne juge pas : tout ce qui sort part tel quel dans `_archive/`.
+> Elle n'ouvre jamais un grade, une action vers l'extérieur ni une suppression ; ni un statut, hors
+> « Règles dormantes » ; ni une zone manuelle, hors les recopies du NOYAU dans `noyau-local.md`.
 
 | Délégation | Seuil | Ce que l'agent fait seul | État | Où en est |
 |---|---|---|---|---|
+| Doublons de synchro | 30 minutes sans écriture sur une variante de synchronisation d'un fichier du dossier | Archive la variante identique au vrai fichier, et pour `report.md` la plus ancienne des deux. Deux versions différentes d'un autre fichier restent à l'opérateur | active | |
+| Intégration de la file | 1 dépôt dans `_a-integrer/` | Intègre la file, même la nuit. Ce qui demande l'avis de l'opérateur devient un point chaud `décision`. Chaque dépôt part tel quel dans `_archive/` | active | |
+| Règles dormantes | Une règle `hypothèse` ou `provisoire` sans usage depuis 60 jours | La passe `archivé`, motif « sans usage ». Elle revient à son statut d'avant d'un mot de l'opérateur | active | |
+| Tri de volume | Un fichier de mémoire à +0 % de son plafond | Sort aussi ce qui sort sur accord, le plus ancien d'abord, jusqu'à repasser sous le plafond, au lieu de proposer la séance de volume. Même la nuit | active | |
+| Découpe préparée | `noyau-local.md`, la fiche d'hôte, `principles.md`, `equipe.md` ou `paire.md` à +0 % de son plafond | Archive ce qui recopie le NOYAU mot pour mot. Prépare le reste en un point chaud `décision` | active | |
 | Intégration | 5 dépôts consécutifs intégrés sans correction, les autres conditions de « Remplacement sans opérateur » remplies | Ouvre cette capacité et l'inscrit au registre. La referme seul à la première correction d'un dépôt intégré | active | |
-| Tri de volume | Un fichier de mémoire à +100 % de son plafond | Sort aussi ce qui sort sur accord, le plus ancien d'abord, jusqu'à repasser sous le plafond, au lieu de proposer la séance de volume | active | |
 
 ---
 
