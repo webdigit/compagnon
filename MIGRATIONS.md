@@ -147,6 +147,56 @@ changé, il n'a pas migré, il a réécrit.
 
 ---
 
+## 0.47.0 → 0.48.0
+
+### Ce qui change
+
+Un ajout, aucun retrait.
+
+- **La maintenance par le pilote** : nouveau module `noyau/maintenance-pilote.md` ; nouvelle
+  capacité « Maintenance par le pilote » au niveau 1 de `capabilities.md`, `VERROUILLÉ`, et la
+  note du registre (« à six exceptions ») ; NOYAU §0, point 3 (le déclencheur) ;
+  `noyau/en-paire.md`, « La consigne du coordinateur », point 5 ; `noyau/coordination.md`,
+  point 13.
+- **`README.md`** de l'instance : la ligne `noyau/` de la carte des fichiers.
+
+### Ce que l'agent fait seul
+
+- **`noyau/maintenance-pilote.md`** : le créer, identique à celui de cette étiquette.
+- **`noyau/en-paire.md`**, **`noyau/coordination.md`** : les remplacer en entier par ceux de cette
+  étiquette.
+- **`capabilities.md`** : ajouter la ligne « Maintenance par le pilote » au niveau 1, juste avant
+  « Consignes du coordinateur », à `VERROUILLÉ`, telle que le gabarit la donne. Remplacer la note
+  sous le registre par celle du gabarit. Ne toucher à rien d'autre de la zone manuelle.
+- **`README.md`** de l'instance : la ligne `noyau/` de la carte des fichiers.
+- **NOYAU** : préparer la nouvelle copie (`noyau/migration.md`).
+- **`VERSION.md`** : version courante 0.48.0, **Alignée sur**, ligne d'historique.
+
+### Ce que l'opérateur doit faire lui-même
+
+- **Recoller le NOYAU** dans les Instructions de chaque projet (AIOS : « Copier les Instructions
+  complètes »), **sauf** pour un projet qui a les Instructions-pointeur : rien à recoller.
+- **S'il le veut, confier la maintenance d'un agent à son pilote** : dans AIOS, Réglages du
+  compagnon, l'interrupteur « <pilote> peut décider de sa maintenance », ou « Pour toute
+  l'équipe » chez le pilote. Sans rien faire, rien ne change : la capacité reste `VERROUILLÉ`.
+
+### Comment vérifier
+
+**Le texte** : le NOYAU porte « lis `noyau/maintenance-pilote.md` » au point 3 du §0.
+`capabilities.md` porte la ligne « Maintenance par le pilote », `VERROUILLÉ`.
+`noyau/maintenance-pilote.md` finit par `[fin de maintenance-pilote.md]`. `VERSION.md` porte
+0.48.0.
+
+**La suite** : après l'interrupteur, la session suivante du membre inscrit au registre
+`OUVERT par reçu AIOS`, et ses points de maintenance partent au pilote par une mission `D`.
+
+### Ce que cette migration ne fait pas
+
+Elle n'ouvre la capacité pour personne, et ne touche ni à `equipe.md`, ni à `paire.md`, ni aux
+grades.
+
+---
+
 ## 0.46.0 → 0.47.0
 
 ### Ce qui change

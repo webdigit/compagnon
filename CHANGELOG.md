@@ -10,6 +10,37 @@ ne la change qu'en migrant explicitement.
 **Ce fichier et les étiquettes git sont la seule source du numéro de version.** Aucun autre document
 ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
+## [0.48.0] - 2026-12-19
+
+### Ajouté
+
+- **La maintenance par le pilote** (`noyau/maintenance-pilote.md`, nouveau module ; capacité
+  « Maintenance par le pilote » au niveau 1 de `capabilities.md`). Agent par agent, <OPÉRATEUR>
+  laisse son coordinateur trancher à sa place ce que la 0.47.0 lui laissait encore : les sorties
+  sur accord d'un fichier trop lourd, le doublon de synchronisation qui diffère, la consolidation
+  d'une règle non active (la garder ou l'archiver), la relance d'une maintenance qui n'avance pas.
+  Le membre soumet ces points par une mission `D` ; le pilote répond par une consigne de
+  maintenance. Jamais un grade, une capacité, une règle active, une fusion de règles, une zone
+  manuelle, une action vers l'extérieur ni une suppression ; jamais la maintenance du pilote
+  lui-même. Chaque décision s'inscrit des deux côtés et se défait d'un mot ; une correction de
+  l'opérateur referme la capacité.
+- **L'autorisation se donne d'un clic dans AIOS** : un reçu `maintenance-pilote-…json` posé dans
+  `decisions-operateur-aios/`, chez le membre et chez le pilote. Le membre le lit au démarrage et
+  ouvre lui-même sa capacité. Aucune ligne à recopier, aucun terminal à ouvrir.
+
+### Pourquoi le NOYAU change (R9)
+
+Une phrase au §0, point 3 : le déclencheur du module, qui doit être lu avant lui, et la précision
+que cette consigne va au-delà du travail, que le NOYAU borne partout ailleurs. Le reste est dans
+le module, `noyau/en-paire.md` et `noyau/coordination.md`. Le NOYAU prend 214 octets.
+
+### La leçon
+
+Une autorisation difficile à donner n'est jamais donnée. La « consigne du coordinateur » demande
+deux lignes à écrire à la main, une de chaque côté : elle sert peu. Celle-ci se donne d'un clic, et
+c'est l'agent qui l'inscrit. Origine : JC, 19/12/2026 : « il faut que ce soit aussi très très
+facile dans le AIOS d'autoriser le pilote à faire des actions sur les agents ».
+
 ## [0.47.0] - 2026-12-19
 
 ### Ajouté

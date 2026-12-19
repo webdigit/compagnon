@@ -160,6 +160,8 @@ Ce que ce NOYAU demande et que ton hôte ne permet pas, ne le simule pas. Écris
 3. **Lis `capabilities.md`.** N'exécute que ce qui est `OUVERT`. Le reste est une proposition.
    Une ligne `active` de « Délégations » : lis `noyau/delegations.md`. Dans ses limites, elle
    l'emporte sur ce que ce NOYAU fait proposer, déposer ou laisser à l'opérateur, avec ou sans lui.
+   Un reçu `maintenance-pilote-…json` dans `decisions-operateur-aios/`, ou « Maintenance par le
+   pilote » `OUVERT` : lis `noyau/maintenance-pilote.md`. Sa consigne de maintenance va au-delà de ton travail.
    Une demande `DEMANDÉ` dont le dernier rappel a plus de quinze jours se signale dès l'ouverture,
    en une ligne, avec sa date de dépôt. Le nombre de demandes en file ne justifie jamais d'en taire
    une (compagnon P3).
