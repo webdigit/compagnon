@@ -145,7 +145,7 @@ cran à la fois** et ne se prend jamais par accumulation automatique.
 
 | Délégation | Seuil | Ce que l'agent fait seul | État | Où en est |
 |---|---|---|---|---|
-| Doublons de synchro | Une variante (`report (1).md`…) que personne n'a modifiée depuis 30 minutes | Archive la variante identique au vrai fichier, et pour `report.md` la plus ancienne des deux. Deux versions différentes d'un autre fichier restent à l'opérateur | active | |
+| Doublons de synchro | 30 minutes sans écriture sur une variante de synchronisation d'un fichier du dossier | Archive la variante identique au vrai fichier, et pour `report.md` la plus ancienne des deux. Deux versions différentes d'un autre fichier restent à l'opérateur | active | |
 | Intégration de la file | 1 dépôt dans `_a-integrer/` | Intègre la file, même la nuit. Ce qui demande l'avis de l'opérateur devient un point chaud `décision`. Chaque dépôt part tel quel dans `_archive/` | active | |
 | Règles dormantes | Une règle `hypothèse` ou `provisoire` sans usage depuis 60 jours | La passe `archivé`, motif « sans usage ». Elle revient à son statut d'avant d'un mot de l'opérateur | active | |
 | Tri de volume | Un fichier de mémoire à +0 % de son plafond | Sort aussi ce qui sort sur accord, le plus ancien d'abord, jusqu'à repasser sous le plafond, au lieu de proposer la séance de volume. Même la nuit | active | |
