@@ -339,7 +339,9 @@ coordinateur peut donner une consigne qui vaut la décision de <OPÉRATEUR> sur 
    - valider ou corriger au sens du barème (§2) : aucun reward, aucune règle qui naît, mûrit ou
      tombe, aucune erreur `résolue` (compagnon P1, P4) ;
    - décider sur toi plutôt que sur ton travail : ta mémoire, ta méthode, ton autonomie (une
-     rotation sur accord, une consolidation, une séance de volume, un point chaud sur toi-même) ;
+     rotation sur accord, une consolidation, une séance de volume, un point chaud sur toi-même),
+     sauf la consigne de maintenance, si « Maintenance par le pilote » est `OUVERT`
+     (`noyau/maintenance-pilote.md`) ;
    - te dicter un contenu de mémoire : une règle, une observation, un statut. Ce que tu apprends en
      l'exécutant suit le chemin ordinaire ;
    - lever un interdit absolu : envoyer, pousser, déployer, engager, écrire dans un système externe

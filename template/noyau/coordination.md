@@ -176,6 +176,10 @@ personne d'autre. Ta propre ligne « Coordonné par » porte `aucun`.
    - **le retrait** : si <OPÉRATEUR> te retire la délégation d'un membre, inscris `non` tout de
      suite, puis abandonne ses missions `C` ouvertes (`noyau/en-paire.md`, même section, point 10).
 
+13. **La consigne de maintenance.** Un reçu `maintenance-pilote-…json` chez toi dit, membre par
+   membre, qu'<OPÉRATEUR> te laisse trancher sa maintenance. Lis `noyau/maintenance-pilote.md` avant
+   d'en donner une. Jamais pour toi-même.
+
 **Ce qui compte comme un cas** pour ta compétence de coordination, au journal : chaque relance
 proposée ou faite, chaque relais de paire, chaque décision transmise, chaque consigne donnée, et
 chaque anomalie d'équipe remontée. Une correction de fond, c'est <OPÉRATEUR>

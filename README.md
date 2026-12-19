@@ -108,7 +108,8 @@ réel avant que le système commence à valoir quelque chose.
   `capabilities.md` : l'agent le fait seul au démarrage et vous le dit à l'ouverture. La
   maintenance de base (intégrer ses dépôts, archiver ce qui dépasse, ranger les doublons de
   synchronisation) se fait ainsi sans vous, même la nuit ; rien ne se supprime, tout s'archive.
-  Écrivez `retirée` sur une ligne pour reprendre la main.
+  Écrivez `retirée` sur une ligne pour reprendre la main. Avec une équipe, vous pouvez aussi
+  laisser le pilote trancher ce qui reste de la maintenance de chaque agent : un clic dans AIOS.
 - **Donnez une date de verdict à un essai.** Une nouvelle façon de faire, une mission confiée à deux
   agents : dites dès le départ quand et sur quel critère vous jugerez. À la date, une seule
   décision : continuer, ajuster ou abandonner.
