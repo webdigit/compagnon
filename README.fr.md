@@ -1,6 +1,6 @@
-[English](README.md) · **Français**
-
 # compagnon
+
+**Français** · [English](README.md)
 
 **Une méthode pour qu'un agent apprenne de vous, et gagne son autonomie par preuves.**
 
@@ -22,6 +22,15 @@ attendues de chacun, avec la recommandation de l'agent, puis les échéances.
 ![La vue de coordination : les décisions attendues de toute l'équipe et les échéances](images/vue-coordination.png)
 
 _Captures faites sur les exemples fictifs livrés dans [`ecran/`](ecran/) : aucune donnée réelle._
+
+Pour suivre plusieurs agents depuis votre poste, l'application facultative
+[**Compagnon AIOS**](https://github.com/webdigit/compagnon-AIOS) les montre sur un **Plateau** : au
+travail à leur bureau, au repos au salon, en salle d'attente quand ils attendent votre décision, à
+l'infirmerie quand le Docteur a relevé un problème. Vous y accordez une recommandation d'un clic.
+
+![Le Plateau de Compagnon AIOS : les agents à leur poste, au salon ou en attente de votre décision](images/aios-plateau.png)
+
+_Agents fictifs._
 
 ---
 
@@ -208,6 +217,28 @@ exemple).
   sans relire toute la mémoire.
 - **Mise en place** : dans une conversation de chacun des deux agents, demandez de « poser une paire
   compagnon » ([`INSTALLATION-ASSISTEE.md`](INSTALLATION-ASSISTEE.md), « À part : poser une paire »).
+
+### Superviser tous vos agents : Compagnon AIOS
+
+[Compagnon AIOS](https://github.com/webdigit/compagnon-AIOS) est une application gratuite qui lit
+les dossiers de vos agents sur votre poste et vous montre, au même endroit, ce qui attend votre
+décision. Elle ne fait rien raisonner elle-même et n'écrit pas dans la mémoire de vos agents : quand
+vous acceptez une recommandation, elle pose un reçu daté et transmet votre accord dans le terminal
+de l'agent.
+
+- **Le Plateau** : un bureau vu de haut où chaque agent a sa place selon ce qu'il fait. Un clic
+  ouvre son volet : la décision attendue, la recommandation, le bouton pour l'accepter.
+- **Le Docteur** : un bilan de santé de chaque instance (fichier absent ou trop lourd, dépôts en
+  attente d'intégration, doublon de synchronisation, décision sans recommandation), avec ce qu'il
+  faut faire et un bouton pour demander sa recommandation à l'agent.
+- **Le pilote** : d'un clic, vous laissez le coordinateur de l'équipe trancher la maintenance de
+  ses membres et les mettre à jour du gabarit, ou vous ouvrez le canal de décision. AIOS lance
+  aussi la tournée du pilote une fois par jour, à l'ouverture.
+- **Installer** : depuis l'application Claude pour ordinateur (Windows ou macOS), chacun publie sa
+  propre copie et l'installe comme une app. AIOS peut aussi installer Claude CLI s'il manque. Mode
+  d'emploi dans le dépôt [compagnon-AIOS](https://github.com/webdigit/compagnon-AIOS).
+
+AIOS est facultatif : une instance fonctionne à l'identique sans lui.
 
 ### Confier les lectures lourdes : les sous-agents
 
