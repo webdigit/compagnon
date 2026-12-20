@@ -69,6 +69,7 @@ Règle d'or anti-silo (compagnon P7) : chaque chose a **un seul** propriétaire.
 | Fichier | Rôle | Écriture |
 |---|---|---|
 | `report.md` | La **seule sortie publique** : ce que le travail donne, pour l'opérateur pressé ou un agent coordinateur | Auto (agent) · **facultatif** |
+| `repliques.md` | Six à huit petites phrases drôles, affichées par AIOS dans la bulle de l'agent au salon du Plateau. Décoratif, renouvelé tous les quatorze jours | Auto (agent) · **décoratif** |
 
 > `report.md` n'est pas une mémoire et n'est pas un journal : il ne porte que le dernier rapport, il
 > est daté, il périme, et il pointe vers les systèmes qui portent la donnée au lieu de la recopier.
@@ -136,7 +137,7 @@ Règle d'or anti-silo (compagnon P7) : chaque chose a **un seul** propriétaire.
 |---|---|---|
 | `NOYAU-instructions-projet.md` | Rituel de session, barème, maturation, migration. **Le texte du gabarit, trous remplis, rien d'autre** | **Manuelle**, à charger au démarrage |
 | `NOYAU-pourquoi.md` | Les **raisons** des consignes du NOYAU et de ses modules, section par section. Ne commande rien | **Vient du dépôt**, remplacé en migrant · lu à la demande |
-| `noyau/` | Les **modules** du NOYAU : sections lues seulement sur leur déclencheur (parcours discussion, rapport de sortie, écran, travail sans poste, relance, coordination, travail en paire, migration, recollage, lecture confiée, délégations, maintenance par le pilote). Le NOYAU dit quand lire chacun, sauf la lecture confiée, que la fiche d'hôte déclenche | **Vient du dépôt**, remplacé en migrant · lu sur déclencheur |
+| `noyau/` | Les **modules** du NOYAU : sections lues seulement sur leur déclencheur (parcours discussion, rapport de sortie, écran, travail sans poste, relance, coordination, travail en paire, migration, recollage, lecture confiée, délégations, maintenance par le pilote, répliques du salon). Le NOYAU dit quand lire chacun, sauf la lecture confiée, que la fiche d'hôte déclenche | **Vient du dépôt**, remplacé en migrant · lu sur déclencheur |
 | `noyau-local.md` | Les **spécificités** de l'instance, rangées par section du NOYAU. Complètent ou durcissent, ne desserrent jamais | **Opérateur** (l'agent propose), chargé à la suite du NOYAU, **jamais touché par une migration** |
 | `VERSION.md` | La version du gabarit et l'historique des migrations | Auto, sur migration |
 

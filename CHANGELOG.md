@@ -10,6 +10,25 @@ ne la change qu'en migrant explicitement.
 **Ce fichier et les étiquettes git sont la seule source du numéro de version.** Aucun autre document
 ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
+## [0.52.0] - 2026-12-20
+
+### Ajouté
+
+- **Les répliques du salon.** Nouveau fichier `repliques.md` : six à huit petites phrases de huit
+  mots au plus, drôles, tirées du rôle de l'agent, de ses compétences et de ses soucis du moment.
+  AIOS en affiche une au hasard dans la bulle de l'agent quand il se repose au salon du Plateau.
+  L'agent l'écrit lui-même et le renouvelle tous les quatorze jours : NOYAU §0, point 7bis (le
+  déclencheur), nouveau module `noyau/salon.md` (quoi, ce qui n'y va jamais, comment). Décoratif :
+  ni mémoire, ni canal, rien au journal ni au score.
+- Garde-fou : ces lignes s'affichent à l'écran, que l'opérateur peut partager. Aucun nom de client
+  ou de personne, aucun montant, aucune consigne, aucun grade présenté comme un fait, aucun emoji.
+- AIOS n'écrit toujours rien chez l'agent : il lit `repliques.md`, et sans lui la bulle reste « … ».
+
+### La leçon
+
+Une bulle qui parle sans rien dire finit par poser la question « à quoi ça sert ? ». La réponse la
+plus simple était de laisser l'agent la remplir lui-même, avec ce qu'il sait de lui.
+
 ## [0.51.0] - 2026-12-20
 
 ### Changé

@@ -147,6 +147,47 @@ changé, il n'a pas migré, il a réécrit.
 
 ---
 
+## 0.51.0 → 0.52.0
+
+### Ce qui change
+
+Un ajout, aucun retrait.
+
+- **Les répliques du salon** : nouveau fichier `repliques.md` dans `ai-memory/`, écrit par
+  l'agent ; nouveau module `noyau/salon.md` ; NOYAU §0, point 7bis (le déclencheur : absent ou
+  écrit il y a plus de quatorze jours).
+- **`README.md`** de l'instance : une ligne `repliques.md` dans la couche INTERFACE, et la ligne
+  `noyau/` de la carte des fichiers.
+
+### Ce que l'agent fait seul
+
+- **`noyau/salon.md`** : le créer, identique à celui de cette étiquette.
+- **`repliques.md`** : le créer d'après le gabarit, et l'écrire tout de suite selon
+  `noyau/salon.md` (date du jour, six à huit répliques, rien de confidentiel).
+- **`README.md`** de l'instance : les deux lignes ci-dessus.
+- **NOYAU** : préparer la nouvelle copie (`noyau/migration.md`).
+- **`VERSION.md`** : version courante 0.52.0, **Alignée sur**, ligne d'historique.
+
+### Ce que l'opérateur doit faire lui-même
+
+- **Recoller le NOYAU** dans les Instructions de chaque projet (AIOS : « Copier les Instructions
+  complètes »), **sauf** pour un projet qui a les Instructions-pointeur : rien à recoller.
+- Relire les premières répliques une fois. Une ligne de trop : la dire à l'agent, qui la retire.
+
+### Comment vérifier
+
+**Le texte** : le NOYAU porte le point 7bis du §0 et nomme `noyau/salon.md`. `noyau/salon.md`
+finit par `[fin de salon.md]`. `repliques.md` porte une date **Écrites le**, six à huit lignes
+`- `, et finit par `[fin de repliques.md]`. `VERSION.md` porte 0.52.0.
+
+**La suite** : dans AIOS, au salon du Plateau, la bulle de l'agent affiche ses répliques au lieu
+de « … ». Quatorze jours plus tard, une session qui peut écrire les renouvelle.
+
+### Ce que cette migration ne fait pas
+
+Elle ne touche ni aux règles, ni aux grades, ni aux capacités, ni à `equipe.md` ou `paire.md`.
+Les répliques ne sont pas une mémoire : rien au journal ni au score.
+
 ## 0.50.0 → 0.51.0
 
 ### Ce qui change
