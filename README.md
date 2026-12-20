@@ -1,341 +1,374 @@
 # compagnon
 
-**Une méthode pour qu'un agent apprenne de vous, et gagne son autonomie par preuves.**
+[Français](README.fr.md) · **English**
 
-Pas un logiciel. Pas une dépendance. Un dossier de fichiers texte et une doctrine qui les fait
-vivre.
+**A method for an agent to learn from you, and to earn its autonomy through evidence.**
 
-## À quoi ça ressemble
+Not software. Not a dependency. A folder of text files, and a doctrine that brings them to life.
 
-L'agent tient sa mémoire en fichiers texte. Si vous préférez la lire d'un coup d'œil, un **écran**
-facultatif l'affiche, sans rien installer : un double-clic sur une page. En tête, ce qui attend
-votre décision ; ensuite, les erreurs qui freinent ses montées de niveau et les règles qu'il
-apprend.
+> **Language.** The method's files (doctrine, template, procedures) are written in French for now.
+> Your agent reads them without trouble and works with you in your own language: you never have to
+> read them yourself to use it.
 
-![L'écran d'une instance : ce qui attend votre décision, le frein, les erreurs et les règles à confirmer](images/ecran-instance.png)
+## What it looks like
 
-Avec plusieurs agents, la **vue de coordination** met toute l'équipe sur une page : les décisions
-attendues de chacun, avec la recommandation de l'agent, puis les échéances.
+The agent keeps its memory in text files. If you would rather take it in at a glance, an optional
+**screen** displays it, with nothing to install: you double-click a page. At the top, what is
+waiting for your decision; below, the mistakes that hold back its level-ups and the rules it is
+learning.
 
-![La vue de coordination : les décisions attendues de toute l'équipe et les échéances](images/vue-coordination.png)
+![The screen of an instance: what awaits your decision, the brake, the mistakes and the rules to confirm](images/ecran-instance.png)
 
-_Captures faites sur les exemples fictifs livrés dans [`ecran/`](ecran/) : aucune donnée réelle._
+With several agents, the **coordination view** puts the whole team on one page: each agent's
+pending decisions, with the agent's recommendation, then the deadlines.
+
+![The coordination view: the whole team's pending decisions and the deadlines](images/vue-coordination.png)
+
+_Screenshots taken on the fictitious examples shipped in [`ecran/`](ecran/): no real data._
+
+To follow several agents from your computer, the optional
+[**Compagnon AIOS**](https://github.com/webdigit/compagnon-AIOS) app shows them on a **Floor**
+(the *Plateau*): working at their desk, resting in the lounge, in the waiting room when they need
+your decision, in the infirmary when the Doctor has found a problem. You accept a recommendation
+there in one click.
+
+![The Compagnon AIOS Floor: agents at their desk, in the lounge, or waiting for your decision](images/aios-plateau.png)
+
+_Fictitious agents. The app's interface is in French._
 
 ---
 
-## Installer
+## Install
 
-Deux méthodes. La première ne demande ni git ni manipulation de fichiers : c'est votre agent qui
-installe. Il lui faut pour cela le droit d'écrire dans un dossier de votre ordinateur : le mode
-**Cowork** de l'application Claude de bureau, Claude Code, ou l'application **Codex** de bureau. Une
-conversation sur claude.ai, dans le navigateur, ne le peut pas : prenez alors la méthode 2.
+Two methods. The first needs neither git nor any file handling: your agent does the installing.
+For that it needs the right to write to a folder on your computer: **Cowork** mode in the Claude
+desktop app, Claude Code, or the **Codex** desktop app. A conversation on claude.ai, in the
+browser, cannot do it: use method 2 instead.
 
-### Méthode 1 : laisser l'IA installer (recommandée)
+### Method 1: let the AI install it (recommended)
 
-1. **Créez un dossier vide** sur votre ordinateur, par exemple `Documents/mon-agent`.
-2. **Ouvrez ce dossier comme projet.** Dans l'application Claude de bureau, en mode Cowork : créez
-   un projet et choisissez ce dossier. Dans Codex : ouvrez ce dossier comme projet.
-3. **Ouvrez une conversation** dans ce projet et collez-y cette consigne :
+1. **Create an empty folder** on your computer, for example `Documents/my-agent`.
+2. **Open that folder as a project.** In the Claude desktop app, in Cowork mode: create a project
+   and choose that folder. In Codex: open that folder as a project.
+3. **Open a conversation** in that project and paste this instruction:
 
    ```
-   Installe compagnon dans ce dossier.
-   Suis pas à pas la procédure de ce fichier, sans sauter d'étape :
+   Install compagnon in this folder.
+   Follow the procedure in this file step by step, without skipping any step:
    https://raw.githubusercontent.com/webdigit/compagnon/main/INSTALLATION-ASSISTEE.md
-   Si tu ne peux pas lire cette adresse, dis-le-moi : je téléchargerai le dépôt dans ce dossier.
+   If you cannot read that address, tell me: I will download the repository into this folder.
+   Talk to me in English.
    ```
 
-4. **Répondez à ses questions**, une à la fois : qui vous êtes, ce que l'agent doit apprendre en
-   premier, ce qu'il ne doit jamais faire. Il écrit le dossier `ai-memory/` à partir de vos réponses,
-   et pose à la racine le fichier que chaque outil lit au démarrage (`CLAUDE.md`, `AGENTS.md`,
-   `GEMINI.md`). Il récupère le gabarit à part : votre dossier ne devient jamais une copie du dépôt.
-5. **Faites l'étape qu'il ne peut pas faire à votre place.** Dans Claude, il vous demande de coller
-   un texte dans les **Instructions du projet**. C'est ce qui fait que l'agent relit sa mémoire à
-   chaque nouvelle conversation, et que ses tâches programmées la reçoivent aussi. Sans ce geste, le
-   dossier existe mais personne ne le lit. Dans Codex, il n'y a rien à coller : `AGENTS.md` suffit,
-   vous vérifiez seulement qu'il est bien à la racine.
-6. **Arrêtez là la conversation d'installation.** Elle a posé l'agent, elle n'est pas l'agent : ce
-   que vous voulez lui faire faire ensuite se demande dans ses conversations à lui.
-7. **Vérifiez**, dans une **nouvelle** conversation du même projet : « Qui es-tu, quel est le rituel
-   de session, et que dois-tu produire à la fin ? ». L'agent doit répondre sous le nom choisi et
-   décrire son rituel. S'il reste vague, l'étape 5 n'a pas pris.
+4. **Answer its questions**, one at a time: who you are, what the agent should learn first, what it
+   must never do. It writes the `ai-memory/` folder from your answers, and places at the root the
+   file each tool reads on startup (`CLAUDE.md`, `AGENTS.md`, `GEMINI.md`). It fetches the template
+   separately: your folder never becomes a copy of this repository.
+5. **Do the step it cannot do for you.** In Claude, it asks you to paste a text into the **Project
+   instructions**. That is what makes the agent reread its memory in every new conversation, and
+   what gives its scheduled tasks that memory too. Without this step, the folder exists but nobody
+   reads it. In Codex, there is nothing to paste: `AGENTS.md` is enough, you just check that it is
+   at the root.
+6. **End the installation conversation there.** It set the agent up, it is not the agent: whatever
+   you want the agent to do next, ask for it in the agent's own conversations.
+7. **Check**, in a **new** conversation in the same project: "Who are you, what is your session
+   ritual, and what must you produce at the end?". The agent should answer under the name you chose
+   and describe its ritual. If it stays vague, step 5 did not take.
 
-### Méthode 2 : à la main
+### Method 2: by hand
 
-1. **Téléchargez le dépôt** : bouton vert **Code** en haut de cette page, puis **Download ZIP**, et
-   décompressez-le.
-2. **Copiez `template/`** dans le dossier de votre projet, sous le nom `ai-memory/`, et remplissez ce
-   qui est marqué à remplir.
-3. **Copiez les trois fichiers d'`entrees/`** (`CLAUDE.md`, `AGENTS.md`, `GEMINI.md`) à la racine du
-   projet, nom de l'agent rempli. Sur un projet Claude, **collez aussi le NOYAU rempli**, puis
-   `noyau-local.md` à sa suite, dans les Instructions du projet ; ou, à l'essai, le pointeur
-   `entrees/INSTRUCTIONS-PROJET.md`, qui n'aura jamais à être recollé. Sous Codex, `AGENTS.md`
-   suffit.
-4. **Vérifiez** avec la même question, dans une conversation neuve.
+1. **Download the repository**: green **Code** button at the top of this page, then **Download
+   ZIP**, and unzip it.
+2. **Copy `template/`** into your project folder, under the name `ai-memory/`, and fill in what is
+   marked to be filled in.
+3. **Copy the three files from `entrees/`** (`CLAUDE.md`, `AGENTS.md`, `GEMINI.md`) to the root of
+   the project, with the agent's name filled in. On a Claude project, **also paste the filled-in
+   NOYAU** (the core), then `noyau-local.md` right after it, into the Project instructions; or, on
+   trial, the pointer `entrees/INSTRUCTIONS-PROJET.md`, which will never need pasting again. Under
+   Codex, `AGENTS.md` is enough.
+4. **Check** with the same question, in a fresh conversation.
 
-Le détail de chaque étape, les autres outils et les pièges connus sont dans
-[`INSTALLATION.md`](INSTALLATION.md). Comptez vingt minutes pour installer, et une semaine d'usage
-réel avant que le système commence à valoir quelque chose.
-
----
-
-## Bien s'en servir
-
-- **Clôturez chaque conversation.** Avant de la quitter, dites « clôture ». L'agent produit son bloc
-  `MISE À JOUR MÉMOIRE` : ce qu'il a appris, ce qu'il a écrit, ce qui attend votre décision. Une
-  conversation fermée sans ce bloc n'a rien appris. Relisez-le : c'est là que la complaisance se
-  voit.
-- **Une simple question ne coûte pas une séance de travail.** Si vous voulez seulement parler de sa
-  mémoire, de son fonctionnement ou du projet, sans cas à traiter ni action à faire, l'agent lit le
-  strict nécessaire et clôt d'une ligne. Dès qu'il faut agir, ou dans le doute, il reprend son
-  rituel complet.
-- **Clôturez avant que la conversation déborde.** Quand une conversation s'allonge, l'outil résume
-  les anciens échanges pour faire de la place, et ce qui n'a pas été écrit se perd. Clôturez, puis
-  ouvrez une conversation neuve dans le même projet.
-- **Pour reprendre, ouvrez une nouvelle conversation, pas l'ancienne.** Inutile de recoller
-  l'historique : l'agent relit sa mémoire à l'ouverture et repart de ce qui est écrit, pas de ce qui
-  a été dit. Un travail resté en plan, redites-le-lui en une phrase.
-- **Un sujet par conversation.** Deux sujets mêlés donnent un bloc de fin confus et des règles mal
-  rangées.
-- **Corrigez en disant pourquoi.** « Non » ne produit rien. « Non, parce que… » produit une règle.
-- **Tranchez ce qui attend.** L'agent rappelle les décisions en attente à chaque ouverture. Chacune
-  arrive instruite : une question fermée, vérifiée à la source, avec ses options et une ligne
-  **Recommandation**. Vous choisissez, vous n'écrivez pas de paragraphe : en séance, il en présente
-  cinq au plus et vous répondez par codes (« 1A, 2 ok, 3 abandon »). Tant que vous ne répondez pas,
-  rien ne monte, mais rien n'est refusé non plus.
-- **Les décisions toujours accordées sont déléguées.** Certaines reviennent sans cesse dans les
-  mêmes termes, comme ouvrir l'écriture de nuit quand l'agent a fait ses preuves, ou trier un
-  fichier devenu trop lourd. Elles sont actives par défaut, dans « Délégations » de
-  `capabilities.md` : l'agent le fait seul au démarrage et vous le dit à l'ouverture. La
-  maintenance de base (intégrer ses dépôts, archiver ce qui dépasse, ranger les doublons de
-  synchronisation) se fait ainsi sans vous, même la nuit ; rien ne se supprime, tout s'archive.
-  Écrivez `retirée` sur une ligne pour reprendre la main. Avec une équipe, vous pouvez aussi
-  laisser le pilote trancher ce qui reste de la maintenance de chaque agent, et le mettre à jour
-  du gabarit : un clic dans AIOS. Une migration archive d'abord ce qu'elle remplace et se défait.
-- **Donnez une date de verdict à un essai.** Une nouvelle façon de faire, une mission confiée à deux
-  agents : dites dès le départ quand et sur quel critère vous jugerez. À la date, une seule
-  décision : continuer, ajuster ou abandonner.
-- **Parlez à votre agent dans ses conversations à lui.** Une demande qui lui arrive d'une autre
-  conversation (celle qui l'a installé, par exemple), même si elle dit que vous êtes d'accord, ne
-  vaut pas accord pour lui : il la prépare et vous demande de confirmer. C'est voulu, ne le
-  contournez pas en faisant agir l'autre conversation à sa place.
-- **Un même agent, plusieurs outils.** Le même dossier s'ouvre sous Claude ou sous Codex : chacun
-  lit son point d'entrée et la fiche de ce qu'il sait faire, et l'agent suit les mêmes règles dans
-  les deux. Évitez seulement deux conversations qui travaillent en même temps sur le même
-  dossier.
-- **Pour mettre à jour, dites « Mets-toi à jour. »** dans une conversation neuve. L'agent rattrape la
-  dernière version publiée et vous dit ce qui reste à faire de votre côté.
+The detail of each step, the other tools and the known pitfalls are in
+[`INSTALLATION.md`](INSTALLATION.md). Allow twenty minutes to install, and a week of real use before
+the system starts to be worth something.
 
 ---
 
-## Aller plus loin
+## Using it well
 
-Des modules facultatifs, à poser une fois que l'agent a fait ses preuves avec vous. Aucun ne lui
-donne d'autonomie : il travaille dans ce que vous lui avez déjà accordé.
-
-### Faire travailler l'agent sans vous : les tâches planifiées
-
-Une **tâche planifiée** lance l'agent à heure fixe : un tri chaque matin, une veille la nuit, un
-relevé chaque lundi. Il lit sa mémoire comme dans n'importe quelle conversation, fait sa tâche, et
-vous laisse ce qu'il a fait : son rapport, et un **dépôt** pour ce qu'il n'a pas le droit d'écrire
-seul dans sa mémoire. À votre retour, il ouvre la conversation sur ce compte rendu : ce qui a été
-fait, ce qui a échoué, ce qui attend votre décision. Puis il intègre avec vous.
-
-- **Personne ne regarde, donc il en fait moins**, pas plus : un run sans vous ne lui rapporte aucun
-  point, il dépose au lieu de réécrire sa mémoire tant que vous ne lui avez pas ouvert ce droit, et
-  au moindre doute il se replie sur le dépôt.
-- **Deux modes, à ne pas confondre.** Sans poste : ordinateur éteint, avec les tâches programmées de
-  Claude dans le cloud et un dossier partagé (Google Drive). Sur le poste : ordinateur allumé et
-  application ouverte, avec les automations de Codex, encore à l'essai.
-- **Créez la tâche depuis une conversation de l'agent lui-même**, jamais depuis une autre : c'est là
-  qu'elle tournera, avec sa mémoire.
-- **Mise en place** : [`INSTALLATION.md`](INSTALLATION.md), étape 7, après une première semaine, avec
-  quatre essais avant de lui confier une vraie nuit.
-
-### Une équipe d'agents et son coordinateur
-
-Si vous avez plusieurs agents, un par métier (le tri des emails, le planning, le support), l'un
-d'eux peut **coordonner** les autres, ses **membres**. À chaque passage, il lit le rapport de chacun,
-et rien d'autre, et vous fait un topo : qui n'a pas tourné, qui est périmé, qui attend votre
-décision, ce qui presse.
-
-- **Il ne lit jamais leur mémoire, et n'y écrit jamais.** Chaque membre reste maître chez lui, et ne
-  publie que son rapport.
-- **Relancer un membre se gagne.** Un membre n'a pas tourné : au début, le coordinateur vous propose
-  de le relancer. Puis, membre par membre et grade après grade, vous pouvez lui ouvrir le droit de le
-  relancer seul et de faire une tâche de test, puis de suspendre et réactiver sa tâche, puis d'en
-  modifier le texte. Jamais de la supprimer, et jamais de retoucher ses propres consignes.
-- **Une relance est la seule consigne d'un autre agent qu'un membre accepte**, et seulement de son
-  coordinateur. Elle peut lui faire refaire sa tâche, ou s'y concentrer ; elle ne peut ni l'étendre,
-  ni lui ouvrir quoi que ce soit.
-- **Vos décisions passent par lui, si vous le voulez.** Plutôt que de passer de conversation en
-  conversation, vous ouvrez un **canal de décision** : les questions de chaque membre montent chez le
-  coordinateur, vous tranchez une fois dans sa conversation, il recopie votre décision mot pour mot
-  au membre, qui l'applique. Il transmet, il ne décide pas.
-- **Lui confier une consigne se délègue**, membre par membre et des deux côtés : sa consigne vaut
-  alors la vôtre sur le travail du membre (quoi faire, quand), jamais sur ce qu'il a le droit de
-  faire. Les questions qu'elle soulève remontent au coordinateur, et à lui seul. Vous la retirez
-  d'un mot.
-- **Une vue de toute l'équipe.** La vue de coordination met sur une page les décisions attendues de
-  chaque agent, les échéances, les demandes d'autonomie, et une ligne par agent. Une case « ok »
-  prépare la phrase à coller dans la conversation du coordinateur : elle ne décide rien à votre place.
-  Un agent peut aussi entrer dans l'équipe **en lecture seule**, pour être vu sans être relancé.
-- **Un seul niveau** : un coordinateur ne coordonne pas d'autres coordinateurs.
-- **Ça a tourné** : le 04/10/2026, un coordinateur a relancé seul un membre en retard, ordinateur
-  éteint, et le membre a rendu son rapport en indiquant qui l'avait relancé.
-- **Mise en place** : demandez à l'agent choisi de « poser le module équipe de compagnon »
-  ([`INSTALLATION-ASSISTEE.md`](INSTALLATION-ASSISTEE.md), « À part : poser le module équipe »).
-  Chaque membre doit ensuite apprendre qui le coordonne : l'agent vous donne une phrase à coller
-  dans une conversation de chaque membre.
-
-### Deux agents sur un même travail : la paire
-
-Deux agents peuvent travailler ensemble, l'un **pilote**, l'autre **exécute** : un agent de code et
-son relecteur, un agent qui prépare et un autre qui envoie. Il faut deux projets distincts, chacun
-avec sa mémoire, et que chacun puisse lire le dossier de l'autre (même stockage partagé, par
-exemple).
-
-- **Chacun écrit chez soi et lit chez l'autre.** Chaque agent publie dans son propre **dossier
-  d'échange**, un sous-dossier par collègue, et ne lit chez l'autre que ce qui lui est adressé. Jamais
-  sa mémoire, jamais le reste de son projet.
-- **Une mission dit la preuve qu'elle attend.** Le pilote la demande, l'exécutant la rend, le pilote
-  la revoit. Cette revue est l'avis d'un pair, pas le vôtre : elle n'accorde rien.
-- **Un frein** : trois refus de suite arrêtent la mission et la portent à vous. Une mission close se
-  range, rien ne s'efface. Si le pilote trouve une erreur de fond chez l'exécutant, il ouvre une
-  mission de correction : c'est l'exécutant qui corrige chez lui.
-- **La cadence se règle** : une tâche planifiée légère peut relever les échanges entre deux passages,
-  sans relire toute la mémoire.
-- **Mise en place** : dans une conversation de chacun des deux agents, demandez de « poser une paire
-  compagnon » ([`INSTALLATION-ASSISTEE.md`](INSTALLATION-ASSISTEE.md), « À part : poser une paire »).
-
-### Confier les lectures lourdes : les sous-agents
-
-Sur un outil qui en offre, l'agent peut confier une lecture longue et mécanique à un
-**sous-agent**, souvent sur un modèle moins coûteux : ventiler des centaines de messages par
-expéditeur, condenser un long fichier, extraire un fait d'une série de documents.
-
-- **Jamais une écriture, jamais un jugement, jamais sa mémoire.** Le sous-agent lit et rapporte,
-  chaque fait avec sa source. L'agent vérifie ce qui revient avant de s'en servir : c'est une piste,
-  pas un fait.
-- **Rien à installer** : la fiche de chaque outil dit s'il en offre et lesquels. Ce n'est pas une
-  autonomie : aucun grade, aucune ligne au registre. Vous la fermez d'un mot si vous n'en voulez
-  pas.
+- **Close every conversation.** Before leaving it, say "close" (*clôture*). The agent produces its
+  `MISE À JOUR MÉMOIRE` (memory update) block: what it learned, what it wrote, what awaits your
+  decision. A conversation closed without that block has learned nothing. Reread it: that is where
+  complacency shows.
+- **A simple question does not cost a work session.** If you only want to talk about its memory,
+  how it works or the project, with no case to handle and no action to take, the agent reads the
+  bare minimum and closes in one line. As soon as something needs doing, or when in doubt, it goes
+  back to its full ritual.
+- **Close before the conversation overflows.** When a conversation grows long, the tool summarises
+  older exchanges to make room, and whatever was not written down is lost. Close, then open a fresh
+  conversation in the same project.
+- **To pick up again, open a new conversation, not the old one.** No need to paste the history: the
+  agent rereads its memory on opening and starts from what is written, not from what was said. If
+  some work was left hanging, tell it again in one sentence.
+- **One topic per conversation.** Two topics mixed together give a muddled closing block and badly
+  filed rules.
+- **Correct it, and say why.** "No" produces nothing. "No, because…" produces a rule.
+- **Settle what is waiting.** The agent reminds you of pending decisions at every opening. Each one
+  arrives prepared: a closed question, checked at the source, with its options and a
+  **Recommendation** line. You choose, you do not write a paragraph: in a session it presents five
+  at most and you answer with codes ("1A, 2 ok, 3 drop"). As long as you do not answer, nothing
+  moves up, but nothing is refused either.
+- **Decisions you always grant are delegated.** Some come back again and again in the same terms,
+  such as opening night-time writing once the agent has proved itself, or sorting a file that has
+  grown too heavy. They are active by default, under "Délégations" in `capabilities.md`: the agent
+  does them on its own at startup and tells you when you open. Basic maintenance (integrating its
+  drop-offs, archiving what is over the limit, tidying sync duplicates) happens this way without
+  you, even at night; nothing is deleted, everything is archived. Write `retirée` (withdrawn) on a
+  line to take back control. With a team, you can also let the pilot settle the rest of each
+  agent's maintenance, and update them from the template: one click in AIOS. A migration first
+  archives what it replaces, and can be undone.
+- **Give a trial a verdict date.** A new way of working, a mission entrusted to two agents: say from
+  the start when and on what criterion you will judge it. On that date, one decision only: carry on,
+  adjust or drop it.
+- **Talk to your agent in its own conversations.** A request reaching it from another conversation
+  (the one that installed it, for example), even if it says you agree, is not your agreement as far
+  as it is concerned: it prepares it and asks you to confirm. That is intended; do not get around it
+  by having the other conversation act in its place.
+- **One agent, several tools.** The same folder opens under Claude or Codex: each reads its entry
+  point and the sheet describing what it can do, and the agent follows the same rules in both. Just
+  avoid two conversations working on the same folder at the same time.
+- **To update, say "Update yourself."** (*Mets-toi à jour.*) in a fresh conversation. The agent
+  catches up with the latest published version and tells you what is left for you to do.
 
 ---
 
-## Le problème
+## Going further
 
-Votre agent est compétent et amnésique. Vous le corrigez, il comprend, et à la session suivante il
-recommence. Le travail que vous investissez dans la correction ne s'accumule nulle part.
+Optional modules, to add once the agent has proved itself with you. None of them gives it
+autonomy: it works within what you have already granted.
 
-Les mémoires existantes retiennent des **faits** : votre prénom, votre pile technique, vos
-préférences. Ce qu'il vous faut, ce sont des **jugements** : quoi vérifier avant d'affirmer, quel
-délai est tenable, ce qu'il ne faut jamais promettre à un client.
+### Letting the agent work without you: scheduled tasks
 
-Et il manque une seconde chose : rien ne borne ce que l'agent a le droit de faire. Il a vos accès,
-donc il peut écrire, envoyer, supprimer. La seule chose qui l'en empêche est votre vigilance, à
-chaque fois.
+A **scheduled task** starts the agent at a set time: sorting every morning, a watch overnight, a
+report every Monday. It reads its memory as in any conversation, does its task, and leaves you what
+it did: its report, and a **drop-off** for what it is not allowed to write into its memory on its
+own. When you come back, it opens the conversation on that report: what was done, what failed,
+what awaits your decision. Then it integrates with you.
 
-## Ce que fait compagnon
+- **Nobody is watching, so it does less**, not more: a run without you earns it no points, it drops
+  off instead of rewriting its memory until you have opened that right, and at the slightest doubt
+  it falls back on the drop-off.
+- **Two modes, not to be confused.** Off-device: computer switched off, with Claude's scheduled
+  tasks in the cloud and a shared folder (Google Drive). On-device: computer on and app open, with
+  Codex automations, still on trial.
+- **Create the task from one of the agent's own conversations**, never from another one: that is
+  where it will run, with its memory.
+- **Setup**: [`INSTALLATION.md`](INSTALLATION.md), step 7, after a first week, with four trial runs
+  before entrusting it with a real night.
 
-Il donne à l'agent un **cerveau de décision** relu à chaque session, et une **échelle d'autonomie**
-qui ne monte que sur décision datée de votre part.
+### A team of agents and its coordinator
 
-Concrètement, après quelques semaines d'usage réel :
+If you have several agents, one per job (email sorting, scheduling, support), one of them can
+**coordinate** the others, its **members**. On each pass, it reads each member's report, and
+nothing else, and gives you a briefing: who has not run, who is out of date, who is waiting for
+your decision, what is urgent.
 
-- un playbook de règles apprises, chacune avec son origine, son score et sa maturité ;
-- un journal d'erreurs qui nomme les causes racines, range chaque erreur dans une famille
-  (conception, vérification, désalignement) pour voir ce qui se répète, et qui **bloque** les montées
-  de niveau tant qu'une erreur reste ouverte ;
-- des cas concrets réutilisables par analogie ;
-- un tableau de bord de l'état courant, où chaque point à trancher porte la recommandation de
-  l'agent ;
-- un catalogue de capacités où chaque ouverture porte votre nom et sa date ;
-- des **évaluations périodiques**, compétence par compétence, de stagiaire à expert : l'agent les
-  fait revenir à échéance et prépare son dossier, vous accordez le grade. Le point se fait même si
-  vous n'y pensez pas ;
-- des **modes opératoires** pour les chaînes techniques que personne d'autre ne documente, avec leur
-  niveau d'autonomie et leur date de péremption ;
-- et, si vous en avez l'usage, un **rapport de sortie** : le seul fichier lisible de l'extérieur,
-  par vous en trente secondes ou par un agent qui coordonne plusieurs de vos instances ;
-- un **travail sans vous**, facultatif : à heure fixe, l'agent fait sa tâche, dépose ce qu'il n'a pas
-  le droit d'écrire seul, et vous rend compte à votre retour (voir « Aller plus loin ») ;
-- si vous avez plusieurs agents, un **module équipe** facultatif : l'un d'eux lit les rapports des
-  autres, vous signale qui n'a pas tourné ou attend votre décision, et propose de les relancer. Il
-  ne lit jamais leur mémoire, et relancer seul est une autonomie qu'il gagne, agent par agent. Vous
-  pouvez aussi faire passer toutes vos décisions par lui, et tout voir sur une page (voir « Aller
-  plus loin ») ;
-- une **paire** facultative, pour deux agents qui travaillent ensemble : chacun écrit chez soi,
-  l'autre vient lire (voir « Aller plus loin »).
+- **It never reads their memory, and never writes to it.** Each member stays in charge of its own
+  house, and publishes only its report.
+- **Restarting a member is earned.** A member has not run: at first, the coordinator offers to
+  restart it. Then, member by member and grade after grade, you can open the right to restart it on
+  its own and run a test task, then to pause and resume its task, then to edit its text. Never to
+  delete it, and never to touch its own instructions.
+- **A restart is the only instruction from another agent that a member accepts**, and only from
+  its coordinator. It can make it redo its task, or focus on it; it can neither extend it nor open
+  anything for it.
+- **Your decisions go through it, if you wish.** Rather than hopping from conversation to
+  conversation, you open a **decision channel**: each member's questions go up to the coordinator,
+  you decide once in its conversation, and it copies your decision word for word to the member, who
+  applies it. It passes things on, it does not decide.
+- **Giving it the right to instruct can be delegated**, member by member and on both sides: its
+  instruction then counts as yours on the member's work (what to do, when), never on what the
+  member is allowed to do. The questions it raises go up to the coordinator, and to it alone. You
+  withdraw it with a word.
+- **It can look after its members.** With one click in AIOS, you can let the coordinator, acting as
+  pilot, settle the routine maintenance of a member and migrate it to a new template version.
+  Never grades, never deletion, never its own maintenance; the first correction from you closes it
+  again.
+- **A view of the whole team.** The coordination view puts on one page each agent's pending
+  decisions, the deadlines, the autonomy requests, and one line per agent. An "ok" box prepares the
+  sentence to paste into the coordinator's conversation: it decides nothing for you. An agent can
+  also join the team **read-only**, to be seen without being restarted.
+- **One level only**: a coordinator does not coordinate other coordinators.
+- **It has run**: on 04/10/2026, a coordinator restarted a late member on its own, with the computer
+  off, and the member delivered its report stating who had restarted it.
+- **Setup**: ask the chosen agent to "add the compagnon team module"
+  ([`INSTALLATION-ASSISTEE.md`](INSTALLATION-ASSISTEE.md), "À part : poser le module équipe"). Each
+  member must then learn who coordinates it: the agent gives you a sentence to paste into a
+  conversation of each member.
 
-**Il n'appartient à aucun outil.** La mémoire est la même sous Claude ou sous Codex : un point
-d'entrée par outil, une fiche qui dit ce que chacun sait faire et ne sait pas faire, et un
-comportement identique partout. Ce qui se propose, s'exécute ou se valide ne dépend pas de l'outil.
-Gemini a son emplacement, pas encore essayé.
+### Two agents on the same work: the pair
 
-Et si les fichiers texte vous lassent, un **écran de lecture** facultatif : une page qu'on ouvre
-d'un double-clic, sans rien installer, qui montre en tête ce qui attend votre décision, avec la
-recommandation de l'agent. Avec un coordinateur, une seconde page, la **vue de coordination**,
-montre toute l'équipe. Ni l'une ni l'autre ne remplace rien ni n'écrit rien. Une instance sans elles
-fonctionne à l'identique.
+Two agents can work together, one **piloting**, the other **executing**: a coding agent and its
+reviewer, an agent that prepares and another that sends. You need two separate projects, each with
+its own memory, and each must be able to read the other's folder (same shared storage, for
+example).
 
-## Ce que ça n'est pas
+- **Each writes at home and reads at the other's.** Each agent publishes in its own **exchange
+  folder**, one subfolder per colleague, and reads at the other's only what is addressed to it.
+  Never its memory, never the rest of its project.
+- **A mission states the evidence it expects.** The pilot asks for it, the executor delivers it,
+  the pilot reviews it. That review is a peer's opinion, not yours: it grants nothing.
+- **A brake**: three refusals in a row stop the mission and bring it to you. A closed mission is
+  filed away, nothing is erased. If the pilot finds a fundamental mistake at the executor's, it
+  opens a correction mission: the executor corrects it at home.
+- **The pace is adjustable**: a light scheduled task can pick up the exchanges between two passes,
+  without rereading the whole memory.
+- **Setup**: in a conversation of each of the two agents, ask to "set up a compagnon pair"
+  ([`INSTALLATION-ASSISTEE.md`](INSTALLATION-ASSISTEE.md), "À part : poser une paire").
 
-Ce n'est pas une garantie mécanique. L'agent écrit ses propres règles et note ses propres scores.
-La méthode ne rend pas la complaisance impossible, elle la rend **visible** à qui relit. Elle
-suppose que vous relisiez.
+### Supervising all your agents: Compagnon AIOS
 
-Lisez [`DOCTRINE.md`](DOCTRINE.md) avant de confier un vrai travail à votre agent, et notamment sa
-section « Ce que compagnon ne prétend pas ». C'est le document qui décide si la méthode vous
-convient.
+[Compagnon AIOS](https://github.com/webdigit/compagnon-AIOS) is a free app that reads your agents'
+folders on your computer and shows you, in one place, what is waiting for your decision. It does
+no AI reasoning itself and does not write into your agents' memory: when you accept a
+recommendation, it records a dated receipt and passes your agreement on in the agent's terminal.
 
-## Pour qui
+- **The Floor**: an office seen from above, where each agent has its place according to what it is
+  doing. A click opens its panel: the pending decision, the recommendation, the button to accept it.
+- **The Doctor**: a health check of each instance (missing or oversized file, drop-offs awaiting
+  integration, sync duplicate, decision without a recommendation), with what to do and a button to
+  ask the agent for its recommendation.
+- **The pilot**: in one click, you let the team's coordinator settle its members' maintenance and
+  update them from the template, or you open the decision channel. AIOS also starts the pilot's
+  round once a day, when it opens.
+- **Install**: from the Claude desktop app (Windows or macOS), each person publishes their own copy
+  and installs it as an app. AIOS can also install Claude CLI if it is missing. Instructions in the
+  [compagnon-AIOS](https://github.com/webdigit/compagnon-AIOS) repository.
 
-Un opérateur solo ou une petite équipe qui travaille tous les jours avec un agent sur un métier
-réel, et qui en a assez de réexpliquer la même chose. Il faut accepter deux choses : relire ce que
-l'agent écrit, et accorder l'autonomie vous-même, un cran à la fois.
+AIOS is optional: an instance works exactly the same without it.
 
-## Ce qu'il y a dans le dépôt
+### Handing off heavy reading: sub-agents
 
-| Chemin | Contenu |
+On a tool that offers them, the agent can hand a long, mechanical reading job to a **sub-agent**,
+often on a cheaper model: sorting hundreds of messages by sender, condensing a long file, extracting
+a fact from a series of documents.
+
+- **Never a write, never a judgement, never its memory.** The sub-agent reads and reports, each fact
+  with its source. The agent checks what comes back before using it: it is a lead, not a fact.
+- **Nothing to install**: each tool's sheet says whether it offers them and which ones. This is not
+  an autonomy: no grade, no line in the register. You close it with a word if you do not want it.
+
+---
+
+## The problem
+
+Your agent is competent and amnesiac. You correct it, it understands, and next session it does the
+same thing again. The work you put into correcting it accumulates nowhere.
+
+Existing memories retain **facts**: your first name, your tech stack, your preferences. What you
+need are **judgements**: what to check before asserting, which deadline is realistic, what must
+never be promised to a client.
+
+And a second thing is missing: nothing limits what the agent is allowed to do. It has your access,
+so it can write, send, delete. The only thing stopping it is your vigilance, every single time.
+
+## What compagnon does
+
+It gives the agent a **decision brain** reread at every session, and an **autonomy ladder** that
+only goes up on a dated decision from you.
+
+In practice, after a few weeks of real use:
+
+- a playbook of learned rules, each with its origin, its score and its maturity;
+- a mistake log that names root causes, files each mistake in a family (design, verification,
+  misalignment) to show what keeps coming back, and that **blocks** level-ups as long as a mistake
+  stays open;
+- concrete cases, reusable by analogy;
+- a dashboard of the current state, where each point to settle carries the agent's recommendation;
+- a catalogue of capabilities where each opening carries your name and its date;
+- **periodic evaluations**, skill by skill, from intern to expert: the agent brings them back when
+  due and prepares its file, you grant the grade. The review happens even if you forget about it;
+- **operating procedures** for the technical chains nobody else documents, with their level of
+  autonomy and their expiry date;
+- and, if you have a use for it, an **exit report**: the only file readable from outside, by you in
+  thirty seconds or by an agent that coordinates several of your instances;
+- optional **work without you**: at a set time, the agent does its task, drops off what it is not
+  allowed to write on its own, and reports back when you return (see "Going further");
+- if you have several agents, an optional **team module**: one of them reads the others' reports,
+  tells you who has not run or awaits your decision, and offers to restart them. It never reads
+  their memory, and restarting on its own is an autonomy it earns, agent by agent. You can also
+  route all your decisions through it, and see everything on one page (see "Going further");
+- an optional **pair**, for two agents working together: each writes at home, the other comes to
+  read (see "Going further").
+
+**It belongs to no tool.** The memory is the same under Claude or Codex: one entry point per tool,
+a sheet stating what each can and cannot do, and identical behaviour everywhere. What gets
+proposed, executed or validated does not depend on the tool. Gemini has its slot, not yet tried.
+
+And if text files bore you, an optional **reading screen**: a page you open with a double-click,
+with nothing to install, which shows at the top what is waiting for your decision, with the
+agent's recommendation. With a coordinator, a second page, the **coordination view**, shows the
+whole team. Neither replaces nor writes anything. An instance without them works exactly the same.
+For several agents on one computer, the [Compagnon AIOS](https://github.com/webdigit/compagnon-AIOS)
+app goes further (see "Going further").
+
+## What it is not
+
+It is not a mechanical guarantee. The agent writes its own rules and scores itself. The method does
+not make complacency impossible, it makes it **visible** to whoever rereads. It assumes that you
+reread.
+
+Read [`DOCTRINE.md`](DOCTRINE.md) before entrusting real work to your agent, especially its section
+"Ce que compagnon ne prétend pas" (what compagnon does not claim). That is the document that
+decides whether the method suits you.
+
+## Who it is for
+
+A solo operator or a small team working every day with an agent on a real job, and tired of
+explaining the same thing again. You have to accept two things: rereading what the agent writes,
+and granting autonomy yourself, one notch at a time.
+
+## What is in the repository
+
+| Path | Contents |
 |---|---|
-| `DOCTRINE.md` | **La méthode.** Les principes, ce qu'elle ne prétend pas, et pourquoi c'est du texte |
-| `INSTALLATION.md` | Comment installer à la main, et l'étape qui fait échouer les installations |
-| `INSTALLATION-ASSISTEE.md` | La procédure que suit l'agent quand on lui demande d'installer (méthode 1). Écrite pour lui, pas pour vous |
-| `MIGRATIONS.md` | Comment une instance en service rattrape une nouvelle version, avec ou sans dépôt local |
-| `CHANGELOG.md` | L'historique des versions, **la seule source du numéro de version** |
-| `LICENSE` | CC BY 4.0, et ce que la licence couvre exactement |
-| `PUBLICATION.md` | Les règles d'écriture du gabarit, pour qui le fait évoluer |
-| `FORMAT.md` | La part du format que l'écran de lecture interprète, donc ce qu'on ne casse pas sans le savoir |
-| `template/` | Le gabarit canonique : les fichiers stériles, à instancier, dont `template/hotes/`, une fiche courte par outil où l'agent tourne (Claude, Codex, Gemini), et `template/noyau/`, les modules que l'agent ne lit qu'au moment où il en a besoin (travail sans poste, coordination, paire, sous-agents…) |
-| `entrees/` | Les points d'entrée `CLAUDE.md`, `AGENTS.md`, `GEMINI.md`, à poser à la racine du projet : le fichier que chaque outil charge au démarrage |
-| `hotes/` | Les guides de service : où l'agent travaille et ce qui le lance quand vous n'êtes pas là, service par service (Google Drive, tâches programmées de Claude, automations de Codex en essai). Recopiés dans `procedures.md` à l'installation du travail sans opérateur |
-| `ecran/` | Les vues, **facultatives**, à ouvrir d'un double-clic : l'écran d'une instance (`compagnon.html`) et la vue de coordination d'une équipe (`coordination.html`) |
+| `DOCTRINE.md` | **The method.** The principles, what it does not claim, and why it is text |
+| `INSTALLATION.md` | How to install by hand, and the step that makes installations fail |
+| `INSTALLATION-ASSISTEE.md` | The procedure the agent follows when asked to install (method 1). Written for it, not for you |
+| `MIGRATIONS.md` | How a running instance catches up with a new version, with or without a local repository |
+| `CHANGELOG.md` | Version history, **the only source of the version number** |
+| `LICENSE` | CC BY 4.0, and exactly what the licence covers |
+| `PUBLICATION.md` | The writing rules of the template, for whoever evolves it |
+| `FORMAT.md` | The part of the format the reading screen interprets, so what you must not break unknowingly |
+| `template/` | The canonical template: the sterile files, to instantiate, including `template/hotes/`, a short sheet per tool the agent runs on (Claude, Codex, Gemini), and `template/noyau/`, the modules the agent only reads when it needs them (off-device work, coordination, pair, sub-agents…) |
+| `entrees/` | The entry points `CLAUDE.md`, `AGENTS.md`, `GEMINI.md`, to place at the project root: the file each tool loads on startup |
+| `hotes/` | The service guides: where the agent works and what starts it when you are not there, service by service (Google Drive, Claude scheduled tasks, Codex automations on trial). Copied into `procedures.md` when work without an operator is set up |
+| `ecran/` | The **optional** views, opened with a double-click: an instance's screen (`compagnon.html`) and a team's coordination view (`coordination.html`) |
 
-> `template/` est écrit **depuis la doctrine**, jamais copié depuis une instance en exploitation :
-> aucune donnée client ne peut s'y trouver. Seule la partie « Du gabarit » des fiches de
-> `template/hotes/` rapporte ce que des instances ont constaté sur un outil, sans nom ni donnée,
-> avec la date. Les zones à remplir sont marquées, et chaque fichier
-> porte un exemple **fictif** signalé comme tel, à supprimer au premier vrai cas.
+> `template/` is written **from the doctrine**, never copied from an instance in production: no
+> client data can end up in it. Only the "Du gabarit" part of the `template/hotes/` sheets reports
+> what instances have observed about a tool, with no names or data, and with the date. The areas to
+> fill in are marked, and each file carries a **fictitious** example flagged as such, to be removed
+> at the first real case.
 
-## État
+## Status
 
-Avant la 1.0.0. La doctrine est dégagée d'instances en exploitation réelle chez WEBDIGIT srl, sous
-Claude, et à l'essai sous Codex depuis octobre 2026. Des questions de doctrine restent ouvertes,
-listées en fin de `DOCTRINE.md` : elles se tranchent avant la 1.0.0.
+Before 1.0.0. The doctrine is drawn from instances in real production at WEBDIGIT srl, under
+Claude, and on trial under Codex since October 2026. Doctrine questions remain open, listed at the
+end of `DOCTRINE.md`: they will be settled before 1.0.0.
 
-**Le numéro de version courant se lit dans [`CHANGELOG.md`](CHANGELOG.md) et dans les étiquettes
-git, et nulle part ailleurs.** Aucun autre fichier ne le duplique, y compris celui-ci : c'est compagnon P7
-appliqué au dépôt lui-même, après l'avoir vu diverger en une seule journée.
+**The current version number is read in [`CHANGELOG.md`](CHANGELOG.md) and in the git tags, and
+nowhere else.** No other file duplicates it, including this one: that is compagnon P7 applied to
+the repository itself, after seeing it diverge in a single day.
 
 ## Licence
 
-**Creative Commons Attribution 4.0 International (CC BY 4.0).** Voir [`LICENSE`](LICENSE).
+**Creative Commons Attribution 4.0 International (CC BY 4.0).** See [`LICENSE`](LICENSE).
 
-Vous pouvez lire, copier, adapter et redistribuer cette méthode, **y compris commercialement**, à
-condition de créditer WEBDIGIT srl et de fournir un lien vers la licence.
+You may read, copy, adapt and redistribute this method, **including commercially**, provided you
+credit WEBDIGIT srl and provide a link to the licence.
 
-**Ce que vous écrivez dans votre instance vous appartient.** Les règles que votre agent apprend, vos
-erreurs consignées, vos cas et vos décisions d'autonomie ne sont pas couverts par cette licence.
-Instancier le gabarit ne vous oblige à rien publier, et ne place aucune obligation sur votre travail
-quotidien. L'attribution ne concerne que la redistribution ou l'adaptation de la **méthode
-elle-même**.
+**What you write in your instance belongs to you.** The rules your agent learns, your logged
+mistakes, your cases and your autonomy decisions are not covered by this licence. Instantiating the
+template does not oblige you to publish anything, and places no obligation on your daily work.
+Attribution only concerns redistributing or adapting **the method itself**.

@@ -10,6 +10,27 @@ ne la change qu'en migrant explicitement.
 **Ce fichier et les étiquettes git sont la seule source du numéro de version.** Aucun autre document
 ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
+## [0.49.1] - 2026-12-20
+
+### Changé
+
+- **README en anglais** : `README.md` est désormais la version anglaise, pour une audience
+  internationale ; la version française passe dans `README.fr.md`. Un lien en tête de chacune mène
+  à l'autre. L'anglaise prévient que la doctrine, le gabarit et la procédure d'installation restent
+  en français, et garde les mots que l'agent reconnaît (« clôture », « Mets-toi à jour. »,
+  `retirée`) avec leur traduction entre parenthèses. `template/` inchangé.
+- **README, Compagnon AIOS** : les deux versions présentent l'application de supervision. « À quoi
+  ça ressemble » gagne une capture du Plateau (agents fictifs, `images/aios-plateau.png`) ; « Aller
+  plus loin » gagne une section : le Plateau, le Docteur, le pilote qui tranche la maintenance et
+  met ses membres à jour d'un clic, la tournée quotidienne, l'installation depuis l'app Claude
+  (Windows ou macOS) et le bouton qui installe Claude CLI. La section équipe dit ce que le pilote
+  peut faire pour ses membres (0.48.0, 0.49.0).
+
+### La leçon
+
+Une version qui ajoute un geste à l'opérateur se relit aussi depuis le README (0.45.1) : depuis la
+0.48.0, ces gestes passent par AIOS, que le README ne nommait qu'en passant.
+
 ## [0.49.0] - 2026-12-19
 
 ### Ajouté
