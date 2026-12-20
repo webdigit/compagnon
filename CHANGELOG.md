@@ -10,6 +10,28 @@ ne la change qu'en migrant explicitement.
 **Ce fichier et les étiquettes git sont la seule source du numéro de version.** Aucun autre document
 ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
+## [0.51.0] - 2026-12-20
+
+### Changé
+
+- **Le pilote relance un membre dont une réponse attend d'être relevée.** `noyau/coordination.md`,
+  point 5, liste désormais les motifs d'une relance : rapport périmé ou absent, passe du jour sans
+  rapport, et, nouveau, une réponse du coordinateur (mission `D`, `C` ou `U`) déposée après le
+  dernier passage du membre, même si son rapport est encore valable. La consigne demande seulement
+  la relève. Limites inchangées : une par membre et par jour, jamais pendant un passage en cours,
+  rien d'écrit chez le membre.
+- **Une tâche qui ne tourne plus se signale.** Point 2 : sans horaire, désactivée, ou sans
+  déclenchement depuis plus de deux fois son intervalle, le coordinateur la met en tête de son
+  rapport, avec ce qui attend chez le membre. Remettre un horaire reste le geste de <OPÉRATEUR>.
+- NOYAU inchangé. Une condition locale de « Relance seule » qui limite les motifs l'emporte
+  toujours : la migration la signale, l'opérateur dicte l'ajout s'il le veut.
+
+### La leçon
+
+Un rapport à jour ne dit pas qu'une réponse a été lue. Vincent avait neuf points en attente chez des
+membres dont les rapports étaient valables, et dont les relèves ne tournaient plus depuis quatre
+jours : la règle ne regardait que la fraîcheur du rapport.
+
 ## [0.50.0] - 2026-12-20
 
 ### Changé

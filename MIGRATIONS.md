@@ -147,6 +147,55 @@ changé, il n'a pas migré, il a réécrit.
 
 ---
 
+## 0.50.0 → 0.51.0
+
+### Ce qui change
+
+Un motif de relance ajouté, un signalement ajouté, aucun retrait.
+
+- **Le pilote relance un membre dont une réponse attend d'être relevée** : `noyau/coordination.md`,
+  point 5, qui liste désormais les motifs d'une relance. Une réponse que le coordinateur a
+  adressée (mission `D`, `C` ou `U`), déposée après le dernier passage du membre, suffit, même si
+  son rapport est encore valable.
+- **Une tâche qui ne tourne plus se signale** : `noyau/coordination.md`, point 2. Sans horaire,
+  désactivée, ou sans déclenchement depuis plus de deux fois son intervalle : le coordinateur le
+  dit en tête de son rapport. Remettre un horaire reste le geste de l'opérateur.
+
+### Ce que l'agent fait seul
+
+- **`noyau/coordination.md`** : le remplacer en entier par celui de cette étiquette, après l'avoir
+  archivé (`noyau/migration.md`, §6bis, point 4bis).
+- **`VERSION.md`** : version courante 0.51.0, **Alignée sur**, ligne d'historique.
+- **Chez un coordinateur seulement** : relire la cellule `Condition` de chaque capacité « Relance
+  seule » de `capabilities.md`. Si elle limite les motifs (« seulement quand le rapport du membre
+  est périmé ou absent », par exemple), ne pas la toucher : c'est la zone manuelle. Le signaler à
+  l'opérateur, avec la cellule élargie à dicter (ci-dessous).
+
+### Ce que l'opérateur doit faire lui-même
+
+Rien pour un membre. Le NOYAU n'a pas bougé : aucun recollage.
+
+Chez un coordinateur dont la condition de « Relance seule » limite les motifs, s'il veut le nouveau
+motif : dicter l'ajout, dans la même cellule, de « ou une réponse que je lui ai adressée (mission D,
+C ou U) attend d'être relevée, déposée après son dernier passage ». Sans cette dictée, l'ancienne
+condition l'emporte et le coordinateur propose ces relances au lieu de les faire.
+
+### Comment vérifier
+
+**Le texte** : `noyau/coordination.md` porte « Une tâche qui ne tourne plus » au point 2 et
+« attend d'être relevée » au point 5, et finit par `[fin de coordination.md]`. `VERSION.md` porte
+0.51.0.
+
+**La suite** : au passage suivant, une réponse déposée chez un membre qui n'a pas tourné depuis
+donne une relance (ou sa proposition, sans la capacité), et une tâche sans horaire figure en tête
+du rapport du pilote.
+
+### Ce que cette migration ne fait pas
+
+Elle n'ouvre « Relance seule » pour aucun membre, ne remet l'horaire d'aucune tâche, et ne lève
+aucune limite : une relance par membre et par jour, jamais pendant un passage en cours, rien
+d'écrit chez le membre.
+
 ## 0.49.1 → 0.50.0
 
 ### Ce qui change

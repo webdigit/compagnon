@@ -40,6 +40,11 @@ personne d'autre. Ta propre ligne « Coordonné par » porte `aucun`.
    Si ton hôte ne liste aucune tâche (ta fiche d'hôte le dit), ne relance aucun membre depuis cette
    session. Lis les rapports, et écris dans `non_couvert` que les déclenchements n'ont pas été
    vérifiés.
+   **Une tâche qui ne tourne plus** : listée sans horaire, désactivée, ou dont le dernier
+   déclenchement date de plus de deux fois son intervalle. Signale-la à <OPÉRATEUR> en tête de ton
+   rapport et de ton message de fin : le membre, ce que tu as vu (l'horaire vide, la date du dernier
+   passage), et ce qui attend chez lui depuis. Remettre un horaire est son geste, jamais le tien.
+   Une relance (point 5) reste possible en attendant.
 3. **Chaque rapport**, dans l'ordre de `equipe.md`, avec son contrat de lecture : `périmé_après`
    d'abord, `non_couvert` ensuite, puis `statut`, `gabarit`, `demandes_en_attente`,
    `évaluations_dues`.
@@ -53,6 +58,11 @@ personne d'autre. Ta propre ligne « Coordonné par » porte `aucun`.
 5. **Une relance**, seulement pour un membre `Relançable` qui a une tâche programmée :
    - **et dont le dernier rapport porte `coordonné_par` à ton nom.** Sans cette clé, ou avec un
      autre nom, ce membre se lit, il ne se relance pas. Dis-le dans ton rapport ;
+   - **pour l'un de ces motifs, et pour eux seuls** : son rapport est périmé ou absent ; une passe
+     programmée du jour a tourné sans poser de rapport ; **ou une réponse que tu lui as adressée
+     (mission `D`, `C` ou `U`) attend d'être relevée**, déposée après son dernier passage. Ce
+     dernier motif vaut même si son rapport est encore valable : un rapport à jour ne dit pas que ta
+     réponse a été lue. Sa consigne demande seulement la relève, la tâche telle quelle ;
    - jamais pendant un passage en cours ;
    - une par membre et par jour, sauf accord de <OPÉRATEUR> pour ce cas ;
    - la consigne commence par `[consigne de <NOM DE L'AGENT> · <AAAA-MM-JJ HH:MM>]`, puis trois
