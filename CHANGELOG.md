@@ -10,6 +10,16 @@ ne la change qu'en migrant explicitement.
 **Ce fichier et les étiquettes git sont la seule source du numéro de version.** Aucun autre document
 ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
+## [0.49.1] - 2026-12-20
+
+### Changé
+
+- **README en anglais** : `README.md` est désormais la version anglaise, pour une audience
+  internationale ; la version française, inchangée, passe dans `README.fr.md`. Un lien en tête de
+  chacune mène à l'autre. L'anglaise prévient que la doctrine, le gabarit et la procédure
+  d'installation restent en français, et garde les mots que l'agent reconnaît (« clôture »,
+  « Mets-toi à jour. », `retirée`) avec leur traduction entre parenthèses. `template/` inchangé.
+
 ## [0.49.0] - 2026-12-19
 
 ### Ajouté
