@@ -65,6 +65,7 @@ personne n'y voie une panne.
 | `procedures.md` | **non** | chemins, comptes, parfois des identifiants |
 | `hotes/*.md` | **non** | outils et chemins du poste ; rien que l'écran affiche (0.24.0) |
 | `examples.md` | **non** | non affiché |
+| `repliques.md` | **non** | décoratif ; AIOS le lit directement pour la bulle du salon (0.52.0) |
 | `_archive/**` (dont les fichiers de rotation, 0.27.0) | **non** | l'écran montre ce que l'agent lit à chaque session, pas l'historique |
 
 Le motif du tri n'est pas le poids : `etat.js` complet reste indolore. Le motif est l'exposition.

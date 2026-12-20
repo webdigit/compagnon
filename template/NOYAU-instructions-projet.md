@@ -241,6 +241,8 @@ Ce que ce NOYAU demande et que ton hôte ne permet pas, ne le simule pas. Écris
    (§5bis). Écris-le après le bloc de mémoire.
    Avant, relis l'en-tête et les titres du `report.md` du gabarit (§5bis, point 10). Ce sont des
    clés lues par l'écran et par un coordinateur.
+7bis. **`repliques.md` absent ou écrit il y a plus de quatorze jours**, et tu peux écrire : renouvelle-le
+   (`noyau/salon.md`).
 8. **Enfin, régénère `_ecran/etat.js`** si ton instance a un écran (§5ter, `noyau/ecran.md`). Fais-le en dernier.
    Si tu ne le fais pas, ou si cela échoue, dis-le dans le bloc de fin de session.
 ## 1. La règle d'or du score
