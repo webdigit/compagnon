@@ -147,6 +147,43 @@ changé, il n'a pas migré, il a réécrit.
 
 ---
 
+## 0.49.1 → 0.50.0
+
+### Ce qui change
+
+Un assouplissement, aucun retrait.
+
+- **Le pilote relance lui-même pendant sa tournée** : `noyau/coordination.md`, point 5. Avec la
+  capacité « Relance seule » ouverte pour un membre, le coordinateur déclenchait seulement depuis
+  un run de sa tâche programmée. Il le fait aussi pendant une tournée lancée par AIOS, dont la
+  demande commence par `[tournée du pilote · AIOS`, aux mêmes conditions. Sans moyen de
+  déclencher depuis cette session, il liste les relances qu'il aurait faites.
+
+### Ce que l'agent fait seul
+
+- **`noyau/coordination.md`** : le remplacer en entier par celui de cette étiquette, après l'avoir
+  archivé (`noyau/migration.md`, §6bis, point 4bis).
+- **`VERSION.md`** : version courante 0.50.0, **Alignée sur**, ligne d'historique.
+
+### Ce que l'opérateur doit faire lui-même
+
+Rien. Le NOYAU n'a pas bougé : aucun recollage. Une instance en 0.49.0 suit cette section aussi
+(0.49.1 n'a pas touché `template/`).
+
+### Comment vérifier
+
+**Le texte** : `noyau/coordination.md`, point 5, nomme `[tournée du pilote · AIOS` et finit par
+`[fin de coordination.md]`. `VERSION.md` porte 0.50.0.
+
+**La suite** : à la tournée suivante, le rapport du pilote porte une ligne `relancé_par` chez chaque
+membre relancé, ou la liste des relances qu'il n'a pas pu déclencher.
+
+### Ce que cette migration ne fait pas
+
+Elle n'ouvre « Relance seule » pour aucun membre, et ne change ni `Relançable` dans `equipe.md`,
+ni les limites de la relance (une par jour, jamais pendant un passage en cours, rien chez le
+membre).
+
 ## 0.48.0 → 0.49.0
 
 ### Ce qui change

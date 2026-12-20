@@ -10,6 +10,26 @@ ne la change qu'en migrant explicitement.
 **Ce fichier et les étiquettes git sont la seule source du numéro de version.** Aucun autre document
 ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
+## [0.50.0] - 2026-12-20
+
+### Changé
+
+- **Le pilote relance lui-même ses membres pendant sa tournée.** Avec la capacité « Relance
+  seule » ouverte pour un membre, le coordinateur ne déclenchait la tâche de ce membre que depuis
+  un run de sa propre tâche programmée. La tournée qu'AIOS lance à son ouverture, sur l'ordre de
+  <OPÉRATEUR>, vaut maintenant ce run : une session dont la demande commence par
+  `[tournée du pilote · AIOS` relance aux mêmes conditions (une par membre et par jour, jamais
+  pendant un passage en cours, consigne à l'en-tête fixe, vérifiée deux fois). Si la session n'a
+  aucun moyen de déclencher, le pilote liste les relances qu'il aurait faites.
+  `noyau/coordination.md`, point 5. NOYAU inchangé. **Non prouvé** : qu'une session de terminal
+  lancée par AIOS sache déclencher la tâche programmée d'un membre.
+
+### La leçon
+
+Un nouveau moyen de lancer une session (la tournée d'AIOS, 0.49.x) se relit contre chaque règle
+qui dit « seulement depuis » : Vincent a refusé de relancer, à raison, parce que la règle ne
+connaissait que sa tâche programmée.
+
 ## [0.49.1] - 2026-12-20
 
 ### Changé

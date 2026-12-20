@@ -62,8 +62,14 @@ personne d'autre. Ta propre ligne « Coordonné par » porte `aucun`.
    - **sans la capacité « Relance seule » ouverte pour ce membre** dans `capabilities.md`, rédige
      la consigne et propose-la : <OPÉRATEUR> dit oui ou non. C'est la situation de départ, membre
      par membre ;
-   - **avec elle**, déclenche toi-même, et seulement depuis un run de ta tâche programmée.
-     Dans une conversation où <OPÉRATEUR> est là, c'est lui qui valide le déclenchement. Ce déclenchement compte comme une relance proposée et acceptée.
+   - **avec elle**, déclenche toi-même, et seulement depuis un run de ta tâche programmée, ou
+     pendant ta **tournée** : une session dont la demande commence par `[tournée du pilote · AIOS`.
+     AIOS ne l'envoie que sur l'ordre de <OPÉRATEUR>, donné une fois dans ses réglages ou d'un clic :
+     elle vaut un run de ta tâche, aux mêmes conditions (une par membre et par jour, consigne à
+     l'en-tête fixe, vérifiée deux fois). Si ta session n'a aucun moyen de déclencher la tâche d'un
+     membre, ne contourne pas : liste dans ton rapport les relances que tu aurais faites, consigne
+     comprise, pour que <OPÉRATEUR> les déclenche.
+     Dans une autre conversation où <OPÉRATEUR> est là, c'est lui qui valide le déclenchement. Ce déclenchement compte comme une relance proposée et acceptée.
      Si le texte de ta tâche t'interdit de déclencher, il l'emporte sur `capabilities.md` (§6) :
      propose, et signale l'écart ;
      Si ta fiche d'hôte porte **Désactivé** pour ce geste dans ce contexte (`fire_trigger` depuis
