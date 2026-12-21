@@ -99,6 +99,11 @@ elle s'ouvre et se ferme » valent à l'identique pour la capacité « Mise à j
 coordinateur ». Ses reçus ne comptent que pour elle, et ceux de maintenance que pour la
 maintenance : l'un n'ouvre jamais l'autre.
 
+Ouverte, elle vaut aussi **sans opérateur**, pour la migration seule : le membre l'écrit depuis une
+tâche programmée comme en session (`noyau/en-paire.md`, « La mise à jour demandée par le
+coordinateur », point 3). Un hôte qui ne peut pas réécrire ses fichiers le dit, et AIOS ouvre la
+session de mise à jour du membre sur le poste.
+
 Elle se referme de la même façon : un reçu `withdrawn`, ou une migration que <OPÉRATEUR> fait
 défaire.
 
