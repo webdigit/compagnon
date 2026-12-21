@@ -66,6 +66,8 @@ personne n'y voie une panne.
 | `hotes/*.md` | **non** | outils et chemins du poste ; rien que l'écran affiche (0.24.0) |
 | `examples.md` | **non** | non affiché |
 | `repliques.md` | **non** | décoratif ; AIOS le lit directement pour la bulle du salon (0.52.0) |
+| `bonnes-pratiques.md` | **non** | chez le pilote seul ; AIOS le lit directement pour la salle de réunion du Plateau (0.53.0) |
+| `reunion/**` | **non** | propositions et résumés de la réunion d'équipe ; AIOS lit le résumé (0.53.0) |
 | `_archive/**` (dont les fichiers de rotation, 0.27.0) | **non** | l'écran montre ce que l'agent lit à chaque session, pas l'historique |
 
 Le motif du tri n'est pas le poids : `etat.js` complet reste indolore. Le motif est l'exposition.
@@ -196,7 +198,7 @@ contradiction ouverte qu'elle n'a jamais eue, toutes deux venues du gabarit vier
 Repérés par **mot contenu**, pas par égalité stricte, ce qui laisse la formulation libre. Les mots
 réservés : `Identité`, `Entretien`, `Points chauds`, `Journal des cas`, `Motifs ouverts`,
 `Hypothèses`, `Contradictions`, `Interdits`, `Registre`, `Écarts`, `Historique`, `En un
-paragraphe`, `Fait`, `À faire`, `En attente d'une décision`, `Non couvert`, et
+paragraphe`, `Fait`, `À faire`, `En attente d'une décision`, `Retour d'expérience` (0.53.0), `Non couvert`, et
 `Niveau <n> : <titre>`, et depuis la version 2 du contrat `La grille` (en début de titre) et
 `Grades actuels`. La section `Rotations` (0.27.0) ne porte aucun de ces mots, et l'écran ne la lit
 pas.

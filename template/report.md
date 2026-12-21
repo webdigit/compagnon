@@ -97,6 +97,16 @@ interne.>`
 |---|---|---|---|
 | 01 | `<le sujet>` | `<l'information ou l'arbitrage attendu>` | `<l'option que l'agent recommande, et pourquoi, en une ligne>` |
 
+## Retour d'expérience
+
+> Des **cas**, pas des règles : ce que le pilote cite à la réunion d'équipe (`noyau/reunion.md`).
+> Trois lignes « A marché » et trois « A bloqué » au plus, tirées de ce run. Une bonne pratique
+> appliquée s'y cite avec son numéro. Rien de notable : écrire `rien de notable`.
+
+| # | Sens | Situation | Date | Référence | Ce que ça a changé |
+|---|---|---|---|---|---|
+| 01 | `A marché` ou `A bloqué` | `<le fait, en une ligne, sans nom de client>` | `<jj/mm/aaaa>` | `<ID, journal, M###, BPnn>` | `<la conséquence concrète>` |
+
 ## Non couvert
 
 `<Ce qui n'a pas été regardé pendant ce run, et pourquoi : hors périmètre, source indisponible,

@@ -10,6 +10,40 @@ ne la change qu'en migrant explicitement.
 **Ce fichier et les étiquettes git sont la seule source du numéro de version.** Aucun autre document
 ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
+## [0.53.0] - 2026-12-21
+
+### Ajouté
+
+- **La réunion d'équipe.** Une fois par semaine, AIOS réunit le pilote et ses membres pour tirer
+  de ce qui a marché et de ce qui a bloqué des bonnes pratiques communes. Nouveau module
+  `noyau/reunion.md` : le pilote lit les rapports (jamais la mémoire des membres), propose au plus
+  cinq leçons, chacune appuyée sur un cas réel cité, puis applique le verdict du **Responsable
+  qualité** d'AIOS, une session à part qui challenge chaque leçon avant adoption. L'opérateur ne
+  reçoit qu'un résumé à lire, sans décision.
+- **`bonnes-pratiques.md`**, chez le pilote seul : la liste commune, plafonnée (en ajouter une, c'est
+  en retirer ou en fusionner une), avec le cas d'origine de chaque pratique, son statut (`en essai`
+  chez un ou deux membres, puis `généralisée`) et ses réunions. Retirées : archivées, jamais
+  effacées.
+- **« Retour d'expérience »** dans `report.md` : au plus trois cas qui ont marché et trois qui ont
+  bloqué, datés et référencés, et les bonnes pratiques appliquées ou gênantes. Des faits, pas des
+  règles (`noyau/rapport.md`, point 9bis).
+- **Capacité « Bonnes pratiques de l'équipe »**, verrouillée par défaut, ouverte par un reçu AIOS
+  (`bonnes-pratiques-…json`) ou par l'opérateur, agent par agent : un accord donné une fois.
+- `noyau/coordination.md`, point 14 : la réunion n'est pas une tournée.
+
+### Pourquoi le NOYAU change
+
+Deux lignes au §0, point 3 : le déclencheur du module doit être lu avant le module, chez le membre
+comme chez le pilote (R9).
+
+### La leçon
+
+Une consigne du coordinateur ne peut jamais dicter une règle à un membre (`noyau/en-paire.md`).
+Une pratique commune ne pouvait donc ni passer par une consigne, ni entrer dans `learned-rules.md`
+sans une validation de l'opérateur à chaque fois. Elle vit à part, comme une méthode qui cède devant
+la mémoire du membre, ouverte par un accord unique, et gardée honnête par un cas réel et un regard
+qui ne l'a pas écrite.
+
 ## [0.52.0] - 2026-12-20
 
 ### Ajouté
