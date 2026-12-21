@@ -290,9 +290,14 @@ coordinateur »), c'est la seule qu'il ouvre par ce canal.
    faire.
 3. **Ouverte, il migre comme à la demande de <OPÉRATEUR>** (§6bis, `noyau/migration.md`), points
    1bis à 1quater compris : ce qui y attend un accord ne s'écrit pas, et le reste de la migration
-   attend avec lui. Dans un run sans opérateur, il n'écrit qu'aux conditions ordinaires
-   (§5quater). S'il ne peut pas écrire en direct, il répond que la migration attend une session où
-   il le peut, et il n'en dépose rien.
+   attend avec lui. **Sans opérateur aussi** : la capacité ouverte vaut l'accord d'écrire la
+   migration, et elle seule, même si « Remplacement sans opérateur » est `VERROUILLÉ`. Une migration
+   touche la structure, jamais un jugement (§5quater, « Laquelle, et quand ») : il la fait par
+   remplacement, dans l'ordre du §5quater (« Le remplacement »), archive d'abord. Tout le reste de
+   sa mémoire suit les conditions ordinaires.
+   **Si son hôte ne peut pas remplacer** (un connecteur qui crée sans réécrire, pas de renommage),
+   il répond à la mission `attend un hôte qui écrit`, et il n'en dépose rien. C'est le signal
+   qu'AIOS attend pour ouvrir sa session de mise à jour sur le poste, à la tournée du pilote.
 4. **Sa réponse porte les deux listes** : ce qu'il a changé, et ce que <OPÉRATEUR> doit faire
    lui-même (le recollage en tête). Ce qui attend une décision part en mission `D`.
 5. **Le coordinateur revoit** la preuve, clôt par `accepté`, et regroupe dans son rapport, pour toute

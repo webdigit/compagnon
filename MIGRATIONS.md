@@ -147,6 +147,51 @@ changé, il n'a pas migré, il a réécrit.
 
 ---
 
+## 0.54.0 → 0.55.0
+
+### Ce qui change
+
+Un assouplissement, aucun retrait.
+
+- **La mise à jour par le pilote aboutit sans opérateur** : `noyau/en-paire.md`, « La mise à jour
+  demandée par le coordinateur », point 3. Avec « Mise à jour à la demande du coordinateur »
+  `OUVERT`, le membre écrit la migration depuis une tâche programmée, par remplacement, même si
+  « Remplacement sans opérateur » est `VERROUILLÉ`. Un hôte qui ne peut pas réécrire répond
+  `attend un hôte qui écrit`, et AIOS ouvre la session de mise à jour du membre sur le poste.
+- `noyau/maintenance-pilote.md`, « La mise à jour par le pilote », le rappelle.
+- `capabilities.md` : la description de « Mise à jour à la demande du coordinateur » le dit.
+- **Le NOYAU ne change pas** : rien à recoller.
+
+### Ce que l'agent fait seul
+
+- **`noyau/en-paire.md`**, **`noyau/maintenance-pilote.md`** : les remplacer en entier par ceux de
+  cette étiquette, après les avoir archivés (`noyau/migration.md`, point 4bis).
+- **`capabilities.md`** : dans la ligne « Mise à jour à la demande du coordinateur », remplacer la
+  seule cellule de description par celle du gabarit. Ni la condition, ni le statut. Rien d'autre.
+- **`VERSION.md`** : version courante 0.55.0, **Alignée sur**, ligne d'historique.
+
+### Ce que l'opérateur doit faire lui-même
+
+Rien. Mettre AIOS à jour pour qu'il ouvre lui-même, à la tournée du pilote, la session de mise à
+jour d'un membre qui ne peut pas écrire depuis sa tâche.
+
+### Comment vérifier
+
+**Le texte** : `noyau/en-paire.md`, point 3 de « La mise à jour demandée par le coordinateur »,
+porte « Sans opérateur aussi » et `attend un hôte qui écrit`, et finit par `[fin de en-paire.md]`.
+`VERSION.md` porte 0.55.0.
+
+**La suite** : à la mission `U` suivante, un membre qui tourne sur le poste migre depuis sa tâche
+programmée. Un membre qui tourne dans le cloud répond `attend un hôte qui écrit`, puis migre dans la
+session qu'AIOS lui ouvre.
+
+### Ce que cette migration ne fait pas
+
+Elle n'ouvre « Mise à jour à la demande du coordinateur » pour personne, et n'ouvre pas
+« Remplacement sans opérateur » : hors migration, un run sans opérateur écrit comme avant.
+
+---
+
 ## 0.53.0 → 0.54.0
 
 ### Ce qui change

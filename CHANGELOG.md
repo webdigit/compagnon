@@ -10,6 +10,27 @@ ne la change qu'en migrant explicitement.
 **Ce fichier et les étiquettes git sont la seule source du numéro de version.** Aucun autre document
 ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
+## [0.55.0] - 2026-12-21
+
+### Changé
+
+- **La mise à jour par le pilote aboutit sans opérateur** (`noyau/en-paire.md`, `noyau/maintenance-pilote.md`,
+  `capabilities.md`). Le 21/12/2026, Vincent a ouvert sept missions `U` ; les membres ont tous répondu
+  qu'ils ne pouvaient pas migrer depuis leur tâche, faute de « Remplacement sans opérateur ». L'accord
+  coché dans AIOS (« peut le mettre à jour ») vaut désormais l'accord d'écrire la migration, et elle
+  seule, même sans opérateur. Un hôte qui ne sait pas réécrire répond `attend un hôte qui écrit`, et
+  AIOS ouvre la session de mise à jour du membre sur le poste.
+
+### Pourquoi le NOYAU ne change pas
+
+L'exception vit dans le module que la mission `U` fait lire (R9). Rien à recoller.
+
+### La leçon
+
+Un accord qui ne lève pas la seule barrière qui compte n'est pas un accord. La capacité ouvrait la
+migration, et une règle plus générale la refermait aussitôt sans que personne s'en aperçoive avant
+le premier essai réel.
+
 ## [0.54.0] - 2026-12-21
 
 ### Changé
