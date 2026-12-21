@@ -9,8 +9,8 @@
 > l'identique. Ce contrat n'existe donc pas pour contraindre la mémoire, il existe pour que
 > l'accessoire ne devienne jamais une raison de ne pas faire évoluer le gabarit.
 
-Version du contrat : **7**, introduite avec compagnon 0.38.0 (la vue de coordination, section 12). Les versions 1 (0.13.0), 2 (0.14.0),
-3 (0.15.0), 4 (0.17.0), 5 (0.19.0) et 6 (0.28.1) restent lues sans erreur : tout ce que les suivantes ajoutent est facultatif, et un fichier qui ne
+Version du contrat : **8**, introduite avec compagnon 0.54.0 (les champs à forme fixe, sections 5bis et 7bis). Les versions 1 (0.13.0), 2 (0.14.0),
+3 (0.15.0), 4 (0.17.0), 5 (0.19.0), 6 (0.28.1) et 7 (0.38.0) restent lues sans erreur : tout ce que les suivantes ajoutent est facultatif, et un fichier qui ne
 le porte pas s'affiche comme avant.
 
 ---
@@ -128,6 +128,29 @@ Depuis la 0.27.0, une erreur `corrigée` peut n'avoir plus que sa **fiche** : `P
 que je n'ai PAS fait` sont sortis par rotation, et `Fait` porte `dossier complet dans <chemin>`. Une
 clé absente ne s'affiche pas ; aucune clé nouvelle n'est introduite, le contrat ne change pas.
 
+## 5bis. Les champs à forme fixe (contrat 8)
+
+Depuis la 0.54.0, deux champs que le code lit ne vivent plus dans un tableau, mais sur des lignes
+`Clé : valeur` au sens de la section 5. **La forme est fixe** : la clé en début de ligne, sans puce,
+sans gras, sans retrait ; puis ` : ` et la valeur. On change une valeur, jamais une clé.
+
+- **`VERSION.md`, l'en-tête** : une clé par ligne, `Gabarit`, `Version courante`, `Dépôt de
+  référence`, `Copie locale`, `Instance`, `Posée le`, `Alignée sur`, `Écran`. `Version courante`
+  porte le numéro seul, `x.y.z`.
+- **`capabilities.md`, « Grades actuels »** : une ligne par compétence,
+  `Compétence : <identifiant : nom> · Grade : <grade> · Depuis le : <jj/mm/aaaa> · Accordé par : <qui>`.
+  Ces quatre clés, dans cet ordre, séparées par ` · `. `Grade` porte un mot du vocabulaire de la
+  section 6, en clair.
+
+**Le repli.** Une instance d'avant la 0.54.0 garde ses tableaux : l'écran et AIOS les lisent encore,
+tant qu'aucune ligne de la nouvelle forme n'existe dans la section.
+
+**Le contrôle.** À partir de la 0.54.0, le Docteur d'AIOS signale en « À régler » (« Champ lu par
+AIOS hors de sa forme fixe ») tout écart à cette section, à la section 7bis et aux vocabulaires
+figés de la section 6 : une clé absente ou renommée, un grade hors vocabulaire, une date mal
+formée, un tableau resté à la place des lignes. Une dérive se voit au prochain passage, pas le jour
+où une décision disparaît de l'écran.
+
 ## 6. Les vocabulaires figés
 
 Ce sont les seuls mots dont l'écran change le sens de ce qu'il affiche.
@@ -170,7 +193,7 @@ L'écran lit les tableaux **par position de colonne**, pas par intitulé. Les in
 | Où | Colonnes, dans l'ordre |
 |---|---|
 | `capabilities.md`, la grille | grade, pour y accéder, permet de demander, évaluation suivante |
-| `capabilities.md`, grades actuels | compétence, grade, depuis le, accordé par |
+| `capabilities.md`, grades actuels (avant 0.54.0 ; ensuite, section 5bis) | compétence, grade, depuis le, accordé par |
 | `capabilities.md`, un niveau | capacité, ce que ça permet, condition, statut, compétence (facultative) |
 | `capabilities.md`, registre | date, capacité, décision, par, rappels (plusieurs dates séparées par des virgules) |
 | `learned-rules.md`, hypothèses | id, hypothèse, origine, occurrences |
@@ -192,6 +215,28 @@ Le critère porte sur toutes les cellules et non sur la première, parce que la 
 une date ou un numéro d'exemple qui, elle, ressemble à une vraie valeur. Sans cela, une instance
 fraîchement posée afficherait une demande de capacité en attente qui n'existe pas et une
 contradiction ouverte qu'elle n'a jamais eue, toutes deux venues du gabarit vierge.
+
+## 7bis. Les intitulés figés (contrat 8)
+
+L'écran lit les tableaux par position ; **AIOS les lit par le nom de leurs colonnes**. Pour qu'un
+tableau reste lisible par les deux, ses premières colonnes portent, depuis la 0.54.0, des
+intitulés figés, dans cet ordre. Une colonne en plus vient après. Un bandeau au-dessus de chaque
+tableau le rappelle.
+
+| Où | Premières colonnes, intitulés exacts |
+|---|---|
+| `operational-state.md`, points chauds | `#`, `Sujet`, `Attente`, `Type`, `Depuis`, `Recommandation` |
+| `report.md`, en attente d'une décision | `#`, `Sujet`, `Ce qui manque pour trancher`, `Recommandation` |
+| `capabilities.md`, registre | `Date`, `Capacité`, `Décision`, `Par`, `Rappels` |
+| `capabilities.md`, délégations | `Délégation`, `Seuil`, `Ce que l'agent fait seul`, `État`, `Où en est` |
+| `equipe.md`, les membres | `Membre`, `Projet`, `Rapport`, `Tâche programmée`, `Passage attendu`, `Relançable`, `Décisions`, `Consignes`, `Ce qu'il m'adresse`, `Depuis le` |
+| `paire.md`, mes paires | `Collègue`, `Son projet`, `Ce qu'il m'adresse`, `Mon rôle`, `Chantier`, `Relais`, `Depuis le` |
+
+Et des valeurs exactes, contrôlées par le Docteur : `Type` d'un point chaud vaut `décision` ou
+`attente` ; une demande non tranchée porte exactement `en attente` dans `Décision`, sans rien
+autour ; `Relançable`, `Décisions` et `Consignes` valent `oui` ou `non` ; `Mon rôle` vaut `pilote`
+ou `exécutant` ; chaque erreur de `mistakes.md` porte une seule ligne `Statut :` dont le premier
+mot est `ouverte`, `corrigée` ou `résolue`.
 
 ## 8. Les titres de section
 

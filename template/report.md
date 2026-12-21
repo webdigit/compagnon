@@ -93,6 +93,8 @@ interne.>`
 > niveau d'autonomie, une règle contradictoire) n'est pas ici : c'est dans `operational-state.md`,
 > section « Points chauds ». Deux files distinctes, deux lecteurs distincts (compagnon P7).
 
+> Intitulés figés, lus par AIOS (FORMAT.md, section 7bis) : `# | Sujet | Ce qui manque pour trancher | Recommandation`. Une colonne ne se renomme pas.
+
 | # | Sujet | Ce qui manque pour trancher | Recommandation |
 |---|---|---|---|
 | 01 | `<le sujet>` | `<l'information ou l'arbitrage attendu>` | `<l'option que l'agent recommande, et pourquoi, en une ligne>` |

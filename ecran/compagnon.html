@@ -355,6 +355,10 @@ var PARSE = (function () {
 
   /* --- learned-rules.md ------------------------------------------- */
 
+  var CLES_VERSION = ["Gabarit", "Version courante", "Dépôt de référence", "Copie locale", "Instance",
+                      "Posée le", "Alignée sur", "Écran"];
+  var CLES_GRADE = ["Compétence", "Grade", "Depuis le", "Accordé par"];
+
   var CLES_REGLE = ["Domaine", "Contexte", "Règle", "Origine", "Statut",
                     "Score cumul", "Score récent", "Confiance", "Occurrences", "Dernière conf"];
 
@@ -515,7 +519,15 @@ var PARSE = (function () {
     }
     var sA = sectionDont(secs, /grades\s+actuels/i);
     if (sA) {
-      var tA = tableau(sA.corps);
+      /* Contrat 8 (0.54.0) : une ligne « Compétence : … · Grade : … · Depuis le : … · Accordé par : … »
+         par compétence. Le tableau d'avant reste lu quand aucune ligne de cette forme n'existe. */
+      out.grades = String(sA.corps).split(/\r?\n/).filter(function (l) { return /^\s*Compétence\s*:/.test(l); }).map(function (l) {
+        var c = champs(l, CLES_GRADE);
+        return [c["Compétence"] || "", c["Grade"] || "", c["Depuis le"] || "", c["Accordé par"] || ""];
+      }).filter(function (l) { return l[0] && !estExemple(l); }).map(function (l) {
+        return { competence: sansGras(l[0]), cle: cleCompetence(l[0]), grade: sansGras(l[1]).toLowerCase(), depuis: sansGras(l[2]), par: l[3] || null };
+      });
+      var tA = out.grades.length ? null : tableau(sA.corps);
       if (tA) out.grades = tA.lignes.filter(function (l) { return l[0] && !estExemple(l); }).map(function (l) {
         return { competence: l[0], cle: cleCompetence(l[0]), grade: sansGras(l[1]).toLowerCase(), depuis: sansGras(l[2]), par: l[3] || null };
       });
@@ -668,7 +680,12 @@ var PARSE = (function () {
       if (secs[i].niveau === 1 && !secs[i].titre) continue;
       if (/^Version du gabarit/i.test(secs[i].titre) || secs[i].niveau === 1) pre += "\n" + secs[i].corps;
     }
-    var t = tableau(pre);
+    /* Contrat 8 (0.54.0) : l'en-tête est en lignes « Clé : valeur ». Le tableau d'avant reste lu. */
+    String(pre).split(/\r?\n/).forEach(function (l) {
+      var kv = champs(l, CLES_VERSION);
+      for (var k in kv) if (kv[k] && !out.champs[k]) out.champs[k] = sansGras(kv[k]);
+    });
+    var t = Object.keys(out.champs).length ? null : tableau(pre);
     if (t) {
       var toutes = [t.entetes].concat(t.lignes);
       for (var j = 0; j < toutes.length; j++) {

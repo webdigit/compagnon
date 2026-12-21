@@ -81,9 +81,13 @@ Ce qui compte, et ce qui ne compte pas :
 Une ligne par compétence active. `Depuis le` est la date de la dernière décision, montée, maintien
 ou rétrogradation : c'est d'elle que part l'échéance suivante.
 
-| Compétence | Grade | Depuis le | Accordé par |
-|---|---|---|---|
-| `<C01 : identifiant de la compétence 01>` | stagiaire | `<jj/mm/aaaa>` | activation |
+> **Forme fixe, lue par AIOS et l'écran** (FORMAT.md du gabarit, section 5bis). Une compétence par
+> ligne, en début de ligne, sans puce : `Compétence : <identifiant : nom> · Grade : <grade> · Depuis
+> le : <jj/mm/aaaa> · Accordé par : <qui>`. Ces quatre clés, dans cet ordre, séparées par ` · `.
+> `Grade` porte un seul mot du vocabulaire, en clair : `stagiaire`, `junior`, `medior`, `senior`,
+> `expert` ou `non évaluée`. On change une valeur, jamais une clé ; une précision va au registre.
+
+Compétence : `<C01 : identifiant de la compétence 01>` · Grade : stagiaire · Depuis le : `<jj/mm/aaaa>` · Accordé par : activation
 
 _Une compétence migrée depuis une version antérieure du gabarit porte le grade `non évaluée` jusqu'à
 sa première évaluation, qui est due tout de suite. Elle ne reçoit pas stagiaire d'office : ce serait
@@ -144,6 +148,8 @@ cran à la fois** et ne se prend jamais par accumulation automatique.
 > point 3). Une délégation range, elle ne juge pas : tout ce qui sort part tel quel dans `_archive/`.
 > Elle n'ouvre jamais un grade, une action vers l'extérieur ni une suppression ; ni un statut, hors
 > « Règles dormantes » ; ni une zone manuelle, hors les recopies du NOYAU dans `noyau-local.md`.
+
+> Intitulés figés, lus par AIOS (FORMAT.md, section 7bis) : `Délégation | Seuil | Ce que l'agent fait seul | État | Où en est`. Une colonne ne se renomme pas.
 
 | Délégation | Seuil | Ce que l'agent fait seul | État | Où en est |
 |---|---|---|---|---|
@@ -206,6 +212,9 @@ grades. Recopiez-en ici la liste courte, pour qu'elle soit sous les yeux au mome
 > en dernier, séparées par des virgules. Le nombre de rappels sans réponse est une information à
 > part entière, et l'écraser revient à effacer la trace de ce que la demande a coûté. Aucune
 > colonne ne compte ces dates : le compte se lit en les comptant (compagnon P7).
+
+> Intitulés figés, lus par AIOS (FORMAT.md, section 7bis) : `Date | Capacité | Décision | Par | Rappels`. Une demande en
+> attente porte exactement `en attente` dans `Décision`, rien d'autre : une précision va dans `Rappels` ou au journal.
 
 | Date | Capacité | Décision | Par | Rappels |
 |---|---|---|---|---|
