@@ -41,6 +41,9 @@
 
 ## Les membres
 
+> Intitulés figés, lus par AIOS (FORMAT.md, section 7bis) : les dix colonnes ci-dessous, dans cet ordre.
+> `Relançable`, `Décisions` et `Consignes` valent exactement `oui` ou `non`.
+
 | Membre | Projet | Rapport | Tâche programmée | Passage attendu | Relançable | Décisions | Consignes | Ce qu'il m'adresse | Depuis le |
 |---|---|---|---|---|---|---|---|---|---|
 | `<nom>` | `<nom du projet, et chemin ou identifiant de stockage du dossier>` | `<chemin du report.md>` | `<identifiant · nom>` ou `aucune` | `<ex. chaque jour avant 9h30>` | `oui` ou `non` | `oui` ou `non` | `oui` ou `non` | `<chemin ou identifiant de son ../handoff/<mon nom>/>` | `<jj/mm/aaaa>` |

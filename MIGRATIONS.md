@@ -147,6 +147,73 @@ changé, il n'a pas migré, il a réécrit.
 
 ---
 
+## 0.53.0 → 0.54.0
+
+### Ce qui change
+
+La forme des champs que le code lit (AIOS, l'écran), pas leur contenu. Rien d'autre.
+
+- **`VERSION.md`** : l'en-tête n'est plus un tableau à deux colonnes. Une clé par ligne, en début de
+  ligne, sans puce ni gras : `Version courante : 0.54.0`, et de même `Gabarit`, `Dépôt de
+  référence`, `Copie locale`, `Instance`, `Posée le`, `Alignée sur`, `Écran`. Un bandeau dit la
+  forme.
+- **`capabilities.md`, « Grades actuels »** : le tableau devient une ligne par compétence,
+  `Compétence : <identifiant : nom> · Grade : <grade> · Depuis le : <jj/mm/aaaa> · Accordé par :
+  <qui>`. Un bandeau dit la forme et le vocabulaire du grade.
+- **Intitulés figés** : un bandeau d'une ou deux lignes au-dessus de chaque tableau qu'AIOS lit par
+  le nom de ses colonnes (points chauds, « En attente d'une décision » du rapport, registre,
+  délégations, « Les membres » de `equipe.md`, « Mes paires » de `paire.md`). Les colonnes ne
+  changent pas.
+- **Le NOYAU ne change pas** : rien à recoller.
+
+### Ce que l'agent fait seul
+
+**Archiver d'abord** (`noyau/migration.md`, point 4bis) : `VERSION.md`, `capabilities.md`, `operational-state.md`,
+`report.md`, et s'ils existent `equipe.md` et `paire.md`, dans `_archive/migration/0.53.0-vers-0.54.0-<date>/`.
+
+- **`VERSION.md`** : réécrire l'en-tête en lignes `Clé : valeur`, **mêmes valeurs**, gras et
+  accents graves autour du numéro retirés (`**0.53.0**` devient `0.53.0`). Copier le bandeau du
+  gabarit sous ces lignes. L'historique, les écarts et les rotations ne bougent pas.
+- **`capabilities.md`** : chaque ligne du tableau « Grades actuels » devient une ligne
+  `Compétence : … · Grade : … · Depuis le : … · Accordé par : …`, **mêmes valeurs**, une compétence
+  par ligne. Le grade s'écrit en clair, un seul mot (`**junior**` devient `junior`). Une précision
+  qui débordait de la cellule `Grade` ne se perd pas : elle va au registre, sur la ligne de la
+  décision, ou au journal. Copier le bandeau du gabarit au-dessus.
+- **Les tableaux à intitulés figés** : copier chaque bandeau au-dessus de son tableau. Puis
+  **vérifier les intitulés** : une colonne renommée reprend son nom figé, dans l'ordre du gabarit ;
+  une colonne en plus reste, après les colonnes figées. Vérifier aussi les valeurs figées : `Type`
+  d'un point chaud à `décision` ou `attente` ; dans le registre, une demande non tranchée porte
+  exactement `en attente` dans `Décision` (une précision part dans `Rappels` ou au journal) ;
+  `Relançable`, `Décisions`, `Consignes` de `equipe.md` à `oui` ou `non` ; `Mon rôle` de `paire.md`
+  à `pilote` ou `exécutant`. Une valeur que l'agent ne sait pas ramener sans trancher reste telle
+  quelle, et part dans le rapport de migration comme question à l'opérateur.
+- **`mistakes.md`** : rien à réécrire. Vérifier seulement que chaque erreur porte une, et une
+  seule, ligne `Statut : ouverte | corrigée | résolue` en début de ligne.
+- **`VERSION.md`** : version courante 0.54.0, **Alignée sur**, ligne d'historique qui liste les
+  lignes touchées.
+
+### Ce que l'opérateur doit faire lui-même
+
+Rien, sauf répondre aux questions que le rapport de migration pose, s'il en pose. Le NOYAU n'a pas
+bougé. Mettre AIOS à jour pour que son Docteur contrôle la nouvelle forme.
+
+### Comment vérifier
+
+**Le texte** : `VERSION.md` porte la ligne `Version courante : 0.54.0`, en début de ligne, et plus de
+tableau d'en-tête. « Grades actuels » n'a plus de tableau : une ligne `Compétence : …` par
+compétence, autant qu'avant, avec les mêmes grades et les mêmes dates. Chaque tableau lu par AIOS a
+son bandeau.
+
+**La suite** : dans AIOS, le Docteur de l'agent ne signale aucun « Champ lu par AIOS hors de sa
+forme fixe ». Les grades et la version affichés sont ceux d'avant la migration.
+
+### Ce que cette migration ne fait pas
+
+Elle ne change aucune valeur : ni un grade, ni une date, ni une décision, ni une colonne. Elle ne
+renumérote rien, n'ouvre aucune capacité et ne touche ni aux règles ni au NOYAU.
+
+---
+
 ## 0.52.0 → 0.53.0
 
 ### Ce qui change

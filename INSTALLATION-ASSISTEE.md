@@ -180,7 +180,7 @@ Puis :
    une zone manuelle : tu y écris **sous sa dictée**, le texte qu'il a validé, et rien de plus.
 4. **`capabilities.md`** : remplace la ligne modèle de « Grades actuels » par celle de la compétence
    01 (un identifiant court, par exemple `C01 : <la compétence en quelques mots>`), au grade
-   stagiaire, datée du jour, `activation`. Au registre, date la ligne « Ensemble du niveau 1 » du
+   stagiaire, datée du jour, `activation`, dans la forme fixe que donne le bandeau. Au registre, date la ligne « Ensemble du niveau 1 » du
    jour et mets-y le nom de l'opérateur ; retire les lignes d'exemple qui la suivent, ce sont des
    décisions que personne n'a prises. Si la question 9bis a reçu `oui`, passe « Consignes du
    coordinateur » en `OUVERT` et ajoute au registre sa ligne, datée du jour, au nom de l'opérateur,
@@ -379,7 +379,8 @@ déjà en service. Les cinq règles du début valent ici aussi, à commencer par
    point 7).
 3. **`capabilities.md`** :
    - dans « Grades actuels », une ligne pour la compétence de coordination (par exemple `C0x :
-     coordination de l'équipe`), **stagiaire**, datée du jour, `activation` ;
+     coordination de l'équipe`), `stagiaire`, datée du jour, `activation`, dans la forme fixe du
+     bandeau ;
    - au niveau 1, deux lignes pour cette compétence :
 
      | Capacité | Ce que ça permet | Condition | Statut | Compétence |

@@ -4,16 +4,18 @@ Cette instance déclare de quelle version du gabarit **compagnon** elle est née
 ses migrations. Ce fichier est lu au démarrage de toute migration : sans lui, on ne sait pas d'où
 partir.
 
-| | |
-|---|---|
-| **Gabarit** | compagnon |
-| **Version courante** | **<VERSION D'ORIGINE, ex. 0.3.0>** |
-| **Dépôt de référence** | `https://github.com/webdigit/compagnon.git` |
-| **Copie locale** | `<chemin, si le dépôt est cloné à côté>` |
-| **Instance** | `<nom de l'agent>`, `<opérateur>`, `<organisation>` |
-| **Posée le** | `<jj/mm/aaaa>` |
-| **Alignée sur** | `<étiquette, ex. v0.5.6>` au commit `<sha court>` |
-| **Écran** | `posé, version <x.y.z>` ou `non posé` |
+Gabarit : compagnon
+Version courante : <VERSION D'ORIGINE, ex. 0.3.0>
+Dépôt de référence : `https://github.com/webdigit/compagnon.git`
+Copie locale : `<chemin, si le dépôt est cloné à côté>`
+Instance : `<nom de l'agent>`, `<opérateur>`, `<organisation>`
+Posée le : `<jj/mm/aaaa>`
+Alignée sur : `<étiquette, ex. v0.5.6>` au commit `<sha court>`
+Écran : `posé, version <x.y.z>` ou `non posé`
+
+> **Forme fixe, lue par AIOS et l'écran** (FORMAT.md du gabarit, section 5bis) : une clé par ligne,
+> en début de ligne, sans puce ni gras, puis ` : ` et la valeur. `Version courante` porte le numéro
+> seul, `x.y.z`, sans `v` ni accent grave. On change la valeur, jamais la clé.
 
 ## Comment se mettre à jour
 

@@ -29,6 +29,9 @@
 
 ## Mes paires
 
+> Intitulés figés, lus par AIOS (FORMAT.md, section 7bis) : les sept colonnes ci-dessous, dans cet ordre.
+> `Mon rôle` vaut exactement `pilote` ou `exécutant`.
+
 | Collègue | Son projet | Ce qu'il m'adresse | Mon rôle | Chantier | Relais | Depuis le |
 |---|---|---|---|---|---|---|
 | `<nom>` | `<nom du projet, et chemin ou identifiant de stockage>` | `<chemin ou identifiant de son ../handoff/<mon nom>/>` | `pilote` ou `exécutant` | `<chemin ou identifiant du chantier, ou « aucun »>` | `<nom du coordinateur et chemin de son ../handoff/<pilote>-<exécutant>/, ou « aucun »>` | `<jj/mm/aaaa>` |

@@ -10,6 +10,34 @@ ne la change qu'en migrant explicitement.
 **Ce fichier et les étiquettes git sont la seule source du numéro de version.** Aucun autre document
 ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
+## [0.54.0] - 2026-12-21
+
+### Changé
+
+- **Les champs que le code lit ont une forme fixe** (FORMAT.md, contrat 8). AIOS lisait au mot près
+  des tableaux Markdown, et une colonne renommée ou une cellule reformulée par un agent suffisait à
+  faire disparaître un grade, une version ou une décision en attente, sans que rien ne le dise.
+  - `VERSION.md` : l'en-tête passe en lignes `Clé : valeur` (`Version courante : 0.54.0`).
+  - `capabilities.md`, « Grades actuels » : une ligne par compétence,
+    `Compétence : … · Grade : … · Depuis le : … · Accordé par : …`.
+  - Les tableaux qu'AIOS lit par le nom de leurs colonnes gardent leurs colonnes, mais leurs
+    intitulés sont figés, rappelés par un bandeau : points chauds, « En attente d'une décision »,
+    registre, délégations, « Les membres », « Mes paires ».
+  - Des valeurs exactes : `en attente` seul dans la cellule `Décision` du registre, `décision` ou
+    `attente` pour un point chaud, `oui` ou `non`, `pilote` ou `exécutant`.
+- **L'écran** lit les deux formes : les lignes `Clé : valeur`, et les tableaux d'avant en repli.
+
+### Pourquoi le NOYAU ne change pas
+
+La forme est rappelée là où l'agent écrit, en bandeau au-dessus du champ, et contrôlée par le
+Docteur d'AIOS. Rien à recoller.
+
+### La leçon
+
+Le Markdown reste le bon format pour un agent et pour celui qui le relit. Ce qui cassait, c'était
+la part que le code lit, écrite comme si personne ne la lisait. Elle tient maintenant en peu de
+clés, de forme fixe, et un contrôle dit tout de suite quand elle dérive.
+
 ## [0.53.0] - 2026-12-21
 
 ### Ajouté

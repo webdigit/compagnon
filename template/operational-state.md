@@ -76,6 +76,9 @@ _État arrêté au `<jj/mm/aaaa, hh:mm>`._
 > Un essai peut porter, à la fin de son `Sujet`, `Date de verdict : <jj/mm/aaaa> · <critère>`
 > (NOYAU §6quater, point 5bis). Pas de colonne nouvelle : le tableau garde ses colonnes.
 
+> Intitulés figés, lus par AIOS (FORMAT.md, section 7bis) : `# | Sujet | Attente | Type | Depuis | Recommandation`.
+> `Type` vaut exactement `décision` ou `attente`.
+
 | # | Sujet | Attente | Type | Depuis | Recommandation |
 |---|---|---|---|---|---|
 | 1 | `<la question, fermée, ou ce qui bloque>` | `<qui doit trancher, ou ce qu'on attend et la date de revue>` | `<décision ou attente>` | `<jj/mm/aaaa>` | `<l'option que tu recommandes, et pourquoi, en une ligne ; sans objet pour une attente>` |
