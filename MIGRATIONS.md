@@ -147,6 +147,59 @@ changé, il n'a pas migré, il a réécrit.
 
 ---
 
+## 0.52.0 → 0.53.0
+
+### Ce qui change
+
+Des ajouts, aucun retrait.
+
+- **La réunion d'équipe** : nouveau module `noyau/reunion.md` ; NOYAU §0, point 3 (son déclencheur) ;
+  `noyau/coordination.md`, point 14.
+- **`report.md`** : nouvelle section « Retour d'expérience », avant « Non couvert » ;
+  `noyau/rapport.md`, point 9bis.
+- **`capabilities.md`** : nouvelle capacité « Bonnes pratiques de l'équipe », `VERROUILLÉ` ; la note
+  de zone manuelle la nomme parmi les lignes qu'un reçu AIOS ouvre.
+- **`bonnes-pratiques.md`** : chez un coordinateur seulement (celui qui a un `equipe.md`).
+- **`README.md`** de l'instance : la ligne `noyau/`, et chez un coordinateur les lignes
+  `bonnes-pratiques.md` et `reunion/<date>/`.
+
+### Ce que l'agent fait seul
+
+- **`noyau/reunion.md`**, **`noyau/rapport.md`**, **`noyau/coordination.md`** : les remplacer,
+  identiques à ceux de cette étiquette.
+- **`capabilities.md`** : ajouter la ligne « Bonnes pratiques de l'équipe », à `VERROUILLÉ`, juste
+  avant « Consignes du coordinateur », et la phrase de la note de zone manuelle. Rien d'autre.
+- **`report.md`** : au prochain rapport, la section « Retour d'expérience » (§5bis, point 10).
+- **Chez un coordinateur** : créer `bonnes-pratiques.md` d'après le gabarit, sans aucune ligne de
+  pratique (l'exemple entre chevrons reste tel quel jusqu'à la première réunion).
+- **`README.md`** de l'instance : les lignes ci-dessus.
+- **NOYAU** : préparer la nouvelle copie (`noyau/migration.md`).
+- **`VERSION.md`** : version courante 0.53.0, **Alignée sur**, ligne d'historique.
+
+### Ce que l'opérateur doit faire lui-même
+
+- **Recoller le NOYAU** dans les Instructions de chaque projet (AIOS : « Copier les Instructions
+  complètes »), **sauf** pour un projet qui a les Instructions-pointeur : rien à recoller.
+- Pour chaque membre qui doit suivre les bonnes pratiques : cocher, une fois, « Suit les bonnes
+  pratiques de l'équipe » dans AIOS (ou « Pour toute l'équipe »). Sans cela, le membre donne ses
+  retours mais n'applique rien.
+
+### Comment vérifier
+
+**Le texte** : le NOYAU nomme `noyau/reunion.md` au §0, point 3. `noyau/reunion.md` finit par
+`[fin de reunion.md]`. `capabilities.md` porte « Bonnes pratiques de l'équipe » à `VERROUILLÉ`. Chez
+un coordinateur, `bonnes-pratiques.md` finit par `[fin de bonnes-pratiques.md]`. `VERSION.md` porte
+0.53.0.
+
+**La suite** : le rapport suivant de chaque membre porte « Retour d'expérience ». La première
+réunion lancée par AIOS écrit `reunion/<date>/propositions.md`, puis, après le verdict du
+Responsable qualité, `reunion/<date>/resume.md`.
+
+### Ce que cette migration ne fait pas
+
+Elle ne touche ni aux règles, ni aux grades, ni aux autres capacités, ni à `equipe.md` ou
+`paire.md`. Elle n'ouvre la capacité de personne.
+
 ## 0.51.0 → 0.52.0
 
 ### Ce qui change

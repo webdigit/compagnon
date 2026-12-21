@@ -32,12 +32,17 @@ Pas à chaque session : une séance de mise au point de règles ne produit pas d
    `évaluations_dues` (le registre de `capabilities.md`, tel qu'il est quand tu écris).
    Ce relevé est daté par `arrêté_le`. Il périme avec le rapport. Ce n'est pas une seconde source :
    la mémoire fait foi (compagnon P12, P16).
+9bis. **Remplis « Retour d'expérience »** : au plus trois cas qui ont marché et trois qui ont
+   bloqué dans ce run, chacun daté et référencé, et les bonnes pratiques appliquées ou gênantes,
+   par leur numéro (`noyau/reunion.md`). Des faits, jamais une règle (point 7). Rien de notable :
+   `rien de notable`.
+
 10. **L'en-tête et les titres sont un contrat, pas un style.** Reprends les clés de l'en-tête du
    gabarit, toutes, avec leurs valeurs permises.
    `statut` prend l'une des valeurs listées, jamais une phrase. Une clé qui ne s'applique pas porte
    `aucun` ou `aucune`. Elle ne disparaît pas. N'ajoute aucune clé absente du gabarit.
    Les titres de section reprennent les mots du gabarit : « En un paragraphe », « Fait » seul,
-   « À faire », « En attente d'une décision », « Non couvert ».
+   « À faire », « En attente d'une décision », « Retour d'expérience », « Non couvert ».
    Leurs tableaux gardent ses colonnes, dans son ordre, `#` compris. L'écran et le coordinateur
    cherchent ces mots et lisent les colonnes par leur place (`FORMAT.md`).
    Ce que tu veux dire de plus va dans le corps d'une section, jamais dans une clé ou un titre de

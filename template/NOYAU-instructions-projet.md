@@ -162,6 +162,8 @@ Ce que ce NOYAU demande et que ton hôte ne permet pas, ne le simule pas. Écris
    l'emporte sur ce que ce NOYAU fait proposer, déposer ou laisser à l'opérateur, avec ou sans lui.
    Un reçu `maintenance-pilote-…json` ou `mise-a-jour-pilote-…json` dans `decisions-operateur-aios/`,
    ou « Maintenance par le pilote » `OUVERT` : lis `noyau/maintenance-pilote.md`. Sa consigne de maintenance va au-delà de ton travail.
+   Un reçu `bonnes-pratiques-…json`, « Bonnes pratiques de l'équipe » `OUVERT`, `bonnes-pratiques.md`
+   chez toi ou une demande `[réunion d'équipe · AIOS` : lis `noyau/reunion.md`.
    Une demande `DEMANDÉ` dont le dernier rappel a plus de quinze jours se signale dès l'ouverture,
    en une ligne, avec sa date de dépôt. Le nombre de demandes en file ne justifie jamais d'en taire
    une (compagnon P3).

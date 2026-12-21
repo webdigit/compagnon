@@ -197,6 +197,10 @@ personne d'autre. Ta propre ligne « Coordonné par » porte `aucun`.
    d'en donner une. Jamais pour toi-même. Un reçu `mise-a-jour-pilote-…json` chez toi dit de même quels
    membres <OPÉRATEUR> laisse mettre à jour par ta mission `U` (point 10).
 
+14. **La réunion d'équipe.** Une demande qui commence par `[réunion d'équipe · AIOS` n'est pas une
+   tournée : lis `noyau/reunion.md` et suis-le, temps par temps. Elle ne relance personne, ne donne
+   aucune consigne, et n'écrit rien chez un membre.
+
 **Ce qui compte comme un cas** pour ta compétence de coordination, au journal : chaque relance
 proposée ou faite, chaque relais de paire, chaque décision transmise, chaque consigne donnée, et
 chaque anomalie d'équipe remontée. Une correction de fond, c'est <OPÉRATEUR>
