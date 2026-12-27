@@ -11,7 +11,7 @@ Chaque hôte a le sien. Sans lui, `ai-memory/` est inerte (NOYAU, bandeau d'en-t
 |---|---|---|
 | `CLAUDE.md` | Claude : Cowork sur un dossier, Claude Code | Prouvé sous Cowork ; non prouvé sous Claude Code |
 | `AGENTS.md` | Codex | Constaté une fois (instance Vincent, 04/10/2026) |
-| `GEMINI.md` | Gemini | Non prouvé : aucune instance n'y a encore tourné |
+| `GEMINI.md` | Gemini, par Antigravity (CLI `agy`) | Non prouvé : aucune instance n'y a encore tourné |
 
 Un projet claude.ai ne charge aucun de ces fichiers : il reçoit ce qu'on colle dans ses
 Instructions (`INSTALLATION.md`, étape 4). Deux façons :
@@ -39,6 +39,11 @@ Les trois fichiers sont **identiques**, à deux exceptions près :
    Seuls le NOYAU et `noyau-local.md` sont importés : Claude Code plafonne l'ensemble importé à
    150 000 caractères, et une instance l'a dépassé en important aussi le README et sa fiche d'hôte
    (18/12/2026). Ces deux-là se lisent, sans import.
+
+La ligne `Hôte` de `GEMINI.md` en dit plus que les deux autres, parce qu'Antigravity charge aussi
+`AGENTS.md` quand il est là (documentation de Google, lue le 27/12/2026 ; non prouvé ici). L'agent
+reçoit alors deux points d'entrée qui nomment deux hôtes : cette ligne dit lequel compte. Elle tient
+sur une seule ligne, pour que le contrôle ci-dessous reste le même.
 
 Retirez les lignes `@`, la ligne `Hôte` et la ligne de la liste qui nomme la fiche : ce qui reste
 doit être le même texte, au caractère près. C'est ce que

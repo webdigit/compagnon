@@ -192,8 +192,9 @@ démarrage :
   plafonne l'ensemble importé à 150 000 caractères).
 - **`AGENTS.md`** : Codex. Il désigne les mêmes fichiers dans le même ordre, et nomme
   `ai-memory/hotes/codex.md`.
-- **`GEMINI.md`** : Gemini, même texte, fiche `ai-memory/hotes/gemini.md`. Aucune instance n'y a
-  encore tourné : la fiche est un emplacement.
+- **`GEMINI.md`** : Gemini, par Antigravity (CLI `agy`), même texte, fiche
+  `ai-memory/hotes/gemini.md`. Sa ligne `Hôte` dit aussi de ne pas suivre celle d'`AGENTS.md`,
+  qu'Antigravity peut charger en même temps. Aucune instance n'y a encore tourné.
 
 Posez les trois même si vous n'utilisez qu'un outil aujourd'hui : le jour où vous ouvrez le projet
 dans un autre, l'agent y trouve sa mémoire. **N'y écrivez rien de propre à votre instance** (une

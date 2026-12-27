@@ -147,6 +147,50 @@ changé, il n'a pas migré, il a réécrit.
 
 ---
 
+## 0.55.0 → 0.56.0
+
+### Ce qui change
+
+L'hôte Gemini, qui passe par Antigravity (CLI `agy`). Une instance qui ne tourne que sous Claude ou
+Codex reçoit les mêmes fichiers, sans effet sur ses sessions.
+
+- **`GEMINI.md`**, à la racine : sa ligne `Hôte` dit qu'elle l'emporte sur celle d'`AGENTS.md`,
+  qu'Antigravity peut charger aussi.
+- **`hotes/gemini.md`** : la partie « Du gabarit » décrit Antigravity, plus Gemini CLI.
+- **Le NOYAU ne change pas** : rien à recoller. `CLAUDE.md` et `AGENTS.md` non plus.
+
+### Ce que l'agent fait seul
+
+**Archiver d'abord** (`noyau/migration.md`, point 4bis) : `GEMINI.md` de la racine, `hotes/gemini.md`
+et `VERSION.md`.
+
+- **`GEMINI.md`**, à la racine : remplacer sa ligne `Hôte` par celle d'`entrees/GEMINI.md` à cette
+  étiquette, sur une seule ligne. Le nom de l'agent, dans le titre, ne bouge pas. Fichier absent :
+  le copier depuis `entrees/`, nom de l'agent rempli.
+- **`hotes/gemini.md`** : remplacer la partie « Du gabarit » par celle de cette étiquette. Ne pas
+  toucher à « Constaté ici ».
+- **`VERSION.md`** : version courante 0.56.0, **Alignée sur**, ligne d'historique.
+
+### Ce que l'opérateur doit faire lui-même
+
+Rien.
+
+### Comment vérifier
+
+**Le texte** : la ligne `Hôte` de `GEMINI.md` nomme Antigravity et `AGENTS.md`. Lignes `@`, ligne
+`Hôte` et fiche nommée retirées, les trois points d'entrée sont toujours identiques.
+`hotes/gemini.md` finit par `[fin de gemini.md]`. `VERSION.md` porte 0.56.0.
+
+**La suite** : à la première session sous Antigravity, l'agent nomme `hotes/gemini.md` comme sa fiche
+d'hôte, et la ligne `Hôte` du journal dit Gemini, pas Codex.
+
+### Ce que cette migration ne fait pas
+
+Elle ne prouve pas que l'instance tourne sous Antigravity : c'est la première session réelle qui le
+dira. Elle ne change ni règle, ni grade, ni capacité.
+
+---
+
 ## 0.54.0 → 0.55.0
 
 ### Ce qui change
