@@ -10,6 +10,29 @@ ne la change qu'en migrant explicitement.
 **Ce fichier et les étiquettes git sont la seule source du numéro de version.** Aucun autre document
 ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
+## [0.57.0] - 2026-12-27
+
+### Ajouté
+
+- **Le modèle se choisit dans l'agent** (`template/modele.md`, FORMAT section 5ter, contrat 9). Une
+  ligne par IA, `automatique` par défaut. L'opérateur choisit dans AIOS, qui écrit la ligne et la lit
+  à chaque ouverture de session. Un modèle qui n'est pas, ou plus, disponible : la ligne revient à
+  `automatique`, avec la trace de ce qui a été retiré.
+
+Non prouvé : aucune instance n'a encore tourné avec un modèle choisi ainsi. Hors d'AIOS (tâche
+programmée, conversation ouverte ailleurs), rien ne lit ce fichier : l'IA y garde son propre réglage.
+
+### Pourquoi le NOYAU ne change pas
+
+L'agent ne choisit pas son modèle : quand il lit sa première ligne, le modèle est déjà lancé. Le
+lecteur de ce réglage est le programme qui ouvre la session. Rien à recoller.
+
+### La leçon
+
+Un réglage rangé dans l'outil se perd dès qu'on change d'ordinateur. Rangé chez l'agent, il le suit.
+Et un nom qui périme ne s'écrit pas dans un gabarit : on y écrit où le poser, et ce qui se passe
+quand il ne vaut plus rien.
+
 ## [0.56.0] - 2026-12-27
 
 ### Changé
