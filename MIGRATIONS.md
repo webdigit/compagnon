@@ -147,6 +147,58 @@ changé, il n'a pas migré, il a réécrit.
 
 ---
 
+## 0.57.0 → 0.58.0
+
+### Ce qui change
+
+Ce qui peut sortir de deux fichiers au-dessus de leur plafond. Aucun retrait.
+
+- **`noyau/delegations.md`**, « Tri de volume » : au registre de `capabilities.md`, sortent sans
+  validation ligne par ligne les lignes remplacées et les accords **épuisés** (cas unique, exécuté et
+  vérifié ou sans objet), à des conditions écrites. Dans `VERSION.md`, l'historique peut descendre
+  sous cinq lignes.
+- **`capabilities.md`** : le bandeau de « Rotations » et celui de « Délégations » le disent.
+- **`VERSION.md`** : la phrase de rotation le dit.
+- **Le NOYAU ne change pas** : rien à recoller.
+
+### Ce que l'agent fait seul
+
+**Archiver d'abord** (`noyau/migration.md`, point 4bis) : `noyau/delegations.md`, `capabilities.md`
+et `VERSION.md`.
+
+- **`noyau/delegations.md`** : le remplacer en entier par celui de cette étiquette.
+- **`capabilities.md`** : remplacer le premier paragraphe du bandeau de « Rotations », et la dernière
+  phrase du second paragraphe du bandeau de « Délégations » (« Elle n'ouvre jamais un grade… »), par
+  ceux du gabarit. Ni les lignes des tableaux, ni l'`État` d'une délégation, ni le registre.
+- **`VERSION.md`** : remplacer le bandeau « Plafond » par celui du gabarit ; version courante 0.58.0,
+  **Alignée sur**, ligne d'historique.
+- **Un écart assumé ou un point chaud qui attendait cette règle** : le relire à la session suivante,
+  après le tri, et le fermer seulement si le fichier est repassé sous son plafond.
+
+### Ce que l'opérateur doit faire lui-même
+
+Rien. Celui qui préfère valider chaque ligne du registre passe « Tri de volume » à `retirée` : cela
+vaut alors pour tous les fichiers.
+
+### Comment vérifier
+
+**Le texte** : `noyau/delegations.md` porte « Un accord épuisé » et finit par
+`[fin de delegations.md]`. Le bandeau de « Rotations » de `capabilities.md` porte « remplacées ou
+épuisées ». `VERSION.md` porte 0.58.0.
+
+**La suite** : à la session suivante, un `capabilities.md` au-dessus de son plafond perd ses accords
+épuisés, les plus anciens d'abord, et s'arrête dès qu'il est repassé dessous. L'ouverture dit combien
+de lignes sont sorties. Le fichier de rotation les porte à l'identique, avec
+`délégation : tri de volume` dans l'en-tête.
+
+### Ce que cette migration ne fait pas
+
+Elle ne sort aucune ligne elle-même, n'ouvre et ne ferme aucune capacité, et ne remet pas à `active`
+une délégation que l'opérateur a retirée. Elle ne ramène pas sous son plafond un `capabilities.md`
+dont toutes les lignes sont en vigueur.
+
+---
+
 ## 0.56.0 → 0.57.0
 
 ### Ce qui change

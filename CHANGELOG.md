@@ -10,6 +10,38 @@ ne la change qu'en migrant explicitement.
 **Ce fichier et les étiquettes git sont la seule source du numéro de version.** Aucun autre document
 ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
+## [0.58.0] - 2026-12-28
+
+### Changé
+
+- **Un accord épuisé sort du registre** (`noyau/delegations.md`, « Tri de volume » ;
+  `capabilities.md`). Un accord donné pour un cas unique n'est jamais remplacé par un autre : exécuté,
+  il n'ouvrait plus rien, et aucune règle ne le laissait sortir. Une instance portait dix-neuf de ces
+  lignes, soit tout son dépassement. Elles sortent désormais à cinq conditions, lues sur la ligne et
+  au journal.
+- **Le registre relève de « Tri de volume ».** Le bandeau demandait une validation ligne par ligne,
+  la délégation sortait sans demander, et rien ne disait lequel primait. La délégation prime, pour
+  les seules lignes remplacées ou épuisées. `retirée`, la validation ligne par ligne revient.
+- **`VERSION.md` peut descendre sous cinq lignes d'historique** quand elles suffisent à dépasser le
+  plafond. La dernière reste toujours.
+
+Non prouvé : aucune instance n'a encore fait ce tri.
+
+### Ce que cette version ne règle pas
+
+Un `capabilities.md` dont le registre ne porte que des ouvertures en vigueur reste au-dessus de son
+plafond : le texte du gabarit en occupe la plus grande part. C'est ce texte qu'il faudra alléger.
+
+### Pourquoi le NOYAU ne change pas
+
+Son §5 laisse ces sorties à l'opérateur, et son §0 (point 3) dit qu'une délégation active l'emporte
+sur ce qu'il lui laisse. La règle vit donc dans le module des délégations (R9). Rien à recoller.
+
+### La leçon
+
+« Remplacé » n'est pas la seule façon de ne plus servir. Une règle de sortie qui n'en connaît qu'une
+garde pour toujours tout ce qui s'éteint autrement.
+
 ## [0.57.0] - 2026-12-27
 
 ### Ajouté

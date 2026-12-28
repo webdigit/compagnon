@@ -124,6 +124,7 @@ nouvel accord »).
 **Ce que tu fais**, au lieu de proposer la séance de volume :
 1. Sors aussi ce qui sort sur accord (§5, « Ce qui sort sur accord »), le plus ancien d'abord, et
    arrête-toi dès que le fichier repasse sous son plafond. Jamais ce qui ne sort jamais.
+   Pour `capabilities.md` et `VERSION.md`, ce qui sort est dit ci-dessous.
 2. Suis la rotation du §5 pas à pas. L'en-tête du fichier de rotation porte, à la place de la
    décision de l'opérateur, `délégation : tri de volume`.
 3. Fichier sous son plafond : le point « Volume » sort (§6quater, point 9). Toujours au-dessus, il
@@ -132,6 +133,40 @@ nouvel accord »).
 
 `noyau-local.md`, ta fiche d'hôte, `principles.md`, `equipe.md` et `paire.md` n'en relèvent pas :
 voir « Découpe préparée ».
+
+### Le registre de `capabilities.md`
+
+C'est une zone manuelle. Deux sortes de lignes en sortent pourtant, et elles seules, sans que
+<OPÉRATEUR> valide la liste : elles n'ouvrent plus rien, et sa décision reste au journal.
+
+- **Une ligne remplacée** : une décision plus récente, sur la même capacité et la même compétence,
+  prend sa place en entier. Une décision qui la précise ou la complète ne la remplace pas.
+- **Un accord épuisé** : un accord donné pour un cas unique, qui a servi ou ne servira pas. Toutes
+  ces conditions, relues sur la ligne et sur le journal, jamais de mémoire :
+  1. la ligne dit que l'accord ne vaut que pour ce geste (`cas unique`, `cette fois seulement`) ;
+  2. `Décision` dit qu'il a été exécuté et vérifié (exécuté suffit pour une lecture seule), ou
+     qu'il ne servira pas. Plusieurs gestes sur une ligne : tous ;
+  3. elle renvoie à une décision de <OPÉRATEUR> au journal, et tu l'y as retrouvée ;
+  4. l'exécution date d'une session antérieure ;
+  5. aucun point chaud ouvert, aucune erreur `ouverte`, aucune demande ni évaluation en attente ne
+     s'appuie sur elle.
+
+**Reste au registre** tout le reste : une ligne qui ouvre, referme ou précise une capacité, une
+règle durable (« reste `SUR ACCORD` »), la dernière évaluation de chaque compétence, une ligne
+`en attente` ou `sans issue`. Au moindre doute, la ligne reste.
+
+**Une ligne sortie n'autorise rien**, pas plus qu'avant : refaire le même geste demande un nouvel
+accord. À l'ouverture, dis combien de lignes sont sorties, et vers quel fichier. <OPÉRATEUR> peut
+en faire revenir une d'un mot, à l'identique.
+
+« Tri de volume » `retirée` : les deux mêmes sortes de lignes sortent, mais <OPÉRATEUR> valide la
+liste ligne par ligne.
+
+### L'historique de `VERSION.md`
+
+Les cinq dernières lignes ne suffisent pas toujours à tenir sous le plafond, quand elles sont
+longues. Encore au-dessus, sors aussi les suivantes, la plus ancienne d'abord. Jamais la dernière,
+ni un écart assumé.
 
 ## Découpe préparée
 
@@ -173,8 +208,8 @@ capacité quand il est de nouveau atteint.
 ## Jamais délégué
 
 Un grade ; le statut d'une règle ou d'une erreur, hors « Règles dormantes » ; une zone manuelle,
-hors le registre pour les lignes que ce module te fait écrire et les recopies du NOYAU dans
-`noyau-local.md` ; une action vers l'extérieur ; une suppression. Une délégation qui en demanderait
+hors le registre pour les lignes que ce module te fait écrire ou archiver, et les recopies du NOYAU
+dans `noyau-local.md` ; une action vers l'extérieur ; une suppression. Une délégation qui en demanderait
 une ne s'applique pas : signale-la à <OPÉRATEUR>.
 
 ## Où en est
