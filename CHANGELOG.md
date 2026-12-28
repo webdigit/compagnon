@@ -24,23 +24,25 @@ ne le duplique, pour qu'il ne puisse pas diverger (P7).
   les seules lignes remplacées ou épuisées. `retirée`, la validation ligne par ligne revient.
 - **`VERSION.md` peut descendre sous cinq lignes d'historique** quand elles suffisent à dépasser le
   plafond. La dernière reste toujours.
+- **`capabilities.md` est allégé d'un quart** (nouveau module `noyau/capacites.md`). Le texte du
+  gabarit y pesait plus de 20 Ko sur les 24 du plafond : une instance dont le registre ne porte que
+  des ouvertures en vigueur dépassait sans remède. Ce qui sert à chaque session reste, en plus court ;
+  ce qui sert à compter un grade ou à tenir le registre part dans le module, repris tel quel.
+  Aucune règle ne change, aucune n'est retirée.
 
-Non prouvé : aucune instance n'a encore fait ce tri.
-
-### Ce que cette version ne règle pas
-
-Un `capabilities.md` dont le registre ne porte que des ouvertures en vigueur reste au-dessus de son
-plafond : le texte du gabarit en occupe la plus grande part. C'est ce texte qu'il faudra alléger.
+Non prouvé : aucune instance n'a encore fait ce tri, ni tourné avec le module.
 
 ### Pourquoi le NOYAU ne change pas
 
 Son §5 laisse ces sorties à l'opérateur, et son §0 (point 3) dit qu'une délégation active l'emporte
-sur ce qu'il lui laisse. La règle vit donc dans le module des délégations (R9). Rien à recoller.
+sur ce qu'il lui laisse. La règle vit donc dans le module des délégations (R9).
+Le nouveau module, lui, est déclenché par `capabilities.md`, lu à chaque session. Rien à recoller.
 
 ### La leçon
 
 « Remplacé » n'est pas la seule façon de ne plus servir. Une règle de sortie qui n'en connaît qu'une
-garde pour toujours tout ce qui s'éteint autrement.
+garde pour toujours tout ce qui s'éteint autrement. Et un plafond se mesure gabarit compris : si le
+mode d'emploi le remplit, c'est la mémoire de l'instance qui déborde.
 
 ## [0.57.0] - 2026-12-27
 
