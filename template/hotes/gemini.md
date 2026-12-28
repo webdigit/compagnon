@@ -13,13 +13,19 @@
 
 ## Du gabarit
 
-> **Aucune instance n'a encore tourné sous Gemini.** Cette partie est un emplacement. La première
-> session réelle écrit ce qu'elle constate sous « Constaté ici », ligne par ligne, jamais ce que dit
-> une documentation, et ces lignes remontent au dépôt.
+> **Aucune instance n'a encore tourné sous Gemini.** Tout ce qui suit vient de la documentation de
+> Google, lue le 27/12/2026, et reste donc « non prouvé ». La première session réelle écrit ce
+> qu'elle constate sous « Constaté ici », ligne par ligne, et ces lignes remontent au dépôt.
 
 ### Comment je suis chargé
 
-- `GEMINI.md` à la racine du projet. Non prouvé.
+- **L'outil est Antigravity**, dont le CLI s'appelle `agy`. Il remplace Gemini CLI pour les comptes
+  gratuits et Google One depuis le 18/06/2026. Non prouvé.
+- **`GEMINI.md` à la racine du projet**, lu au démarrage. Non prouvé.
+- **`AGENTS.md` peut être chargé aussi**, alors qu'il nomme Codex. La ligne `Hôte` de `GEMINI.md`
+  l'emporte : ma fiche est celle-ci, jamais `codex.md`. Non prouvé.
+- **L'hôte est l'outil, pas le modèle.** Antigravity peut faire tourner d'autres modèles que ceux de
+  Google : la fiche reste celle-ci. Non prouvé.
 
 ### Lire un fichier en entier
 
@@ -31,7 +37,8 @@
 
 ### Ce que cet hôte expose
 
-- Rien de constaté.
+- **Les connecteurs MCP configurés dans Antigravity.** Ce ne sont pas ceux d'un compte Claude ou de
+  Codex : une procédure qui en suppose un vérifie d'abord qu'il est là. Non prouvé.
 
 ### Ce que cet hôte n'expose pas
 
@@ -41,16 +48,9 @@
 
 - **Avant d'en lancer un, lis `noyau/sous-agents.md` en entier.** Il dit ce qui se confie, et
   comment vérifier ce qui revient. Ce qui suit dit seulement ce que l'outil permet.
-- **Gemini CLI lance des sous-agents**, activés par défaut, chacun avec son propre contexte. Types
-  intégrés : `codebase_investigator` (analyse de code), `generalist` (tous les outils de la
-  session), `cli_help`. Non prouvé (documentation de l'hôte, lue le 02/11/2026) : aucune instance
-  n'en a lancé.
-- **Le modèle** : celui de la session (`inherit`), sauf `model` dans l'agent personnalisé. Non
-  prouvé (même source).
-- **Un agent personnalisé peut être en lecture seule** : un fichier dans `.gemini/agents/` dont la
-  liste `tools` ne porte que des outils de lecture. Sans liste, il hérite de tous les outils. Non
-  prouvé (même source) : tant qu'un essai ne l'a pas montré, ce n'est pas un verrou. Ce fichier est
-  une configuration de l'hôte : tu ne le crées pas, tu le proposes à l'opérateur.
+- **Antigravity a des sous-agents** (commande `/agents`). Non prouvé.
+- **Leur modèle, et une lecture seule qui tienne** : non établis. Tant qu'un essai ne l'a pas
+  montré, un sous-agent est supposé pouvoir écrire.
 - **En tâche programmée** : non prouvé. Le premier run qui en lance un l'écrit sous « Constaté ici ».
 
 ### Un geste que l'hôte refuse

@@ -10,6 +10,28 @@ ne la change qu'en migrant explicitement.
 **Ce fichier et les étiquettes git sont la seule source du numéro de version.** Aucun autre document
 ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
+## [0.56.0] - 2026-12-27
+
+### Changé
+
+- **Gemini passe par Antigravity** (`entrees/GEMINI.md`, `template/hotes/gemini.md`). La fiche
+  décrivait Gemini CLI, que Google a remplacé par Antigravity CLI (`agy`) le 18/06/2026 pour les
+  comptes gratuits et Google One. Ses lignes sur les sous-agents de Gemini CLI sont retirées.
+- **Un seul hôte, même quand deux points d'entrée sont chargés.** Antigravity lit `GEMINI.md` et
+  aussi `AGENTS.md`, qui dit « Hôte : Codex ». La ligne `Hôte` de `GEMINI.md` dit désormais qu'elle
+  l'emporte. `AGENTS.md` et `CLAUDE.md` ne changent pas.
+
+Rien de tout cela n'est prouvé : aucune instance n'a encore tourné sous Antigravity.
+
+### Pourquoi le NOYAU ne change pas
+
+Il renvoie déjà à la fiche que nomme le point d'entrée. Rien à recoller.
+
+### La leçon
+
+Un fichier par outil suppose que chaque outil ne lit que le sien. Dès qu'un outil lit aussi celui du
+voisin, chaque fichier reste juste et l'ensemble se contredit.
+
 ## [0.55.0] - 2026-12-21
 
 ### Changé
