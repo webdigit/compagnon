@@ -147,7 +147,8 @@ cran à la fois** et ne se prend jamais par accumulation automatique.
 > **Le détail est dans `noyau/delegations.md`**, lu dès qu'une ligne est `active` (NOYAU §0,
 > point 3). Une délégation range, elle ne juge pas : tout ce qui sort part tel quel dans `_archive/`.
 > Elle n'ouvre jamais un grade, une action vers l'extérieur ni une suppression ; ni un statut, hors
-> « Règles dormantes » ; ni une zone manuelle, hors les recopies du NOYAU dans `noyau-local.md`.
+> « Règles dormantes » ; ni une zone manuelle, hors les recopies du NOYAU dans `noyau-local.md` et
+> les lignes du registre remplacées ou épuisées.
 
 > Intitulés figés, lus par AIOS (FORMAT.md, section 7bis) : `Délégation | Seuil | Ce que l'agent fait seul | État | Où en est`. Une colonne ne se renomme pas.
 
@@ -234,10 +235,10 @@ La **décision** ne s'écrit jamais sans l'opérateur._
 ## Rotations
 
 > **Plafond : 24 Ko**, lu en entier à chaque session (NOYAU §5, « La lecture de run et son budget »).
-> À la rotation, ne sortent que les lignes du registre qu'une décision plus récente sur la même
-> capacité et la même compétence a remplacées, et tout historique tenu hors du registre. Jamais une
-> ligne `en attente` ou `sans issue`, jamais le catalogue, la grille ou les grades. La rotation
-> touche une zone manuelle : l'opérateur valide la liste, ligne par ligne.
+> À la rotation, ne sortent que les lignes du registre remplacées ou épuisées, aux conditions de
+> `noyau/delegations.md` (« Tri de volume »), et tout historique tenu hors du registre. Jamais une
+> ligne `en attente` ou `sans issue`, jamais le catalogue, la grille ou les grades. Délégation
+> `retirée` : l'opérateur valide la liste, ligne par ligne.
 >
 > Une ligne par rotation : `<jj/mm/aaaa> : <ce qui est sorti> → <chemin du fichier de rotation>`
 > (NOYAU §5, « La lecture de run et son budget »). Un renvoi vers une entrée sortie reste valable
