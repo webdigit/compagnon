@@ -147,6 +147,43 @@ changé, il n'a pas migré, il a réécrit.
 
 ---
 
+## 0.56.0 → 0.57.0
+
+### Ce qui change
+
+Un fichier facultatif ajouté, aucun retrait.
+
+- **`modele.md`** : le modèle à utiliser sous chaque IA, `automatique` par défaut. AIOS le lit et
+  l'écrit. Sans ce fichier, tout est automatique, comme avant.
+- **`README.md`** de l'instance : une ligne `modele.md` dans la couche HÔTE.
+- **Le NOYAU ne change pas** : rien à recoller.
+
+### Ce que l'agent fait seul
+
+**Archiver d'abord** (`noyau/migration.md`, point 4bis) : `README.md` et `VERSION.md`.
+
+- **`modele.md`** : absent, le copier tel quel depuis le gabarit. **Déjà présent, ne pas y toucher** :
+  l'opérateur a choisi un modèle dans AIOS avant cette migration.
+- **`README.md`** : ajouter la ligne `modele.md` sous celle des fiches `hotes/`.
+- **`VERSION.md`** : version courante 0.57.0, **Alignée sur**, ligne d'historique.
+
+### Ce que l'opérateur doit faire lui-même
+
+Rien.
+
+### Comment vérifier
+
+**Le texte** : `modele.md` porte une seule ligne `Claude : `, une seule `Codex : `, une seule
+`Gemini : `, et finit par `[fin de modele.md]`. `VERSION.md` porte 0.57.0.
+
+**La suite** : dans AIOS, la Carte montre « Son modèle : automatique » pour cet agent.
+
+### Ce que cette migration ne fait pas
+
+Elle ne choisit aucun modèle, et n'en propose aucun.
+
+---
+
 ## 0.55.0 → 0.56.0
 
 ### Ce qui change

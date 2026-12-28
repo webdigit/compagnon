@@ -9,8 +9,8 @@
 > l'identique. Ce contrat n'existe donc pas pour contraindre la mémoire, il existe pour que
 > l'accessoire ne devienne jamais une raison de ne pas faire évoluer le gabarit.
 
-Version du contrat : **8**, introduite avec compagnon 0.54.0 (les champs à forme fixe, sections 5bis et 7bis). Les versions 1 (0.13.0), 2 (0.14.0),
-3 (0.15.0), 4 (0.17.0), 5 (0.19.0), 6 (0.28.1) et 7 (0.38.0) restent lues sans erreur : tout ce que les suivantes ajoutent est facultatif, et un fichier qui ne
+Version du contrat : **9**, introduite avec compagnon 0.57.0 (`modele.md`, section 5ter). La version 8 (0.54.0) a apporté les champs à forme fixe (sections 5bis et 7bis). Les versions 1 (0.13.0), 2 (0.14.0),
+3 (0.15.0), 4 (0.17.0), 5 (0.19.0), 6 (0.28.1), 7 (0.38.0) et 8 restent lues sans erreur : tout ce que les suivantes ajoutent est facultatif, et un fichier qui ne
 le porte pas s'affiche comme avant.
 
 ---
@@ -66,6 +66,7 @@ personne n'y voie une panne.
 | `hotes/*.md` | **non** | outils et chemins du poste ; rien que l'écran affiche (0.24.0) |
 | `examples.md` | **non** | non affiché |
 | `repliques.md` | **non** | décoratif ; AIOS le lit directement pour la bulle du salon (0.52.0) |
+| `modele.md` | **non** | réglage de lancement ; AIOS le lit et l'écrit directement (0.57.0) |
 | `bonnes-pratiques.md` | **non** | chez le pilote seul ; AIOS le lit directement pour la salle de réunion du Plateau (0.53.0) |
 | `reunion/**` | **non** | propositions et résumés de la réunion d'équipe ; AIOS lit le résumé (0.53.0) |
 | `_archive/**` (dont les fichiers de rotation, 0.27.0) | **non** | l'écran montre ce que l'agent lit à chaque session, pas l'historique |
@@ -150,6 +151,25 @@ AIOS hors de sa forme fixe ») tout écart à cette section, à la section 7bis 
 figés de la section 6 : une clé absente ou renommée, un grade hors vocabulaire, une date mal
 formée, un tableau resté à la place des lignes. Une dérive se voit au prochain passage, pas le jour
 où une décision disparaît de l'écran.
+
+## 5ter. Le modèle de l'agent (contrat 9)
+
+`modele.md`, **facultatif**, porte une ligne `Clé : valeur` par IA, à la forme fixe de la section
+5bis : `Claude`, `Codex`, `Gemini`. La valeur est `automatique`, ou le nom d'un modèle tel que cette
+IA l'accepte au lancement : 80 caractères au plus, lettres, chiffres et `. _ : @ / [ ] -`, le premier
+étant une lettre ou un chiffre. Aucun espace, aucune autre ponctuation.
+
+**Tout ce qui n'est pas lisible vaut `automatique`** : fichier absent, clé absente, clé répétée,
+valeur hors de cette forme. Le nom d'un modèle n'est jamais passé à un programme sans ce contrôle.
+
+**Le retour en automatique.** Quand une IA refuse le modèle, AIOS remet sa ligne à `automatique` et
+pose, ou remplace, une seule ligne de trace, dont les trois clés sont figées :
+`Remis en automatique : <IA> · Modèle : <nom refusé> · Le : <jj/mm/aaaa>`. Le choix suivant pour
+cette IA retire la trace.
+
+C'est, avec les reçus de `decisions-operateur-aios/`, le seul fichier de `ai-memory/` qu'AIOS écrit.
+Il ne touche qu'à ces lignes : le reste du texte est rendu tel quel. Le gabarit ne nomme aucun modèle,
+parce que leur liste change plus vite que lui.
 
 ## 6. Les vocabulaires figés
 

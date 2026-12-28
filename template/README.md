@@ -116,6 +116,7 @@ Règle d'or anti-silo (compagnon P7) : chaque chose a **un seul** propriétaire.
 | Fichier | Rôle | Écriture |
 |---|---|---|
 | `hotes/claude.md`, `hotes/codex.md`, `hotes/gemini.md` | Ce que chaque outil où l'agent peut tourner sait faire et ne sait pas faire : chargement, lecture complète, écriture, ce qui lui manque. Chaque ligne a son statut (prouvé, constaté une fois, non prouvé) | « Du gabarit » : **vient du dépôt**, remplacée en migrant · « Constaté ici » : auto (agent) · lue d'office, **la fiche de son hôte seulement** |
+| `modele.md` | Le modèle à utiliser sous chaque IA, `automatique` par défaut. AIOS le lit en ouvrant une session ; l'agent n'a pas à le lire | **Opérateur**, par AIOS · l'agent sous sa dictée seulement · **facultatif** |
 
 > Une fiche dit ce que l'hôte **est** ; `procedures.md` dit comment faire une **tâche**. Une fiche
 > ne porte aucun jugement, et ne desserre jamais le NOYAU : quand proposer, quand exécuter et ce qui
