@@ -151,25 +151,38 @@ changé, il n'a pas migré, il a réécrit.
 
 ### Ce qui change
 
-Ce qui peut sortir de deux fichiers au-dessus de leur plafond. Aucun retrait.
+Ce qui peut sortir de deux fichiers au-dessus de leur plafond, et la place des explications de
+`capabilities.md`. Aucune règle retirée.
 
 - **`noyau/delegations.md`**, « Tri de volume » : au registre de `capabilities.md`, sortent sans
   validation ligne par ligne les lignes remplacées et les accords **épuisés** (cas unique, exécuté et
   vérifié ou sans objet), à des conditions écrites. Dans `VERSION.md`, l'historique peut descendre
   sous cinq lignes.
-- **`capabilities.md`** : le bandeau de « Rotations » et celui de « Délégations » le disent.
-- **`VERSION.md`** : la phrase de rotation le dit.
+- **`noyau/capacites.md`**, nouveau module : comment se compte un grade et se tient le registre.
+  C'est le texte qui était dans `capabilities.md`, repris tel quel.
+- **`capabilities.md`** : ses bandeaux sont raccourcis, renvoient au module, et disent ce qui sort à
+  la rotation. Environ 5 Ko de moins à lire à chaque session.
+- **`README.md`** de l'instance : la ligne `noyau/` nomme le module.
+- **`VERSION.md`** : la phrase de rotation dit ce qui peut sortir.
 - **Le NOYAU ne change pas** : rien à recoller.
 
 ### Ce que l'agent fait seul
 
-**Archiver d'abord** (`noyau/migration.md`, point 4bis) : `noyau/delegations.md`, `capabilities.md`
-et `VERSION.md`.
+**Archiver d'abord** (`noyau/migration.md`, point 4bis) : `noyau/delegations.md`, `capabilities.md`,
+`README.md` et `VERSION.md`.
 
 - **`noyau/delegations.md`** : le remplacer en entier par celui de cette étiquette.
-- **`capabilities.md`** : remplacer le premier paragraphe du bandeau de « Rotations », et la dernière
-  phrase du second paragraphe du bandeau de « Délégations » (« Elle n'ouvre jamais un grade… »), par
-  ceux du gabarit. Ni les lignes des tableaux, ni l'`État` d'une délégation, ni le registre.
+- **`noyau/capacites.md`** : le créer, identique à celui de cette étiquette. **Avant** de toucher à
+  `capabilities.md`.
+- **`capabilities.md`** : remplacer par ceux du gabarit les textes placés **hors des tableaux**, et eux
+  seuls : bandeaux de gouvernance, de « Grades par compétence », du niveau 2 et du niveau 3, de « Délégations », du
+  registre et de « Rotations » ; phrases autour de la grille ; note sous « Grades actuels » ; note
+  sous le registre. **Aucune ligne de tableau ne change** : grille, catalogue, délégations, registre,
+  ni les lignes `Compétence : …`, ni les interdits, ni les rotations déjà inscrites.
+  **Un texte que l'opérateur a écrit ou modifié reste mot pour mot** : comparer chaque bandeau à celui
+  du gabarit 0.57.0 avant de le remplacer. Il diffère (hors nom de l'opérateur) : garder ce qui est
+  propre à l'instance, à sa place, et le lister dans le rapport.
+- **`README.md`** : remplacer la ligne `noyau/` par celle du gabarit.
 - **`VERSION.md`** : remplacer le bandeau « Plafond » par celui du gabarit ; version courante 0.58.0,
   **Alignée sur**, ligne d'historique.
 - **Un écart assumé ou un point chaud qui attendait cette règle** : le relire à la session suivante,
@@ -183,7 +196,9 @@ vaut alors pour tous les fichiers.
 ### Comment vérifier
 
 **Le texte** : `noyau/delegations.md` porte « Un accord épuisé » et finit par
-`[fin de delegations.md]`. Le bandeau de « Rotations » de `capabilities.md` porte « remplacées ou
+`[fin de delegations.md]`. `noyau/capacites.md` finit par `[fin de capacites.md]`, et `capabilities.md`
+le nomme en tête. Toutes les lignes de tableau de l'ancien `capabilities.md` se retrouvent à
+l'identique dans le nouveau. Le bandeau de « Rotations » de `capabilities.md` porte « remplacées ou
 épuisées ». `VERSION.md` porte 0.58.0.
 
 **La suite** : à la session suivante, un `capabilities.md` au-dessus de son plafond perd ses accords
@@ -194,8 +209,8 @@ de lignes sont sorties. Le fichier de rotation les porte à l'identique, avec
 ### Ce que cette migration ne fait pas
 
 Elle ne sort aucune ligne elle-même, n'ouvre et ne ferme aucune capacité, et ne remet pas à `active`
-une délégation que l'opérateur a retirée. Elle ne ramène pas sous son plafond un `capabilities.md`
-dont toutes les lignes sont en vigueur.
+une délégation que l'opérateur a retirée.
+Elle ne touche ni aux conditions, ni aux chiffres de la grille.
 
 ---
 
