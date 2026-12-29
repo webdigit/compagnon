@@ -10,6 +10,33 @@ ne la change qu'en migrant explicitement.
 **Ce fichier et les étiquettes git sont la seule source du numéro de version.** Aucun autre document
 ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
+## [0.59.0] - 2026-12-29
+
+### Changé
+
+- **L'agent peut confier plus qu'une lecture** (`noyau/sous-agents.md`, « Le travail confié » ;
+  fiches `hotes/`, section « Les sous-agents »). De lui-même, quand c'est utile, il confie à un
+  sous-agent un morceau délimité de sa tâche : lire, chercher dans des sources publiques, préparer un
+  premier jet, un comparatif ou un calcul, relire à froid. Trois conditions : le morceau est
+  délimité, il se fait sans la mémoire de l'agent, et il coûte plus à faire qu'à vérifier.
+- **Ce qui ne bouge pas** : un sous-agent n'écrit nulle part, n'envoie rien, ne décide rien, ne parle
+  à personne et ne reçoit pas la mémoire. L'agent vérifie, reprend et répond du résultat.
+- **La fiche d'hôte pose la question** au début d'une tâche longue. Elle disait comment confier,
+  jamais d'y penser.
+
+Non prouvé : aucune instance n'a encore confié autre chose qu'une lecture. Sous Codex et Antigravity,
+aucune n'a lancé de sous-agent.
+
+### Pourquoi le NOYAU ne change pas
+
+Le module et la fiche d'hôte suffisent : la fiche est lue à chaque session, le module sur son
+déclencheur (R9). Rien à recoller.
+
+### La leçon
+
+Ce qui protège n'est pas la nature du travail confié, c'est qui écrit, qui décide et qui vérifie.
+Tant que ces trois-là restent à l'agent, un premier jet ne risque pas plus qu'une liste.
+
 ## [0.58.0] - 2026-12-28
 
 ### Changé

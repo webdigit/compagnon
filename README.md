@@ -247,16 +247,19 @@ recommendation, it records a dated receipt and passes your agreement on in the a
 
 AIOS is optional: an instance works exactly the same without it.
 
-### Handing off heavy reading: sub-agents
+### Handing off part of the work: sub-agents
 
-On a tool that offers them, the agent can hand a long, mechanical reading job to a **sub-agent**,
-often on a cheaper model: sorting hundreds of messages by sender, condensing a long file, extracting
-a fact from a series of documents.
+On a tool that offers them, the agent can decide by itself to hand part of its task to a
+**sub-agent**, often on a cheaper model: sorting hundreds of messages, searching public sources,
+preparing a first draft or a comparison, proofreading a text with fresh eyes.
 
-- **Never a write, never a judgement, never its memory.** The sub-agent reads and reports, each fact
-  with its source. The agent checks what comes back before using it: it is a lead, not a fact.
+- **Only when it helps**: the part is well defined, can be done without the agent's memory, and
+  costs more to do than to check. Otherwise the agent does it itself.
+- **Never a write, never a message sent, never a decision, never its memory.** The sub-agent returns
+  text. The agent checks it, reworks it and answers for it as its own work.
 - **Nothing to install**: each tool's sheet says whether it offers them and which ones. This is not
-  an autonomy: no grade, no line in the register. You close it with a word if you do not want it.
+  an autonomy: no grade, no line in the register. You close it with a word if you do not want it, or
+  limit it to reading.
 
 ---
 

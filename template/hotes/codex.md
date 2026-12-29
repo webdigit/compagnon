@@ -66,8 +66,12 @@
 
 ### Les sous-agents
 
-- **Avant d'en lancer un, lis `noyau/sous-agents.md` en entier.** Il dit ce qui se confie, et
-  comment vérifier ce qui revient. Ce qui suit dit seulement ce que l'outil permet.
+- **En abordant une tâche longue, demande-toi si un morceau se confie** : une lecture lourde, une
+  recherche, un premier jet, une relecture à froid. Si c'est utile et bien délimité, confie-le de
+  toi-même, sans le demander.
+- **Avant d'en lancer un, lis `noyau/sous-agents.md` en entier.** Il dit ce qui se confie, ce qui ne
+  se confie jamais, et comment vérifier ce qui revient. Ce qui suit dit seulement ce que l'outil
+  permet.
 - **Codex lance des sous-agents** dans l'application de bureau, la CLI et l'extension d'IDE, quand
   on le lui demande ou quand ses instructions le prévoient. Types intégrés : `default`, `worker`,
   `explorer`. Non prouvé (documentation de l'hôte, lue le 02/11/2026) : aucune instance n'en a

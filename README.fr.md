@@ -240,18 +240,19 @@ de l'agent.
 
 AIOS est facultatif : une instance fonctionne à l'identique sans lui.
 
-### Confier les lectures lourdes : les sous-agents
+### Confier un morceau de travail : les sous-agents
 
-Sur un outil qui en offre, l'agent peut confier une lecture longue et mécanique à un
-**sous-agent**, souvent sur un modèle moins coûteux : ventiler des centaines de messages par
-expéditeur, condenser un long fichier, extraire un fait d'une série de documents.
+Sur un outil qui en offre, l'agent peut confier de lui-même un morceau de sa tâche à un
+**sous-agent**, souvent sur un modèle moins coûteux : ventiler des centaines de messages, chercher
+dans des sources publiques, préparer un premier jet ou un comparatif, relire un texte à froid.
 
-- **Jamais une écriture, jamais un jugement, jamais sa mémoire.** Le sous-agent lit et rapporte,
-  chaque fait avec sa source. L'agent vérifie ce qui revient avant de s'en servir : c'est une piste,
-  pas un fait.
+- **Seulement si c'est utile** : le morceau est délimité, se fait sans la mémoire de l'agent, et
+  coûte plus à faire qu'à vérifier. Sinon, l'agent le fait lui-même.
+- **Jamais une écriture, jamais un envoi, jamais une décision, jamais sa mémoire.** Le sous-agent
+  rend un texte. L'agent le vérifie, le reprend et en répond comme de son propre travail.
 - **Rien à installer** : la fiche de chaque outil dit s'il en offre et lesquels. Ce n'est pas une
   autonomie : aucun grade, aucune ligne au registre. Vous la fermez d'un mot si vous n'en voulez
-  pas.
+  pas, ou la limitez à la lecture.
 
 ---
 
