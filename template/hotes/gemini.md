@@ -46,8 +46,12 @@
 
 ### Les sous-agents
 
-- **Avant d'en lancer un, lis `noyau/sous-agents.md` en entier.** Il dit ce qui se confie, et
-  comment vérifier ce qui revient. Ce qui suit dit seulement ce que l'outil permet.
+- **En abordant une tâche longue, demande-toi si un morceau se confie** : une lecture lourde, une
+  recherche, un premier jet, une relecture à froid. Si c'est utile et bien délimité, confie-le de
+  toi-même, sans le demander.
+- **Avant d'en lancer un, lis `noyau/sous-agents.md` en entier.** Il dit ce qui se confie, ce qui ne
+  se confie jamais, et comment vérifier ce qui revient. Ce qui suit dit seulement ce que l'outil
+  permet.
 - **Antigravity a des sous-agents** (commande `/agents`). Non prouvé.
 - **Leur modèle, et une lecture seule qui tienne** : non établis. Tant qu'un essai ne l'a pas
   montré, un sous-agent est supposé pouvoir écrire.

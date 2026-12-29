@@ -147,6 +147,56 @@ changé, il n'a pas migré, il a réécrit.
 
 ---
 
+## 0.58.0 → 0.59.0
+
+### Ce qui change
+
+Un module élargi, aucun fichier ajouté ni retiré.
+
+- **`noyau/sous-agents.md`** : « La lecture confiée » devient « Le travail confié ». L'agent peut
+  confier de lui-même un morceau délimité de sa tâche (lire, chercher, préparer un premier jet,
+  relire à froid). Écrire, envoyer et décider restent interdits au sous-agent.
+- **Fiches d'hôte** (claude, codex, gemini), section « Les sous-agents » : une ligne demande d'y
+  penser au début d'une tâche longue. Celle de Claude dit quel type et quel modèle prendre.
+- **`README.md`** de l'instance : la ligne `noyau/` dit « travail confié ».
+- **Le NOYAU ne change pas** : rien à recoller.
+
+### Ce que l'agent fait seul
+
+**Archiver d'abord** (`noyau/migration.md`, point 4bis) : `noyau/sous-agents.md`, la fiche d'hôte,
+`README.md` et `VERSION.md`.
+
+- **`noyau/sous-agents.md`** : le remplacer en entier par celui de cette étiquette.
+- **Fiche d'hôte** (chaque fiche présente dans `hotes/`) : remplacer la partie « Du gabarit » par
+  celle de cette étiquette, sans toucher à « Constaté ici ».
+- **`README.md`** : remplacer la ligne `noyau/` par celle du gabarit.
+- **`VERSION.md`** : version courante 0.59.0, **Alignée sur**, ligne d'historique.
+
+**Une règle de l'opérateur sur les sous-agents reste, et prime si elle est plus stricte**, qu'elle
+soit dans `noyau-local.md` ou dans `learned-rules.md`. S'il a fermé la lecture confiée, tout le
+travail confié est fermé. S'il l'a limitée à la lecture, elle le reste.
+
+### Ce que l'opérateur doit faire lui-même
+
+Rien. Celui qui veut garder l'ancienne limite le dit une fois à l'agent : « les sous-agents,
+seulement pour lire ».
+
+### Comment vérifier
+
+**Le texte** : `noyau/sous-agents.md` porte « ## Le travail confié » et finit par
+`[fin de sous-agents.md]`. La fiche d'hôte porte « En abordant une tâche longue », et sa partie
+« Constaté ici » est identique à celle d'avant. `VERSION.md` porte 0.59.0.
+
+**La suite** : à la première tâche longue, l'agent confie un morceau s'il y gagne, après avoir lu le
+module. Si le résultat fonde ce qu'il présente, une ligne le dit, avec ce qu'il a vérifié.
+
+### Ce que cette migration ne fait pas
+
+Elle ne lance aucun sous-agent, n'ouvre aucune capacité et n'écrit rien au registre de
+`capabilities.md`.
+
+---
+
 ## 0.57.0 → 0.58.0
 
 ### Ce qui change
