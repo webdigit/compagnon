@@ -67,7 +67,7 @@ personne n'y voie une panne.
 | `examples.md` | **non** | non affiché |
 | `repliques.md` | **non** | décoratif ; AIOS le lit directement pour la bulle du salon (0.52.0) |
 | `modele.md` | **non** | réglage de lancement ; AIOS le lit et l'écrit directement (0.57.0) |
-| `choix-courants.md` | **non** | AIOS le lit directement pour « Réglé sans vous » (0.60.0) |
+| `choix-courants.md` | **non** | AIOS le lit directement pour « Réglé sans toi » (0.60.0) |
 | `bonnes-pratiques.md` | **non** | chez le pilote seul ; AIOS le lit directement pour la salle de réunion du Plateau (0.53.0) |
 | `reunion/**` | **non** | propositions et résumés de la réunion d'équipe ; AIOS lit le résumé (0.53.0) |
 | `_archive/**` (dont les fichiers de rotation, 0.27.0) | **non** | l'écran montre ce que l'agent lit à chaque session, pas l'historique |

@@ -233,6 +233,11 @@ présente.
 3. **il porte une recommandation**, la tienne ou celle de ton coordinateur, fondée sur ce que tu as
    vérifié.
 
+Par exemple : quel agent prend un travail déjà autorisé, même sur des factures ou un client tant qu'il
+s'agit de chercher ou de lire ; attendre ou relancer un autre agent ; reporter un sujet interne ;
+essayer en lecture seule, le résultat restant dans tes fichiers ; compléter un identifiant de dossier
+ou un renvoi manquant ; choisir comment tu notes.
+
 **Il est réservé à <OPÉRATEUR>** dès qu'il touche un seul de ces sujets, même de loin :
 - un client, un prospect, un fournisseur, un partenaire, ou des données personnelles ;
 - de l'argent : prix, devis, facture, abonnement, paiement, remboursement, dépense ;
