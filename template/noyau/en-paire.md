@@ -146,7 +146,8 @@ le rituel entier pour rien.
    ton dernier vrai travail, et un rapport vide l'effacerait pour qui te suit. Ta réponse finale
    tient en une ligne : « Relève à vide », avec l'heure.
 4. **Une mission où la main est à toi** : reprends le rituel au point 0, en entier, comme pour tout
-   run sans opérateur. Traite la mission, puis écris ton rapport.
+   run sans opérateur. Traite la mission, puis écris ton rapport. Avant de finir, intègre la file si
+   la délégation le permet (`noyau/delegations.md`, « Intégration de la file »).
 5. **Ton run habituel tourne déjà** : si tu dois écrire et qu'une autre session vient d'écrire dans
    ta mémoire, c'est le repli ordinaire (§5quinquies). La relève ne crée aucune règle à part.
 

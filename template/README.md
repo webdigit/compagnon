@@ -70,6 +70,7 @@ Règle d'or anti-silo (compagnon P7) : chaque chose a **un seul** propriétaire.
 |---|---|---|
 | `report.md` | La **seule sortie publique** : ce que le travail donne, pour l'opérateur pressé ou un agent coordinateur | Auto (agent) · **facultatif** |
 | `repliques.md` | Six à huit petites phrases drôles, affichées par AIOS dans la bulle de l'agent au salon du Plateau. Décoratif, renouvelé tous les quatorze jours | Auto (agent) · **décoratif** |
+| `choix-courants.md` | Les choix internes et réversibles que l'agent a réglés seul, avec de quoi revenir en arrière. Affiché par AIOS, sous « Réglé sans vous » | Auto (agent) · **facultatif** |
 
 > `report.md` n'est pas une mémoire et n'est pas un journal : il ne porte que le dernier rapport, il
 > est daté, il périme, et il pointe vers les systèmes qui portent la donnée au lieu de la recopier.

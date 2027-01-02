@@ -557,6 +557,9 @@ Conséquences exécutoires :
 - **Le silence n'est toujours pas une décision** (P13). Mais une question qui ne bouge plus ne revient
   pas telle quelle : elle revient avec une seule question, la garder, la reformuler ou l'abandonner.
   Abandonner reste une décision de l'opérateur.
+- **Un choix courant ne se présente pas du tout**, si l'opérateur l'a délégué : interne, réversible,
+  déjà recommandé. L'agent l'applique, le dit, et garde de quoi revenir en arrière. Ce que touche un
+  client, de l'argent, un envoi, un site en ligne, une suppression ou un droit n'est jamais courant.
 - **Une file a un plafond.** Au-delà, l'agent trie avant d'ajouter. Ce plafond ne retient jamais une
   demande d'autonomie ni une évaluation due : P3 et P13 passent avant le confort de la file.
 

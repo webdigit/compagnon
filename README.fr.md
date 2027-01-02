@@ -119,6 +119,9 @@ réel avant que le système commence à valoir quelque chose.
   `capabilities.md` : l'agent le fait seul au démarrage et vous le dit à l'ouverture. La
   maintenance de base (intégrer ses dépôts, archiver ce qui dépasse, ranger les doublons de
   synchronisation) se fait ainsi sans vous, même la nuit ; rien ne se supprime, tout s'archive.
+  Les choix courants, internes, réversibles et déjà recommandés, se règlent de la même façon et
+  s'inscrivent dans `choix-courants.md` avec de quoi revenir en arrière : un mot de vous les défait.
+  Clients, argent, envois, sites en ligne, suppressions, droits et grades restent toujours à vous.
   Écrivez `retirée` sur une ligne pour reprendre la main. Avec une équipe, vous pouvez aussi
   laisser le pilote trancher ce qui reste de la maintenance de chaque agent, et le mettre à jour
   du gabarit : un clic dans AIOS. Une migration archive d'abord ce qu'elle remplace et se défait.

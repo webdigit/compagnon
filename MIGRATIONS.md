@@ -147,6 +147,70 @@ changé, il n'a pas migré, il a réécrit.
 
 ---
 
+## 0.59.0 → 0.60.0
+
+### Ce qui change
+
+Une délégation ajoutée, une autre précisée, un fichier facultatif. Aucune règle retirée.
+
+- **« Choix courants »**, nouvelle ligne de « Délégations » (`capabilities.md`), décrite dans
+  `noyau/delegations.md`. Un choix interne, réversible et recommandé est appliqué par l'agent, puis
+  dit, au lieu d'attendre l'opérateur. Clients, argent, engagements, envois, sites en ligne,
+  suppressions, droits et grades lui restent, et tout doute aussi.
+- **`choix-courants.md`**, nouveau fichier facultatif : ce qui a été réglé ainsi, avec de quoi
+  revenir en arrière.
+- **« Intégration de la file »** : une session ouverte pour une seule mission (relève de paire,
+  tâche, demande d'AIOS) intègre aussi la file avant de se fermer. Une session qu'AIOS ouvre pour la
+  file seule ne crée aucun dépôt.
+- **`noyau/maintenance-pilote.md`** : le pilote tranche le choix courant qu'un membre ne peut pas
+  trancher seul.
+- **`noyau/en-paire.md`**, « La relève légère », point 4 : le rappel de la file.
+- **`README.md`** de l'instance : une ligne dans la couche INTERFACE.
+- **Le NOYAU ne change pas** : rien à recoller.
+
+### Ce que l'agent fait seul
+
+**Archiver d'abord** (`noyau/migration.md`, point 4bis) : chaque fichier ci-dessous.
+
+- **`noyau/delegations.md`**, **`noyau/maintenance-pilote.md`**, **`noyau/en-paire.md`** : les
+  remplacer en entier par ceux de cette étiquette.
+- **`capabilities.md`**, section « Délégations », et rien d'autre de la zone manuelle :
+  - ajouter la ligne « Choix courants » telle que le gabarit la donne, en dernier, à `active`, avec
+    `Où en est` vide ;
+  - remplacer le bandeau de la section par celui du gabarit ;
+  - **ne toucher à aucune autre ligne.** Une délégation `retirée` par l'opérateur reste `retirée`,
+    « Intégration de la file » comprise.
+- **`choix-courants.md`** : le créer d'après le gabarit, avec son tableau vide, sans la ligne
+  d'exemple.
+- **`README.md`** : la ligne `choix-courants.md`.
+- **`VERSION.md`** : version courante 0.60.0, **Alignée sur**, ligne d'historique.
+
+Le premier tri des points déjà ouverts se fait au démarrage suivant, pas pendant la migration.
+
+### Ce que l'opérateur doit faire lui-même
+
+Rien pour en bénéficier. Celui qui veut garder chaque choix écrit `retirée` sur la ligne « Choix
+courants », ou le dit à l'agent. Celui qui avait retiré « Intégration de la file » la remet de la même
+façon s'il veut que la file se vide seule.
+
+### Comment vérifier
+
+**Le texte** : `noyau/delegations.md` porte « ## Choix courants » et finit par
+`[fin de delegations.md]`. `capabilities.md` porte la ligne « Choix courants », et chaque autre ligne
+de « Délégations » est identique à celle d'avant. `choix-courants.md` finit par
+`[fin de choix-courants.md]`. `VERSION.md` porte 0.60.0.
+
+**La suite** : au démarrage suivant, l'agent relit ses points ouverts, règle ceux qui sont courants,
+en donne la liste à l'ouverture, et ne laisse dans « En attente d'une décision » que ce qui touche un
+sujet réservé ou ce qu'il n'a pas pu trancher.
+
+### Ce que cette migration ne fait pas
+
+Elle n'ouvre aucune capacité, ne change aucun grade ni la grille, ne remet en route aucune délégation
+retirée, et ne règle aucun point ouvert.
+
+---
+
 ## 0.58.0 → 0.59.0
 
 ### Ce qui change
