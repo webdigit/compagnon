@@ -123,7 +123,10 @@ the system starts to be worth something.
   grown too heavy. They are active by default, under "Délégations" in `capabilities.md`: the agent
   does them on its own at startup and tells you when you open. Basic maintenance (integrating its
   drop-offs, archiving what is over the limit, tidying sync duplicates) happens this way without
-  you, even at night; nothing is deleted, everything is archived. Write `retirée` (withdrawn) on a
+  you, even at night; nothing is deleted, everything is archived. Everyday choices, internal,
+  reversible and already carrying a recommendation, are settled the same way and listed in
+  `choix-courants.md` with the way back: one word from you undoes them. Clients, money, messages,
+  live websites, deletions, rights and grades always stay with you. Write `retirée` (withdrawn) on a
   line to take back control. With a team, you can also let the pilot settle the rest of each
   agent's maintenance, and update them from the template: one click in AIOS. A migration first
   archives what it replaces, and can be undone.

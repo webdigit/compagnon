@@ -56,7 +56,9 @@ point 3, chacun avec sa **Recommandation**. Ce sont :
 - les questions de consolidation sur une règle `hypothèse`, `provisoire` ou `en-consolidation` ;
 - un doublon de synchronisation dont les deux versions diffèrent, avec ce qui diffère, ligne par
   ligne ;
-- une délégation suspendue (`noyau/delegations.md`), avec ce que la file ou le volume est devenu.
+- une délégation suspendue (`noyau/delegations.md`), avec ce que la file ou le volume est devenu ;
+- un **choix courant** que tu ne peux pas trancher seul (`noyau/delegations.md`, « Choix courants ») :
+  les options, ce qui les départage, et pourquoi rien de réservé n'y est en jeu.
 Tout le reste suit le chemin ordinaire.
 
 ## Ce que le pilote décide
@@ -74,13 +76,17 @@ mission `C` qui commence par **Consigne de maintenance** :
    fusionner, la généraliser ni la réécrire.
 4. **La relance** : demander au membre d'intégrer sa file, de trier ou de préparer sa découpe à son
    prochain passage.
+5. **Le choix courant** qu'un membre ne peut pas trancher seul. Refais d'abord le tri de
+   `noyau/delegations.md`, « Choix courants » : un sujet réservé, ou un doute, et le point va à
+   <OPÉRATEUR>. Sinon, choisis, et dis comment revenir en arrière. Le membre l'inscrit dans son
+   `choix-courants.md`. Ta ligne « Choix courants » doit être `active`, et la sienne aussi.
 
 ## Ce qu'il ne décide jamais
 
 Un grade ; une capacité ; le statut d'une règle `actif` ou d'une erreur ; une fusion, une
 généralisation, une réécriture de règle ; une zone manuelle (`noyau-local.md`, `principles.md`,
 `paire.md`, `equipe.md`, les objectifs, le registre hors ce module) ; une action vers l'extérieur ;
-une suppression. **Ni sa propre maintenance** : ce qui touche le pilote reste à ses délégations et à
+une suppression ; tout autre sujet réservé de « Choix courants ». **Ni sa propre maintenance** : ce qui touche le pilote reste à ses délégations et à
 <OPÉRATEUR>. Une consigne qui mêle le permis et le réservé : le membre exécute le permis et renvoie
 le reste au pilote, qui le porte à <OPÉRATEUR>.
 

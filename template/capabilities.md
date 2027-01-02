@@ -104,8 +104,8 @@ Le niveau 3 se demande à partir de medior, le niveau 4 à partir de senior, un 
 > l'agent n'écrit que `Où en est`, ou en migrant, ou sous la dictée explicite de <OPÉRATEUR>.
 > Détail, lu dès qu'une ligne est `active` : `noyau/delegations.md`. Tout part tel quel dans
 > `_archive/`. Jamais un grade, une action vers l'extérieur ni une suppression ; ni un statut, hors
-> « Règles dormantes » ; ni une zone manuelle, hors les recopies du NOYAU dans `noyau-local.md` et les
-> lignes du registre remplacées ou épuisées.
+> « Règles dormantes » ; ni une zone manuelle, hors les recopies du NOYAU dans `noyau-local.md`, les
+> lignes du registre remplacées ou épuisées, et un identifiant absent de `equipe.md` ou `paire.md`.
 
 > Intitulés figés, lus par AIOS (FORMAT.md, section 7bis) : `Délégation | Seuil | Ce que l'agent fait seul | État | Où en est`. Une colonne ne se renomme pas.
 
@@ -117,6 +117,7 @@ Le niveau 3 se demande à partir de medior, le niveau 4 à partir de senior, un 
 | Tri de volume | Un fichier de mémoire à +0 % de son plafond | Sort aussi ce qui sort sur accord, le plus ancien d'abord, jusqu'à repasser sous le plafond, au lieu de proposer la séance de volume. Même la nuit | active | |
 | Découpe préparée | `noyau-local.md`, la fiche d'hôte, `principles.md`, `equipe.md` ou `paire.md` à +0 % de son plafond | Archive ce qui recopie le NOYAU mot pour mot. Prépare le reste en un point chaud `décision` | active | |
 | Intégration | 5 dépôts consécutifs intégrés sans correction, les autres conditions de « Remplacement sans opérateur » remplies | Ouvre cette capacité et l'inscrit au registre. La referme seul à la première correction d'un dépôt intégré | active | |
+| Choix courants | 1 choix interne, réversible et recommandé | Applique la recommandation, l'inscrit dans `choix-courants.md` et le dit. Clients, argent, envois, sites en ligne, suppressions, droits et grades restent à l'opérateur. Annulé d'un mot | active | |
 
 ---
 

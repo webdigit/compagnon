@@ -9,8 +9,8 @@
 > l'identique. Ce contrat n'existe donc pas pour contraindre la mémoire, il existe pour que
 > l'accessoire ne devienne jamais une raison de ne pas faire évoluer le gabarit.
 
-Version du contrat : **9**, introduite avec compagnon 0.57.0 (`modele.md`, section 5ter). La version 8 (0.54.0) a apporté les champs à forme fixe (sections 5bis et 7bis). Les versions 1 (0.13.0), 2 (0.14.0),
-3 (0.15.0), 4 (0.17.0), 5 (0.19.0), 6 (0.28.1), 7 (0.38.0) et 8 restent lues sans erreur : tout ce que les suivantes ajoutent est facultatif, et un fichier qui ne
+Version du contrat : **10**, introduite avec compagnon 0.60.0 (`choix-courants.md`, section 7ter). La version 9 (0.57.0) a apporté `modele.md` (section 5ter). La version 8 (0.54.0) a apporté les champs à forme fixe (sections 5bis et 7bis). Les versions 1 (0.13.0), 2 (0.14.0),
+3 (0.15.0), 4 (0.17.0), 5 (0.19.0), 6 (0.28.1), 7 (0.38.0), 8 et 9 restent lues sans erreur : tout ce que les suivantes ajoutent est facultatif, et un fichier qui ne
 le porte pas s'affiche comme avant.
 
 ---
@@ -67,6 +67,7 @@ personne n'y voie une panne.
 | `examples.md` | **non** | non affiché |
 | `repliques.md` | **non** | décoratif ; AIOS le lit directement pour la bulle du salon (0.52.0) |
 | `modele.md` | **non** | réglage de lancement ; AIOS le lit et l'écrit directement (0.57.0) |
+| `choix-courants.md` | **non** | AIOS le lit directement pour « Réglé sans toi » (0.60.0) |
 | `bonnes-pratiques.md` | **non** | chez le pilote seul ; AIOS le lit directement pour la salle de réunion du Plateau (0.53.0) |
 | `reunion/**` | **non** | propositions et résumés de la réunion d'équipe ; AIOS lit le résumé (0.53.0) |
 | `_archive/**` (dont les fichiers de rotation, 0.27.0) | **non** | l'écran montre ce que l'agent lit à chaque session, pas l'historique |
@@ -257,6 +258,17 @@ Et des valeurs exactes, contrôlées par le Docteur : `Type` d'un point chaud va
 autour ; `Relançable`, `Décisions` et `Consignes` valent `oui` ou `non` ; `Mon rôle` vaut `pilote`
 ou `exécutant` ; chaque erreur de `mistakes.md` porte une seule ligne `Statut :` dont le premier
 mot est `ouverte`, `corrigée` ou `résolue`.
+
+## 7ter. Les choix réglés sans l'opérateur (contrat 10)
+
+`choix-courants.md`, **facultatif**, porte sous le titre `Choix réglés` un tableau aux intitulés
+figés, dans cet ordre : `#`, `Date`, `Choix`, `Ce qui a été fait`, `Pour revenir en arrière`, `Par`,
+`État`. `Date` est au format `jj/mm/aaaa`. `État` commence par `appliqué` ou `annulé` ; tout autre
+premier mot s'affiche tel quel, sans bouton pour annuler.
+
+AIOS le lit et ne l'écrit jamais. Son bouton « Annuler » porte la demande à l'agent, dans son
+terminal : c'est l'agent qui revient en arrière et qui change l'`État`. Fichier absent : rien ne
+s'affiche, et ce n'est pas un défaut.
 
 ## 8. Les titres de section
 

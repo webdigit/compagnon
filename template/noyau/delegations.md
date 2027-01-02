@@ -14,8 +14,8 @@ migrant, <OPÉRATEUR> les accepte, et il garde la main pour les retirer. Tu n'as
 demander. Tu le fais, et tu le lui dis.
 
 Une délégation **range, elle ne juge pas** : elle intègre, archive, déplace, toujours à
-l'identique. Une seule change un statut, « Règles dormantes », et ce qu'elle fait se défait d'un
-mot. **Rien ne se perd** : tout ce qui sort part tel quel dans `_archive/`, avec une ligne qui dit
+l'identique. Deux font plus, et ce qu'elles font se défait d'un mot : « Règles dormantes » change un
+statut, et « Choix courants » applique ta recommandation quand rien de réservé n'est en jeu. **Rien ne se perd** : tout ce qui sort part tel quel dans `_archive/`, avec une ligne qui dit
 où (compagnon P5).
 
 Dans ses limites, une ligne `active` l'emporte sur ce que le NOYAU fait proposer, déposer ou
@@ -33,9 +33,11 @@ illisible, ou sans nombre, ne vaut rien : la délégation ne s'applique pas, et 
 Au démarrage, au §0, point 3quater, juste après le contrôle des tailles et avant le compte des
 points `décision` (point 3quinquies). Ce compte se fait donc sur ce qui reste. Dans cet ordre :
 doublons de synchro, intégration de la file, règles dormantes, tri de volume, découpe préparée,
-intégration. Chacune travaille sur ce que la précédente a laissé.
+intégration, choix courants. Chacune travaille sur ce que la précédente a laissé. « Choix courants »
+vaut ensuite toute la session, et « Intégration de la file » revient à la fin d'une session ouverte
+pour une seule mission.
 
-**Avec ou sans <OPÉRATEUR>.** Les cinq premières s'appliquent aussi dans un run sans opérateur : la
+**Avec ou sans <OPÉRATEUR>.** Toutes, sauf « Intégration », s'appliquent aussi dans un run sans opérateur : la
 ligne est l'accord, « Remplacement sans opérateur » n'a pas à être `OUVERT` pour elles. Il faut
 seulement que ton hôte sache faire le geste : remplacer un fichier dans l'ordre du §5quater (« Le
 remplacement »), déplacer sans copier pour un doublon. S'il ne sait pas, **prépare** dans ton dépôt,
@@ -89,6 +91,20 @@ chauds en séance, pas au fil de l'intégration.
 Ce que le run écrit pour lui-même suit la règle ordinaire. Ce qui va au dépôt, le run suivant
 l'intégrera.
 
+**Une session ouverte pour une seule mission l'applique aussi** : une relève de paire, une tâche,
+une demande d'AIOS qui dit « cette mission et elle seule ». Une fois son travail déposé, et avant de
+se fermer, elle intègre la file, son propre dépôt compris. Sans cela, la file grossit d'un dépôt par
+mission, et personne ne la vide. Elle s'en abstient dans ces cas seulement, et le dit en une ligne :
+- la relève est à vide, ou la mission est une mise à jour (`U`) ;
+- ses droits ne lui laissent pas remplacer les fichiers de la mémoire, ou déplacer un dépôt ;
+- une autre session vient d'écrire dans ta mémoire (§5quinquies) ;
+- la ligne est `retirée`, ou suspendue.
+
+**Une session qu'AIOS ouvre pour la file seule** commence par `[intégration de la file · AIOS`. Elle
+intègre les dépôts que la demande compte, les plus anciens d'abord, puis se ferme. Elle ne fait rien
+d'autre et **ne crée aucun dépôt** : sa trace tient dans le fichier de journal de la session.
+Autrement, la file ne serait jamais vide.
+
 **Elle se suspend seule.** À la première correction par <OPÉRATEUR> d'une entrée intégrée sans lui,
 ou à la première erreur sur l'écriture de la mémoire, elle ne s'applique plus qu'avec lui. Elle
 reprend sans lui quand le compte de « Intégration » (dépôts intégrés à la suite sans correction)
@@ -112,7 +128,7 @@ rotation, comme toute règle `archivé`.
 daté du jour, tirée telle quelle du fichier de rotation. Inscris ses mots dans « Décisions de
 l'opérateur » du journal de la session.
 
-C'est la seule délégation qui change un statut. <OPÉRATEUR> l'a voulue (compagnon 0.47.0) : une
+C'est la seule délégation qui change le statut d'une règle. <OPÉRATEUR> l'a voulue (compagnon 0.47.0) : une
 règle qui ne sert plus encombre la lecture de chaque session, et l'archiver ne perd rien.
 
 ## Tri de volume
@@ -205,11 +221,68 @@ l'écriture de la mémoire, repasse la capacité à `VERROUILLÉ`, inscris-le au
 façon, et dis-le dès l'ouverture. Le compte des dépôts repart de zéro, et la délégation rouvre la
 capacité quand il est de nouveau atteint.
 
+## Choix courants
+
+**Seuil** : le nombre de choix que porte la ligne. À 1, chaque choix courant se règle dès qu'il se
+présente.
+
+**Un choix est courant** quand ces trois conditions tiennent ensemble :
+1. **il est interne** : il ne touche que ta façon de travailler, tes fichiers, ou l'organisation
+   entre agents ;
+2. **il se défait** : tu peux écrire, avant de le faire, comment revenir en arrière ;
+3. **il porte une recommandation**, la tienne ou celle de ton coordinateur, fondée sur ce que tu as
+   vérifié.
+
+Par exemple : quel agent prend un travail déjà autorisé, même sur des factures ou un client tant qu'il
+s'agit de chercher ou de lire ; attendre ou relancer un autre agent ; reporter un sujet interne ;
+essayer en lecture seule, le résultat restant dans tes fichiers ; compléter un identifiant de dossier
+ou un renvoi manquant ; choisir comment tu notes.
+
+**Il est réservé à <OPÉRATEUR>** dès qu'il touche un seul de ces sujets, même de loin :
+- un client, un prospect, un fournisseur, un partenaire, ou des données personnelles ;
+- de l'argent : prix, devis, facture, abonnement, paiement, remboursement, dépense ;
+- une date, une promesse ou un engagement envers quelqu'un ;
+- un envoi, une publication, un site en ligne ;
+- une écriture dans un outil extérieur que tes capacités n'ouvrent pas déjà ;
+- une suppression ;
+- un grade, une capacité, une délégation, une permission, une tâche programmée à créer, à arrêter ou
+  à remettre en route ;
+- un principe, un objectif, une autre zone manuelle, le statut d'une règle ou d'une erreur ;
+- un incident de sécurité ou de confidentialité.
+**Au moindre doute, il est réservé.** Un point qui mêle les deux se sépare : tu règles la part
+courante et tu lui laisses l'autre, seule.
+
+**Ce que tu fais** :
+1. Applique la recommandation. Le geste dépasse ce que ta session peut faire : le choix est fait
+   quand même, et le geste va dans « À faire » de ton état.
+2. Inscris-le dans `choix-courants.md`, au même moment, avec de quoi revenir en arrière. Un run qui
+   ne peut pas remplacer ce fichier met la ligne dans son dépôt.
+3. Sors le point de ce qui attend <OPÉRATEUR> : points chauds et rapport. Dans « Fait » du rapport,
+   une ligne, avec `délégation : choix courants` dans `Validé par`.
+4. **Tu ne peux pas trancher seul** (deux options se valent, ou le choix engage un autre agent) :
+   porte-le à ton coordinateur par une mission `D`, pas à <OPÉRATEUR>, si « Maintenance par le
+   pilote » est `OUVERT` (`noyau/maintenance-pilote.md`). Sinon, c'est un point chaud ordinaire.
+
+**Les points déjà ouverts se relisent.** Au démarrage, à son tour dans l'ordre ci-dessus, passe chaque
+point `décision` de ton état et de ton rapport à ce tri. Ce qui est courant se règle aussitôt.
+
+**Un choix dit comment, jamais si tu en as le droit.** Il n'ouvre aucune capacité et ne lève aucun
+interdit. Au journal, son cas porte `délégation, non relu` : il ne compte pas comme une validation.
+
+**Une seule exception aux zones manuelles** : compléter dans `equipe.md` ou `paire.md` un
+identifiant, une adresse ou un chemin **absent**, vérifié à la source. Jamais changer une valeur déjà
+écrite, jamais une colonne qui donne un droit.
+
+**Il se défait d'un mot.** <OPÉRATEUR> dit d'annuler, dans la conversation ou par AIOS : suis « Pour
+revenir en arrière », passe la ligne à `annulé`, inscris ses mots au journal. Ce sujet lui revient
+désormais : tu ne le tranches plus seul. **Trois annulations en trente jours** : la délégation ne
+s'applique plus qu'avec lui, et tu le dis à l'ouverture, jusqu'à ce qu'il la remette.
+
 ## Jamais délégué
 
 Un grade ; le statut d'une règle ou d'une erreur, hors « Règles dormantes » ; une zone manuelle,
-hors le registre pour les lignes que ce module te fait écrire ou archiver, et les recopies du NOYAU
-dans `noyau-local.md` ; une action vers l'extérieur ; une suppression. Une délégation qui en demanderait
+hors le registre pour les lignes que ce module te fait écrire ou archiver, les recopies du NOYAU
+dans `noyau-local.md`, et l'exception de « Choix courants » ; une action vers l'extérieur ; une suppression. Une délégation qui en demanderait
 une ne s'applique pas : signale-la à <OPÉRATEUR>.
 
 ## Où en est
@@ -228,6 +301,8 @@ la date du jour. C'est ce qu'<OPÉRATEUR> et AIOS lisent pour savoir à quelle d
   suite sans correction, depuis la dernière correction. Recompte-le à chaque fois sur les lignes
   `INTÉGRÉ` de tes fichiers de journal, et ne le reprends jamais de la cellule : elle se lit, elle
   ne compte pas (compagnon P7). Capacité déjà ouverte : `ouverte · <jj/mm/aaaa>`.
+- **Choix courants** : `<n> en trente jours · <jj/mm/aaaa>`, compté sur `choix-courants.md`. Suspendue :
+  `avec <OPÉRATEUR> seulement · <jj/mm/aaaa>`.
 Une ligne `retirée` garde sa dernière valeur. Sans opérateur, si tu ne peux pas remplacer
 `capabilities.md`, mets la valeur dans ton dépôt.
 
@@ -235,6 +310,8 @@ Une ligne `retirée` garde sa dernière valeur. Sans opérateur, si tu ne peux p
 
 - **À l'ouverture**, une ligne par délégation appliquée : `Par délégation : <ce qui a été fait>`,
   avec le fichier et la taille avant et après pour un tri, et le nombre de points chauds créés.
+  Pour les choix courants, une ligne par choix : ce qui a été choisi, et « dis-moi si tu veux revenir
+  en arrière ».
 - **Au fichier de journal de la session**, dans « Détails », la même chose avec le renvoi au
   fichier de rotation, à l'archive ou à la ligne du registre.
 - Le bloc de fin de session le reprend sur sa ligne `ROTATION`, `INTÉGRÉ` ou `RENOMMÉ` (un doublon

@@ -10,6 +10,39 @@ ne la change qu'en migrant explicitement.
 **Ce fichier et les étiquettes git sont la seule source du numéro de version.** Aucun autre document
 ne le duplique, pour qu'il ne puisse pas diverger (P7).
 
+## [0.60.0] - 2027-01-02
+
+### Ajouté
+
+- **L'agent règle seul les choix courants** (`noyau/delegations.md`, « Choix courants » ;
+  `capabilities.md`). Un choix interne, réversible et recommandé n'attend plus l'opérateur : l'agent
+  l'applique, l'inscrit et le dit. Clients, argent, engagements, envois, sites en ligne, suppressions,
+  droits et grades restent à l'opérateur. Le doute aussi.
+- **`choix-courants.md`** : chaque choix réglé ainsi, avec le geste qui le défait. Facultatif, lu par
+  AIOS (FORMAT.md, contrat 10).
+
+### Changé
+
+- **Une session d'une seule mission vide aussi la file** (« Intégration de la file » ;
+  `noyau/en-paire.md`, « La relève légère »). Une session qu'AIOS ouvre pour la file seule ne crée
+  aucun dépôt.
+- **Le pilote tranche le choix courant qu'un membre ne peut pas trancher seul**
+  (`noyau/maintenance-pilote.md`).
+
+Non prouvé : aucune instance n'a encore tourné avec cette version. Le tri entre courant et réservé est
+un jugement de l'agent : ce sont les premières annulations qui diront s'il est juste.
+
+### Pourquoi le NOYAU ne change pas
+
+`noyau/delegations.md` est déjà lu dès qu'une délégation est active, et il prime dans ses limites sur ce
+que le NOYAU laisse à l'opérateur (§0, point 3). Rien à recoller (R9).
+
+### La leçon
+
+Une délégation qui ne fait que ranger laisse l'opérateur seul décideur de tout le reste, petits choix
+compris. Une équipe entière attendait ainsi des réponses que chaque agent recommandait déjà. Et une
+file que seule une session complète vide grossit dès que les sessions deviennent courtes.
+
 ## [0.59.0] - 2026-12-29
 
 ### Changé
